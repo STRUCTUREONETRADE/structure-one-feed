@@ -4,6 +4,9 @@
 #                      both built from Yahoo 1-minute bars. A forming candle is never a close.
 #                      The day row carries a 7th element: today's COMPLETED 15-minute candles
 #                      ([[close time, o, h, l, c, v], ...], 09:45 ... ), for the website's 15-minute timing read.
+#   forming15          (added 2026-12-01, additive) per symbol, the 15-minute candle(s) still in progress:
+#                      [[close time, o, h, l, c, v], ...] (usually one; two for the 2 minutes a just-closed bucket
+#                      waits before it counts as completed). Drawn as the forming candle on the 15m charts; never a close.
 import json
 import os
 
@@ -21,7 +24,7 @@ os.makedirs("data", exist_ok=True)
 out = {"generated": now.tz_convert("UTC").isoformat(timespec="seconds"), "tz": ET,
        "note": "forming = the 1-hour candle in progress, labelled by its close time; day = today's session so far; "
                "built from 1-minute bars; neither is a completed close",
-       "at": now.strftime("%H:%M"), "forming": {}, "day": {}}
+       "at": now.strftime("%H:%M"), "forming": {}, "day": {}, "forming15": {}}
 
 if open_t <= now < close_t + pd.Timedelta(minutes=5):
     start = open_t if now < open_t + pd.Timedelta(minutes=30) else now.floor("h")
@@ -49,13 +52,15 @@ if open_t <= now < close_t + pd.Timedelta(minutes=5):
                 g15 = q.groupby(q.index.floor("15min")).agg(Open=("Open", "first"), High=("High", "max"),
                                                               Low=("Low", "min"), Close=("Close", "last"),
                                                               Volume=("Volume", "sum"))
-                rows15 = []
+                rows15, live15 = [], []
                 for t, r in g15.iterrows():
                     ct = t + pd.Timedelta(minutes=15)
-                    if ct + pd.Timedelta(minutes=2) <= now:
-                        rows15.append([ct.strftime("%Y-%m-%d %H:%M"), round(float(r.Open), 2), round(float(r.High), 2),
-                                       round(float(r.Low), 2), round(float(r.Close), 2), int(r.Volume)])
+                    row = [ct.strftime("%Y-%m-%d %H:%M"), round(float(r.Open), 2), round(float(r.High), 2),
+                           round(float(r.Low), 2), round(float(r.Close), 2), int(r.Volume)]
+                    (rows15 if ct + pd.Timedelta(minutes=2) <= now else live15).append(row)
                 out["day"][s].append(rows15)
+                if live15:
+                    out["forming15"][s] = live15
             except Exception as e:
                 out.setdefault("m15_errors", {})[s] = str(e)[:200]
             h = d[(d.index >= start) & (d.index < end)]
