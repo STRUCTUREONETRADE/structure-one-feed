@@ -9,6 +9,13 @@
 #                         09:45 ... 16:00). Yahoo serves only the last 60 days, so the store keeps everything
 #                         collected from the first run on. The chart file carries the last 5 sessions of them
 #                         ("m15") for the website's 15-minute timing read.
+#   data/live.json        (v386) small copy for the website's direct read: the last 40 completed 1-hour candles and the
+#                         quote per symbol, written with h1.json. The page reads it through GitHub right after each close.
+#   data/src_check.json   (v386, FEED_SRC = shadow or schwab) Schwab vs Yahoo, each completed 1-hour candle of the last
+#                         10 sessions: the largest price difference (%) and the volume ratio (Schwab / Yahoo).
+# Source (v386): the repo variable FEED_SRC. "yahoo" or unset = Yahoo only (as before). "shadow" = Yahoo still feeds every file,
+#   Schwab is read alongside and compared (data/src_check.json). "schwab" = the last 10 sessions of 30-minute bars come from
+#   Schwab (Yahoo fills any symbol Schwab misses, and everything older); daily, monthly and the 15-minute store stay Yahoo.
 import json
 import os
 import time
@@ -17,6 +24,8 @@ import urllib.request
 
 import pandas as pd
 import yfinance as yf
+
+import schwab_src
 
 SYMS = "AAPL NFLX NVDA SPY AMD AMZN AVGO BAC CVX GLD GOOG INTC JPM META MSFT MU OXY QQQ SLV TSLA USO XOM".split()
 ET = "America/New_York"
@@ -100,6 +109,54 @@ except Exception as e:  # the 15-minute store must never stop the hourly feed
     print("15-minute download failed:", e)
 
 
+SRC_MODE = schwab_src.mode()
+SW, SW_STATE = schwab_src.client()
+SW_DAYS = 10                 # sessions of Schwab 30-minute bars used / compared
+sw_start = (now - pd.Timedelta(days=16)).normalize()
+
+
+def sw_m30(s):
+    """Schwab 30-minute bars for about the last 10 sessions, or None."""
+    if SW is None:
+        return None
+    try:
+        d = SW.bars(s, 30, sw_start, now)
+        days = sorted(set(d.index.strftime("%Y-%m-%d")))[-SW_DAYS:]
+        d = d[d.index.strftime("%Y-%m-%d").isin(days)]
+        return d if not d.empty else None
+    except Exception as e:
+        out_sw_err[s] = str(e)[:160]
+        return None
+
+
+out_sw_err = {}
+chk_path = "data/src_check.json"
+chk = {}
+if SRC_MODE != "yahoo":
+    try:
+        chk = json.load(open(chk_path)).get("symbols", {})
+    except Exception:
+        chk = {}
+
+
+def compare(s, yh, sh):
+    """Per completed 1-hour candle both sources have: [label, largest O/H/L/C difference %, volume ratio Schwab/Yahoo]."""
+    keep = {x[0]: x for x in chk.get(s, [])}
+    for t in sh.index:
+        if t > now or t not in yh.index:
+            continue
+        y, w = yh.loc[t], sh.loc[t]
+        try:
+            px = max(abs(float(w[c]) / float(y[c]) - 1) for c in ("Open", "High", "Low", "Close")) * 100
+        except ZeroDivisionError:
+            continue
+        vr = round(float(w.Volume) / float(y.Volume), 3) if float(y.Volume) > 0 else None
+        lab = t.strftime("%Y-%m-%d %H:%M")
+        keep[lab] = [lab, round(px, 3), vr]
+    days = sorted({k[:10] for k in keep})[-SW_DAYS:]
+    chk[s] = [keep[k] for k in sorted(keep) if k[:10] in days]
+
+
 def store_m15(s):
     """Grow data/m15/<SYM>.json with completed regular-hours 15-minute candles; return the last sessions."""
     d = get(m15, s, "m15")
@@ -126,13 +183,27 @@ out = {"generated": now.tz_convert("UTC").isoformat(timespec="seconds"), "tz": E
                "forming = the hour still in progress; daily = completed sessions (last 260); "
                "monthly = month candles built from completed sessions, labelled YYYY-MM (the last one is the month in progress); "
                "quote = close of the last completed 1-hour candle (t = its close time); full chart history per symbol is in data/chart/<SYM>.json",
-       "h1": {}, "forming": {}, "daily": {}, "monthly": {}, "quote": {}}
+       "h1": {}, "forming": {}, "daily": {}, "monthly": {}, "quote": {},
+       "src": {"mode": SRC_MODE, "schwab": SW_STATE, "h1": {}}}
 td_used = 0
 for s in SYMS:
     try:
         d = get(m30, s, "m30")
         d.index = d.index.tz_convert(ET)
+        sw = sw_m30(s) if SRC_MODE != "yahoo" else None
+        used = "yahoo"
+        yd = d
+        if sw is not None and SRC_MODE == "schwab":
+            # Schwab replaces Yahoo from its first bar on; Yahoo keeps everything older
+            d = pd.concat([d[d.index < sw.index[0]][["Open", "High", "Low", "Close", "Volume"]], sw])
+            used = "schwab"
         g = to_hours(d)
+        if sw is not None:
+            try:
+                compare(s, to_hours(yd), to_hours(sw))
+            except Exception as e:
+                out_sw_err[s] = "compare: " + str(e)[:140]
+        out["src"]["h1"][s] = used
         rows = [(t, row(t.strftime("%Y-%m-%d %H:%M"), r)) for t, r in g.iterrows()]
         recent = [x for t, x in rows if t <= now]
         if rows and rows[-1][0] > now:
@@ -197,6 +268,32 @@ for s in SYMS:
     except Exception as e:  # one bad symbol must not stop the others
         out.setdefault("errors", {})[s] = str(e)[:200]
 
+if out_sw_err:
+    out["src"]["errors"] = out_sw_err
 with open("data/h1.json", "w") as f:
     json.dump(out, f, separators=(",", ":"))
-print("ok", len(out["h1"]), "symbols", out.get("errors", ""), out.get("td_errors", ""))
+
+# v386 · the small file the website reads directly through GitHub right after each close
+spy = out["h1"].get("SPY") or []
+live = {"generated": out["generated"], "tz": ET,
+        "note": "the last 40 completed 1-hour candles (labelled by CLOSE time) and the quote per symbol, copied from h1.json",
+        "last": spy[-1][0] if spy else None, "src": out["src"],
+        "h1": {s: r[-40:] for s, r in out["h1"].items()}, "quote": out["quote"]}
+if out.get("errors"):
+    live["errors"] = out["errors"]
+with open("data/live.json", "w") as f:
+    json.dump(live, f, separators=(",", ":"))
+
+if SRC_MODE != "yahoo" and chk:
+    allr = [r for v in chk.values() for r in v]
+    vr = sorted(r[2] for r in allr if r[2])
+    summ = {"candles": len(allr), "max_px_diff_pct": max((r[1] for r in allr), default=None),
+            "share_over_0_05pct": round(sum(1 for r in allr if r[1] > 0.05) / len(allr), 3) if allr else None,
+            "vol_ratio_median": vr[len(vr) // 2] if vr else None,
+            "vol_ratio_p10_p90": [vr[len(vr) // 10], vr[(len(vr) * 9) // 10]] if len(vr) >= 10 else None}
+    json.dump({"generated": out["generated"], "mode": SRC_MODE, "schwab": SW_STATE, "summary": summ,
+               "note": "per symbol: [1-hour candle (close time), largest O/H/L/C difference Schwab vs Yahoo in %, "
+                       "volume ratio Schwab / Yahoo]; last 10 sessions",
+               "symbols": chk}, open(chk_path, "w"), separators=(",", ":"))
+print("ok", len(out["h1"]), "symbols · source", SRC_MODE, "· schwab", SW_STATE,
+      (SW.calls if SW else 0), "calls", out.get("errors", ""), out.get("td_errors", ""), out_sw_err or "")
