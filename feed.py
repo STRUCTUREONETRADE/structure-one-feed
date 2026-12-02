@@ -196,16 +196,16 @@ for s in SYMS:
         used = "yahoo"
         yd = d
         if sw is not None and SRC_MODE == "schwab":
-            # Schwab prices replace Yahoo's from Schwab's first bar on, with Yahoo's volume for the same bar
-            # (Schwab's own volume only where Yahoo has no such bar; counted in src.vol_fallback)
-            sp = sw.copy()
-            yv = d["Volume"].reindex(sp.index)
-            miss = int(yv.isna().sum())
-            sp["Volume"] = yv.fillna(sp["Volume"])
+            # Schwab prices replace Yahoo's from Schwab's first bar on, with Yahoo's volume for the same bar.
+            # A Schwab bar Yahoo does not have is dropped (Yahoo knows the session: half days end at 13:00); counted in src.dropped
+            sp = sw[sw.index.isin(d.index)].copy()
+            miss = len(sw) - len(sp)
+            sp["Volume"] = d["Volume"].reindex(sp.index)
             if miss:
-                out["src"].setdefault("vol_fallback", {})[s] = miss
-            d = pd.concat([d[d.index < sp.index[0]][["Open", "High", "Low", "Close", "Volume"]], sp])
-            used = "schwab"
+                out["src"].setdefault("dropped", {})[s] = miss
+            if len(sp):
+                d = pd.concat([d[d.index < sp.index[0]][["Open", "High", "Low", "Close", "Volume"]], sp])
+                used = "schwab"
         g = to_hours(d)
         if sw is not None:
             try:
@@ -236,6 +236,9 @@ for s in SYMS:
                 out.setdefault("td_errors", {})[s] = str(e)[:200]
         for x in recent:
             keep[x[0]] = x
+        # v386 fix: remove candles after a half day's 13:00 close (Schwab after-hours bars saved on 2 Dec 2026)
+        for lab in [k for k in keep if k[:10] in schwab_src.EARLY and k[11:16] > "13:00"]:
+            del keep[lab]
         hist["h1"] = [keep[k] for k in sorted(keep)][-H1_KEEP:]
         json.dump(hist, open(hp, "w"), separators=(",", ":"))
         out["h1"][s] = recent

@@ -20,6 +20,8 @@ API = "https://api.schwabapi.com"
 ET = "America/New_York"
 CACHE = os.path.join(os.environ.get("RUNNER_TEMP") or "/tmp", "s1_schwab_token.json")
 COLS = ["Open", "High", "Low", "Close", "Volume"]
+# NYSE 1:00 PM closes. Schwab serves the after-hours bars of these days as if they were regular hours, so they are cut at 13:00.
+EARLY = {"2026-11-27", "2026-12-24", "2027-11-26", "2027-12-24"}
 
 
 def mode():
@@ -114,6 +116,8 @@ class Schwab:
         df = df[COLS].astype(float)
         t = df.index.time
         df = df[(t >= pd.Timestamp("09:30").time()) & (t < pd.Timestamp("16:00").time())]
+        early = df.index.strftime("%Y-%m-%d").isin(list(EARLY)) & (df.index.time >= pd.Timestamp("13:00").time())
+        df = df[~early]
         return df[~df.index.duplicated(keep="last")].sort_index()
 
 
