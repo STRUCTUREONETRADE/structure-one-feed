@@ -7,8 +7,9 @@
 #   forming15          (added 2026-12-01, additive) per symbol, the 15-minute candle(s) still in progress:
 #                      [[close time, o, h, l, c, v], ...] (usually one; two for the 2 minutes a just-closed bucket
 #                      waits before it counts as completed). Drawn as the forming candle on the 15m charts; never a close.
-# Source (v386): with the repo variable FEED_SRC = "schwab" the 1-minute bars come from Schwab (one request per symbol;
-#   Yahoo fills any symbol Schwab misses). "shadow" or unset = Yahoo, as before. "src" in the file says which was used.
+# Source (v386): with the repo variable FEED_SRC = "schwab" the 1-minute PRICES come from Schwab (one request per symbol) and the
+#   VOLUME stays Yahoo's (same minute); Yahoo alone for any symbol Schwab misses. "shadow" or unset = Yahoo, as before.
+#   "src" in the file says which was used.
 import json
 import os
 
@@ -49,13 +50,22 @@ if open_t <= now < close_t + pd.Timedelta(minutes=5):
                         out["src"]["sym"][s] = "schwab"
                 except Exception as e:
                     out.setdefault("src_errors", {})[s] = str(e)[:160]
-    need = [s for s in SYMS if s not in frames]
-    df = yf.download(need, period="1d", interval="1m", group_by="ticker", auto_adjust=False,
-                     prepost=False, progress=False, threads=True) if need else None
+    # Yahoo for every symbol: the whole series where Schwab is missing, the volume where Schwab has the prices
+    df = yf.download(SYMS, period="1d", interval="1m", group_by="ticker", auto_adjust=False,
+                     prepost=False, progress=False, threads=True)
     for s in SYMS:
         try:
             if s in frames:
                 d = frames[s].copy()
+                try:
+                    y = df[s] if isinstance(df.columns, pd.MultiIndex) else df
+                    y = y.dropna(subset=["Close"])
+                    y.index = y.index.tz_convert(ET)
+                    yv = y["Volume"].reindex(d.index)
+                    d["Volume"] = yv.fillna(0)
+                    # a minute Yahoo has not published yet carries no volume; the minute's prices still count
+                except Exception as e:
+                    out.setdefault("src_errors", {})[s] = "yahoo volume: " + str(e)[:120]
             else:
                 d = df[s] if isinstance(df.columns, pd.MultiIndex) else df
                 d = d.dropna(subset=["Close"]).copy()

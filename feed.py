@@ -14,8 +14,10 @@
 #   data/src_check.json   (v386, FEED_SRC = shadow or schwab) Schwab vs Yahoo, each completed 1-hour candle of the last
 #                         10 sessions: the largest price difference (%) and the volume ratio (Schwab / Yahoo).
 # Source (v386): the repo variable FEED_SRC. "yahoo" or unset = Yahoo only (as before). "shadow" = Yahoo still feeds every file,
-#   Schwab is read alongside and compared (data/src_check.json). "schwab" = the last 10 sessions of 30-minute bars come from
-#   Schwab (Yahoo fills any symbol Schwab misses, and everything older); daily, monthly and the 15-minute store stay Yahoo.
+#   Schwab is read alongside and compared (data/src_check.json). "schwab" = for the last 10 sessions of 30-minute bars the PRICES
+#   (open, high, low, close) come from Schwab and the VOLUME stays Yahoo's (2 Dec 2026 check against the Massive history the
+#   22-month ranks were built on: Schwab prices sit closer to it; Yahoo's volume flips the engine's same-hour volume test half as
+#   often). Yahoo fills any symbol Schwab misses, and everything older; daily, monthly and the 15-minute store stay Yahoo.
 import json
 import os
 import time
@@ -194,8 +196,15 @@ for s in SYMS:
         used = "yahoo"
         yd = d
         if sw is not None and SRC_MODE == "schwab":
-            # Schwab replaces Yahoo from its first bar on; Yahoo keeps everything older
-            d = pd.concat([d[d.index < sw.index[0]][["Open", "High", "Low", "Close", "Volume"]], sw])
+            # Schwab prices replace Yahoo's from Schwab's first bar on, with Yahoo's volume for the same bar
+            # (Schwab's own volume only where Yahoo has no such bar; counted in src.vol_fallback)
+            sp = sw.copy()
+            yv = d["Volume"].reindex(sp.index)
+            miss = int(yv.isna().sum())
+            sp["Volume"] = yv.fillna(sp["Volume"])
+            if miss:
+                out["src"].setdefault("vol_fallback", {})[s] = miss
+            d = pd.concat([d[d.index < sp.index[0]][["Open", "High", "Low", "Close", "Volume"]], sp])
             used = "schwab"
         g = to_hours(d)
         if sw is not None:
