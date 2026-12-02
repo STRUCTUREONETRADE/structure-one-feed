@@ -3,6 +3,7 @@ name: Hourly closes (session loop)
 # (10:00 = C1 ... 16:00 = C7, New York time), runs the feed about a minute later
 # and saves the data, so the website gets each candle within minutes of its close.
 # Every minute in between it also saves the forming candle (data/forming.json), from 1-minute bars.
+# After each close (and at 3:53 PM) it also starts the heps repo's Option chains workflow (secret HEPS_DISPATCH_TOKEN).
 # GitHub may start a scheduled job late; the loop still catches every close.
 on:
   schedule:
@@ -35,6 +36,7 @@ jobs:
       - name: Run the feed after every hourly close
         env:
           TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}
+          HEPS_DISPATCH_TOKEN: ${{ secrets.HEPS_DISPATCH_TOKEN }}
         run: |
           git config user.name "feed-bot"
           git config user.email "feed-bot@users.noreply.github.com"
@@ -65,6 +67,13 @@ jobs:
             if (( $(date +%s) - started + wait > 20700 )); then echo "Leaving $target to the other job"; break; fi
             echo "Waiting ${wait}s for $target ET"; sleep "$wait"
             last=$target
+            # Option chains (heps repo, private): start its workflow right after each hourly close and at 3:53 PM for the pre-close scan,
+            # so a fresh Schwab chain is saved about two minutes later. Needs the secret HEPS_DISPATCH_TOKEN (fine-grained token: the heps
+            # repo only, Actions read and write); without it this step does nothing. Runs in the background so the feed is not delayed.
+            if [[ -n "$HEPS_DISPATCH_TOKEN" && ( "$target" =~ ^1[0-6]:01$ || "$target" == "15:53" ) ]]; then
+              ( code=$(curl -s -o /dev/null -w "%{http_code}" -X POST -H "Authorization: Bearer $HEPS_DISPATCH_TOKEN" -H "Accept: application/vnd.github+json" \
+                  https://api.github.com/repos/STRUCTUREONETRADE/heps/actions/workflows/chains.yml/dispatches -d '{"ref":"main"}'); echo "chains start at $target ET: HTTP $code (204 = started)" ) &
+            fi
             git pull -q --rebase origin main || true
             if [[ "$target" == *:01 || "$target" == "16:20" ]]; then
               python feed.py || { echo "feed failed at $target"; continue; }
