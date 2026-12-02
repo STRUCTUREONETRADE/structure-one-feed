@@ -109,7 +109,7 @@ class Schwab:
         if not c:
             return pd.DataFrame(columns=COLS)
         df = pd.DataFrame(c)
-        df.index = pd.to_datetime(df["datetime"], unit="ms", utc=True).tz_convert(ET)
+        df.index = pd.DatetimeIndex(pd.to_datetime(df["datetime"], unit="ms", utc=True)).tz_convert(ET)
         df = df.rename(columns={"open": "Open", "high": "High", "low": "Low", "close": "Close", "volume": "Volume"})
         df = df[COLS].astype(float)
         t = df.index.time
