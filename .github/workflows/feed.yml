@@ -24,6 +24,11 @@ jobs:
       - run: mkdir -p data && python feed.py && (python forming.py || true) && (python calib.py || true)
         env:
           TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}
+          # v386 · price source: repo variable FEED_SRC = yahoo (default) · shadow (Yahoo feeds, Schwab compared in data/src_check.json) · schwab
+          FEED_SRC: ${{ vars.FEED_SRC }}
+          SCHWAB_APP_KEY: ${{ secrets.SCHWAB_APP_KEY }}
+          SCHWAB_APP_SECRET: ${{ secrets.SCHWAB_APP_SECRET }}
+          SCHWAB_REFRESH_TOKEN: ${{ secrets.SCHWAB_REFRESH_TOKEN }}
       - name: Save the data file
         run: |
           git config user.name "feed-bot"
