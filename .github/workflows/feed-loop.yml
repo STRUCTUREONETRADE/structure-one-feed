@@ -6,14 +6,19 @@ name: Hourly closes (session loop)
 # GitHub may start a scheduled job late; the loop still catches every close.
 on:
   schedule:
-    - cron: "50 12 * * 1-5"   # morning job (7:50 ET in winter, 8:50 ET in summer) · early, so a late GitHub start still begins before 9:31
+    # morning job: four start times, because GitHub starts scheduled runs late or not at all (Dec 1: 2 h late; Dec 2: never).
+    # The first one GitHub honours does the work; a later one that finds saves already running, or starts after 10:30 ET, exits at once.
+    - cron: "50 12 * * 1-5"   # 7:50 ET in winter (8:50 in summer)
+    - cron: "20 13 * * 1-5"   # 8:20 ET in winter
+    - cron: "50 13 * * 1-5"   # 8:50 ET in winter
+    - cron: "15 14 * * 1-5"   # 9:15 ET in winter
     - cron: "30 17 * * 1-5"   # afternoon job (12:30 PM ET in winter, 1:30 PM ET in summer) · starts before the morning job leaves
   workflow_dispatch:
 permissions:
   contents: write
 concurrency:
   # a manual run shares the afternoon job's group, so the afternoon job waits for it instead of running alongside
-  group: feed-loop-${{ github.event.schedule == '50 12 * * 1-5' && 'am' || 'pm' }}
+  group: feed-loop-${{ github.event_name == 'schedule' && github.event.schedule != '30 17 * * 1-5' && 'am' || 'pm' }}
   cancel-in-progress: false
 jobs:
   loop:
@@ -34,6 +39,14 @@ jobs:
           git config user.name "feed-bot"
           git config user.email "feed-bot@users.noreply.github.com"
           mkdir -p data
+          # Extra morning starts: stand down when another run is already saving, or when this one was queued until late in the day.
+          if [[ "${{ github.event_name }}" == "schedule" && "${{ github.event.schedule }}" != "30 17 * * 1-5" ]]; then
+            now_m=$(( 10#$(TZ=America/New_York date +%H) * 60 + 10#$(TZ=America/New_York date +%M) ))
+            if (( now_m > 630 )); then echo "Morning start at $(TZ=America/New_York date +%H:%M) ET is too late (queued behind an earlier start): nothing to do"; exit 0; fi
+            git pull -q --rebase origin main || true
+            gen=$(python -c "import json,datetime;print(int(datetime.datetime.fromisoformat(json.load(open('data/forming.json'))['generated']).timestamp()))" 2>/dev/null || echo 0)
+            if (( $(date +%s) - gen < 240 )); then echo "Another run saved the forming candle $(( $(date +%s) - gen ))s ago: this start stands down"; exit 0; fi
+          fi
           started=$(date +%s)
           # schedule.sh lists the save times: the full feed at :01, the forming candle every other minute.
           # It is re-read before every wait, so a schedule change pushed to main applies to the running job.
