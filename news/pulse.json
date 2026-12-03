@@ -1,1 +1,1506 @@
-{"run":{"mode":"close","date":"2026-12-02","at":"2026-12-02T21:36:18Z"},"edition":"Closing edition","asofText":"4:36 PM ET","dateText":"Wed · 2 Dec 2026","basis":"Wednesday's close · today's session news to 4:36 PM","stories":[{"title":"S&P 500 ends nearly flat at 7,402.22 as the Dow gains 0.64% and Nvidia's slide pulls the Nasdaq down 0.45%","body":"The S&P 500 slipped 1.98 points (−0.03%) to 7,402.22, the Nasdaq Composite fell 0.45% to 24,689.01 and the Dow rose 0.64% to 51,260.41 on preliminary figures (Reuters via GV Wire), ending the S&P 500's three-day winning streak. AP said two of every three S&P 500 stocks rose while Nvidia fell again after lawmakers called Jensen Huang evasive. Health care led the sectors and technology lagged during the session (Yahoo Finance); Amgen rose after a Wells Fargo upgrade, and the 10-year yield climbed to 5.08% (AP). After the bell, Salesforce fell about 9% as its fourth-quarter outlook missed estimates (Investing.com).","why":"Broad gains under a flat index point to rotation rather than risk-off; a rules-based trader waits for SPY's and QQQ's completed 1-hour closes around Thursday's Huang hearing before treating either direction as confirmed.","src":["gvwire-close","ap-close2","yahoo-live5","inv-crm"],"stat":"−0.03%","statK":"S&P 500 close (7,402.22)","color":"flat","tag":"macro","tagText":"Close","syms":["SPY","QQQ"],"t":"2026-12-02T21:17:00Z","img":"nyse"},{"title":"Alphabet falls 2.7% on data-center spending worries; Tesla flat before Thursday's shareholder meeting","body":"Alphabet's GOOG ended at $288.57 (−2.71%, 4:00 PM ET quote). Invezz tied the drop to its $17 billion Georgia data-center investment, where the incoming governor has proposed a moratorium on new data centers, and to continued questions about returns on AI spending. Tesla ended at $424.49 (+0.01%) a day before Thursday's 4 PM ET annual meeting, where ISS and Glass Lewis oppose Robyn Denholm's re-election and no SpaceX merger vote is on the ballot (Electrek). Microsoft rose 0.27% to $476.73 and Amazon was little changed at $262.56; Yahoo Finance said Amazon was one of only two gainers among the S&P 500's ten largest companies in early trading.","why":"Megacaps split on company news rather than moving as one; a rules-based trader waits for GOOG's completed 1-hour closes to see whether the drop extends, and treats Tesla's meeting as a scheduled headline risk.","src":["finwire-goog","electrek-tsla","yahoo-live5","h1"],"stat":"−2.71%","statK":"GOOG, Wed 4:00 PM ET ($288.57)","color":"down","tag":"sector","tagText":"Megacaps","syms":["GOOG","TSLA","MSFT","AMZN"],"t":"2026-12-02T21:00:00Z","img":"google"},{"title":"Intel drops 3.3% and Micron 1.6% as chip stocks follow Nvidia lower on export-control worries","body":"Intel ended at $60.49 (−3.28%), Micron at $720.00 (−1.58%), AMD at $457.84 (−1.26%) and Broadcom at $339.97 (−0.55%) on 4:00 PM ET quotes, after Tuesday's rally. Benzinga said congressional scrutiny of Nvidia revived fears of tighter US limits on AI-chip exports to China, which analyst Bob O'Donnell said could also affect AMD and Broadcom, while Marvell's mixed results added to the weakness. The Philadelphia chip index was down 1.8% at 2:48 PM ET (Reuters); TECHi noted at midday that the group had recovered part of its pre-market losses.","why":"The chip group gave back part of a three-day rally without a collapse; a rules-based trader waits for completed 1-hour closes back above or below Tuesday's ranges before treating the pullback as a trend.","src":["bz-chips","reuters-mid3","techi-mid","h1"],"stat":"−3.28%","statK":"INTC, Wed 4:00 PM ET ($60.49)","color":"down","tag":"sector","tagText":"Chips","syms":["AMD","INTC","MU","AVGO"],"t":"2026-12-02T21:00:00Z","img":"chips"},{"title":"Chevron and Exxon gain as oil settles higher; JPMorgan up, Bank of America down with the 10-year at 5.08%","body":"Chevron ended at $215.70 (+0.98%) and Exxon at $163.11 (+0.62%) on 4:00 PM ET quotes, after Exxon was up 1.5% early as one of the S&P 500's strongest influences (AP). WTI settled $0.58 higher at $86.99 and Brent $0.54 higher at $95.33 (Newsquawk). Reuters reported Exxon expects upstream output of about 5 million oil-equivalent barrels per day in 2027. JPMorgan ended at $325.18 (+0.33%) and Bank of America at $48.51 (−0.39%) as the 10-year yield rose to 5.08% from 5.06% (AP).","why":"Energy shares held only part of their early gains; a rules-based trader waits for XOM's and CVX's completed 1-hour closes to confirm direction, and watches bank shares against a 10-year yield above 5%.","src":["bnn-ap","nq-crude","reuters-oil3","ap-close2","h1"],"stat":"+0.98%","statK":"CVX, Wed 4:00 PM ET ($215.70)","color":"up","tag":"sector","tagText":"Financials · Energy","syms":["JPM","BAC","XOM","CVX"],"t":"2026-12-02T21:00:00Z","img":"refinery"},{"title":"Nvidia falls 3.1% after a DOJ subpoena report and lawmakers' criticism of Huang, a day before his Senate hearing","body":"Nvidia ended at $151.83 (−3.09%, 4:00 PM ET quote) after closing Tuesday at $156.67. Yahoo Finance reported that the Justice Department subpoenaed Nvidia as a witness in its investigation into chip smuggling to China; Nvidia said, \"We cooperate with all government requests for information.\" AP said congressional leaders criticized Huang as evasive in 12 hours of closed-door testimony, and Nvidia general counsel Tim Teter had a closed-door interview with two House committees Wednesday morning (TECHi). Huang testifies publicly before the Senate Banking Committee Thursday at 10 AM ET.","why":"Thursday's open hearing is a scheduled headline event; a rules-based trader waits for NVDA's completed 1-hour closes after it rather than trading the testimony live.","src":["yahoo-nvda-doj","ap-close2","techi-mid","h1"],"stat":"−3.09%","statK":"NVDA, Wed 4:00 PM ET ($151.83)","color":"down","tag":"sector","tagText":"Company","syms":["NVDA"],"t":"2026-12-02T18:05:00Z","img":"nvidia"},{"title":"Silver ETF jumps 3.2% and gold ETF 1.5% as bargain hunters return after November's slide","body":"SLV ended at $40.25 (+3.15%) and GLD at $335.42 (+1.45%) on 4:00 PM ET quotes. Kitco had spot silver at $44.51 (+3.41%) and spot gold at $3,674.10 (+1.90%) at 9:05 AM ET, citing renewed bargain hunting, Middle East tensions and modest private hiring; Yahoo Finance showed gold futures at $3,690.90 (+1.74%) at 3:38 PM ET. The gains came as the dollar approached 105 (The Library). FOREX.com's Fawad Razaqzada told Kitco gold could fall into the low $3,000s if the dollar keeps rallying.","why":"The metals rebounded despite yields above 5%; a rules-based trader waits for GLD and SLV to hold completed 1-hour closes above Tuesday's highs before treating the bounce as a trend.","src":["kitco-am","yahoo-live5","lib-fx","kitco-gold2","h1"],"stat":"+3.15%","statK":"SLV, Wed 4:00 PM ET ($40.25)","color":"up","tag":"sector","tagText":"Metals","syms":["GLD","SLV"],"t":"2026-12-02T21:00:00Z","img":"silver"},{"title":"Oil settles higher for a second day after Iran's Guards say two more tankers hit mines in the Strait of Hormuz","body":"Iran's Revolutionary Guards navy said two oil tankers exploded and caught fire after striking sea mines in the Strait of Hormuz on Tuesday night, and warned of \"serious consequences\" for ships on routes Tehran has not authorized (Reuters). Brent briefly touched $96.55 before paring gains (AP) and settled $0.54 higher at $95.33, while WTI settled $0.58 higher at $86.99 (Newsquawk). USO ended at $145.46 (+1.33%) and Occidental at $56.09 (+0.41%) on 4:00 PM ET quotes.","why":"Headline-driven oil moves can reverse quickly; a rules-based trader waits for USO's and OXY's completed 1-hour closes to confirm direction.","src":["reuters-oil3","ap-close2","nq-crude","h1"],"stat":"$95.33","statK":"Brent, Wed settle (+0.57%)","color":"up","tag":"geo","tagText":"Geopolitics","syms":["OXY","USO"],"t":"2026-12-02T19:47:00Z","img":"tanker"},{"title":"VIX falls to 18.31, its lowest close since Nov. 12, as index options price about a 1.2% move into Friday's payrolls","body":"The Cboe Volatility Index closed at 18.31 on Wednesday, its lowest level since Nov. 12, per Bloomberg data cited by TLDR Daily News, down from 19.33 on Tuesday and a peak of 40 on Nov. 20. Saxo's Dec. 2 options brief said S&P 500 index options priced a 0.66% move for Wednesday's expiry and 1.21% into Friday, with the Cboe SKEW index at 152.58 and rising for a fourth session.","why":"Lower implied volatility cheapens SPY premium, but Thursday's hearing, Friday's payrolls and the Dec. 9 Fed decision are scheduled events a rules-based trader plans around.","src":["tldr-vix","saxo-opt","yahoo-live5"],"stat":"18.31","statK":"VIX, Wed close (−5.28%)","color":"down","tag":"sector","tagText":"Volatility","syms":["SPY"],"t":"2026-12-02T21:15:00Z","img":"screen"},{"title":"10-year yield rises to 5.08% and the dollar nears 105 as traders price a Fed hike next week","body":"The 10-year Treasury yield rose to 5.08% from 5.06% late Tuesday and 4.85% before Thanksgiving (AP), staying above 5% for a second session as yields rose across the curve (Reuters). CME FedWatch showed about 90% odds of a 25 bp hike at next week's meeting, and traders added bets on a 50 bp move (Yahoo Finance). The dollar index approached 105.00 for the first time since March 2025 and the yen weakened past 161 per dollar (The Library; Reuters via Kitco). Citigroup expects a further hike in January (Reuters).","why":"Rising yields keep pressure on rate-sensitive groups; a rules-based trader watches SPY's hourly closes around Friday's payrolls rather than anticipating the Fed.","src":["ap-close2","gvwire-close","yahoo-live5","lib-fx","kitco-fx","ms-citi"],"stat":"5.08%","statK":"10-yr yield, Wed","color":"up","tag":"fed","tagText":"Rates","syms":["SPY"],"t":"2026-12-02T21:17:00Z","img":"fed"},{"title":"FTSE 100 rises 1.4% and CAC 40 1.8% as Europe closes broadly higher; Kospi led Asia","body":"In Europe on Wednesday the FTSE 100 rose 1.43% to close at 10,939, the DAX 0.99% to 25,812 and the CAC 40 1.8% to 8,368, its highest since Nov. 13, with Airbus leading Paris (Trading Economics); Trading Economics listed the Euro Stoxx 50 at 6,207.10 (+1.18%). Earlier in Asia the Kospi closed up 1.22% at 5,348.86 and the Nikkei 225 0.46% at 60,632.73, while the Hang Seng fell 0.60% to 22,663.35 (JBizNews).","why":"Europe's broad gains contrasted with a flat S&P 500; a rules-based trader treats overseas closes as context only and waits for completed 1-hour US closes.","src":["te-uk","te-fr","te-de","jbiz-fut"],"stat":"+1.8%","statK":"CAC 40, Wed close (8,368)","color":"up","tag":"global","tagText":"World markets","syms":["MU","XOM"],"t":"2026-12-02T16:35:00Z","img":"floor"},{"title":"ADP: private employers added 76,000 jobs in November; October revised down to 67,000","body":"ADP said private payrolls rose by 76,000 in November, against 75,000 expected by economists polled by Dow Jones (StockAnalysis); Yahoo Finance cited an 80,000 forecast. October was revised down to 67,000 from 86,000, and base pay rose 3.3% year over year. Treasury yields rose after the report, with the 10-year at 5.08% late in the day (AP). Economists expect 92,000 in Friday's November payrolls after 165,000, with unemployment at 4.1% (Investing.com).","why":"ADP landed near forecasts, leaving Friday's 8:30 AM payrolls as the bigger data catalyst; a rules-based trader waits for completed 1-hour closes after that release.","src":["sa-adp","yahoo-live5","ap-close2","inv-week"],"stat":"76K","statK":"ADP private payrolls, Nov","color":"flat","tag":"macro","tagText":"Economy","syms":["SPY"],"t":"2026-12-02T13:15:00Z","img":"dollar"},{"title":"Options: Nvidia's implied-volatility rank drops to 55 and S&P options price a 1.2% move into Friday","body":"Saxo's Dec. 2 options brief put Nvidia's implied-volatility rank at 55.0, down from 67.0, and read large Nvidia call totals as deep in-the-money rolls rather than new bets; the Nasdaq-100 fund's IV rank fell to 35.4 from 44.7, and Saxo saw no notable buying of index protection. ChainCatcher reported a buyer of 3,969 Nvidia $135 calls expiring Dec. 2 at about $14.70 each (about $5.83 million), with a $149.70 break-even; Nvidia's 4:00 PM ET quote was $151.83.","why":"Option pricing describes expected ranges, not direction; this is market data, not a signal, and a rules-based trader still waits for completed 1-hour closes.","src":["saxo-opt","kucoin-nvda-calls","h1"],"stat":"55.0","statK":"NVDA IV rank (from 67.0)","color":"down","tag":"sector","tagText":"Options","syms":["NVDA","QQQ"],"t":"2026-12-02T04:00:00Z","img":"screen2"},{"title":"Ahead: Huang's Senate hearing, ISM services and Tesla's meeting Thursday; payrolls Friday; the Fed and Broadcom on Dec. 9","body":"Thursday, Dec. 3: jobless claims at 8:30 AM ET (forecast 188K, prior 189K) and the ISM services index at 10:00 AM (forecast 54.5, prior 54.5) (Investing.com); Jensen Huang's public Senate Banking Committee hearing at 10 AM ET (TECHi); Tesla's annual meeting at 3 PM CT / 4 PM ET (Electrek). Friday, Dec. 4: November payrolls at 8:30 AM ET (forecast 92K, prior 165K, per Investing.com), Nvidia's quarterly-report filing deadline (TECHi) and Rocket Companies joins the S&P 500 before the open (Reuters). The Fed decides on Dec. 9; Broadcom reports Dec. 9 after the close and Micron on Dec. 17.","why":"Several scheduled catalysts land in the next two sessions before the Fed; a rules-based trader marks them and does not treat a pre-release hourly candle as confirmation.","src":["inv-thu","techi-mid","electrek-tsla","inv-week","gvwire-close","avgo-ir","adhoc-mu"],"stat":"Dec 3","statK":"Huang Senate hearing, 10 AM ET","color":"flat","tag":"earn","tagText":"Ahead","syms":["NVDA","TSLA","AVGO"],"t":"2026-12-02T21:30:00Z","img":"capitol"}],"tone":{"on":"MIXED","text":"Mixed close: the S&P 500 ended nearly flat at 7,402.22 (−0.03%) and the Nasdaq fell 0.45% as Nvidia dropped after a DOJ subpoena report and lawmakers' criticism of Jensen Huang, while the Dow rose 0.64% and two of every three S&P 500 stocks gained, led by health care; the 10-year yield rose to 5.08%, oil settled higher after new Hormuz tanker attacks and silver jumped."},"futures":{"text":"Close: S&P 500 7,402.22 (−0.03%), Nasdaq Composite 24,689.01 (−0.45%), Dow 51,260.41 (+0.64%), preliminary (Reuters via GV Wire). After the bell, Salesforce fell about 9% on a fourth-quarter outlook below estimates (Investing.com).","src":"gvwire-close"},"global":{"asia":{"label":"Asia · Wed close","rows":[["Nikkei 225","60,632.73",0.46],["KOSPI","5,348.86",1.22],["Shanghai Composite","3,667.76",0.4],["Hang Seng","22,663.35",-0.6],["ASX 200","—",0.76]]},"europe":{"label":"Europe · Wed close","rows":[["FTSE 100","10,939",1.43],["DAX","25,812",0.99],["CAC 40","8,368",1.8],["Euro Stoxx 50","6,207.10",1.18]]},"note":"European stocks closed broadly higher Wednesday: the CAC 40 rose 1.8% to its highest since Nov. 13 as Airbus soared, the FTSE 100 gained 1.43% and the DAX 0.99% (Trading Economics). In Asia the Kospi rose 1.22% and the Nikkei 0.46%, while the Hang Seng fell 0.60% (JBizNews).","noteSrc":"te-fr","src":"te-uk"},"vol":{"vix":"18.31","vixChg":-5.28,"vixLabel":"VIX · Wed close","vixPre":"—","vixPreChg":null,"vxn":"—","hike":90,"hikeNote":"CME FedWatch showed about 90% odds of a 25 bp hike at the Dec. 9 decision on Wednesday, and traders added to bets on a 50 bp move (Yahoo Finance); Citigroup also expects a January hike (Reuters).","src":"yahoo-live5"},"breadth":{"adv":287,"dec":262,"cw":0.84,"ew":0.41,"label":"549 large caps in us-market-data · Tue close (cap weight = SPY, equal weight = RSP)","src":"smd"},"sectors":[["Technology",2.29],["Industrials",1.83],["Communication",1.47],["Energy",1.43],["Consumer disc",0.94],["Utilities",0.75],["Financials",-0.07],["Real estate",-0.25],["Materials",-0.29],["Staples",-0.75],["Health care",-1.37]],"sectorsSrc":"mi-sectors","sectorsLabel":"Sector ETFs · Tue close","tape":[["S&P 500 (Wed close)","7,402.22",-0.03],["Nasdaq Composite (Wed close)","24,689.01",-0.45],["10-yr yield (Wed)","5.08%",null],["VIX (Wed close)","18.31",-5.28],["WTI crude (Wed settle)","$86.99",0.67],["Brent (Wed settle)","$95.33",0.57],["Gold futures (3:38 PM)","$3,690.90",1.74],["Silver spot (9:05 AM)","$44.51",3.41],["Dollar index (9:56 AM)","104.70",null],["Bitcoin (3:38 PM)","$59,691",-1.21]],"tapeSrc":"gvwire-close","tapeLabel":"Wed close · S&P 500 and Nasdaq Composite Reuters (preliminary); 10-yr yield AP; VIX close Bloomberg via TLDR Daily News; WTI and Brent settlements Newsquawk; gold futures and Bitcoin Yahoo Finance 3:38 PM ET; silver spot Kitco 9:05 AM ET; dollar index Reuters 9:56 AM ET","ticker":[["S&P 500","7,402.22",-0.03],["Nasdaq","24,689.01",-0.45],["Dow","51,260.41",0.64],["VIX","18.31",-5.28]],"earnings":[["AVGO","Wed 09 Dec · after close","watch","EARNINGS WINDOW","avgo-ir"],["MU","Thu 17 Dec · after close","watch","EARNINGS WINDOW","adhoc-mu"]],"clock":[["8:30 AM","Initial jobless claims","188K","189K","m"],["9:30 AM","US market opens","—","—","m"],["9:45 AM","S&P Global services PMI","54.7","54.7","l"],["10:00 AM","ISM services PMI","54.5","54.5","h"],["10:00 AM","Factory orders","0.4%","1.8%","m"],["10:00 AM","Nvidia's Jensen Huang testifies to the Senate Banking Committee","—","—","h"],["10:30 AM","EIA natural gas storage","—","−24B","l"],["4:00 PM","US market closes","—","—","m"],["4:00 PM","Tesla annual shareholder meeting","—","—","m"]],"clockFor":"2026-12-03","clockSrc":"inv-thu","maptext":{"AAPL":{"why":"Ended Wednesday at $351.04 (−0.04%, 4:00 PM ET quote); no source gave a stock-specific reason. Reuters noted Apple is the biggest contributor to the S&P 500's roughly 8% gain this year.","tags":["−0.04% Wed","Top S&P contributor YTD"],"news":[{"t":"Wall Street ends mixed; Nvidia weighs on Nasdaq","src":"gvwire-close","d":"2 Dec"}]},"AMZN":{"why":"Ended Wednesday at $262.56 (+0.03%, 4:00 PM ET quote); Yahoo Finance said it was one of only two gainers among the S&P 500's ten largest companies in early trading. No source gave a stock-specific reason.","tags":["+0.03% Wed","After +1.45% Tue"],"news":[{"t":"Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink","src":"yahoo-live5","d":"2 Dec"},{"t":"Amazon pares losses during AWS keynote as it unveils new AI model and chip","src":"yahoo-amzn","d":"1 Dec"}]},"GOOG":{"why":"Ended Wednesday at $288.57 (−2.71%, 4:00 PM ET quote). Invezz tied the drop to its $17 billion Georgia data-center investment, where the incoming governor has proposed a data-center moratorium, and to questions about returns on AI spending.","tags":["−2.71% Wed","$17B Georgia data center","Baird target $383"],"news":[{"t":"Why is Alphabet stock falling 2% today?","src":"finwire-goog","d":"2 Dec"},{"t":"Alphabet at $295 premarket as Baird lifts target on TPU sales","src":"financefeeds-goog","d":"2 Dec"}]},"META":{"why":"Ended Wednesday at $646.52 (−0.22%, 4:00 PM ET quote); no source gave a stock-specific reason. The Motley Fool said communication services lagged in midday trade.","tags":["−0.22% Wed","Comm. services lagged"],"news":[{"t":"Stock Market Today, Dec. 2: Dow surges while Nasdaq slides as investors flee tech","src":"fool-mid","d":"2 Dec"},{"t":"Meta begins selling the $299 Muse Charm AI device in the US","src":"yahoo-live4","d":"1 Dec"}]},"MSFT":{"why":"Ended Wednesday at $476.73 (+0.27%, 4:00 PM ET quote) after Tuesday's 2.41% drop; no source gave a stock-specific reason for Wednesday's move.","tags":["+0.27% Wed","After −2.41% Tue"],"news":[{"t":"Microsoft slides as Amazon's AI office apps and an EU gatekeeper designation weigh","src":"inv-msft","d":"1 Dec"}]},"NFLX":{"why":"Ended Wednesday at $60.22 (−1.31%, 4:00 PM ET quote); no source gave a stock-specific reason. The Motley Fool said communication services lagged in midday trade.","tags":["−1.31% Wed","Comm. services lagged"],"news":[{"t":"Stock Market Today, Dec. 2: Dow surges while Nasdaq slides as investors flee tech","src":"fool-mid","d":"2 Dec"}]},"NVDA":{"why":"Ended Wednesday at $151.83 (−3.09%, 4:00 PM ET quote) after Yahoo Finance reported a DOJ subpoena naming Nvidia as a witness in a chip-smuggling probe and lawmakers called Jensen Huang evasive (AP). He testifies to the Senate Banking Committee Thursday at 10 AM ET.","tags":["−3.09% Wed","DOJ subpoena (witness)","Senate hearing Thu 10 AM"],"news":[{"t":"Nvidia subpoenaed by DOJ in chip investigation","src":"yahoo-nvda-doj","d":"2 Dec"},{"t":"Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check","src":"ap-close2","d":"2 Dec"}]},"TSLA":{"why":"Ended Wednesday at $424.49 (+0.01%, 4:00 PM ET quote) a day before Thursday's 4 PM ET annual meeting, where ISS and Glass Lewis recommend voting against Robyn Denholm and no SpaceX merger vote is on the ballot (Electrek).","tags":["+0.01% Wed","Annual meeting Thu 4 PM ET","France regs +479% Nov"],"news":[{"t":"Tesla meeting puts SpaceX merger negotiator Denholm to a vote","src":"electrek-tsla","d":"2 Dec"},{"t":"Tesla before Thursday's meeting: France registrations up 479%, Norway down 30%","src":"financefeeds-tsla","d":"2 Dec"}]},"AMD":{"why":"Ended Wednesday at $457.84 (−1.26%, 4:00 PM ET quote) after Tuesday's 8.40% jump; Benzinga said congressional scrutiny of Nvidia revived fears of tighter AI-chip export limits, which analyst Bob O'Donnell said could also affect AMD.","tags":["−1.26% Wed","After +8.40% Tue","Export-control worries"],"news":[{"t":"What's going on with AMD, Intel and Broadcom stocks Wednesday?","src":"bz-chips","d":"2 Dec"},{"t":"AI hardware stocks recover early losses by midday; Nvidia falls 3.1%","src":"techi-mid","d":"2 Dec"}]},"MU":{"why":"Ended Wednesday at $720.00 (−1.58%, 4:00 PM ET quote) after Tuesday's 5.96% gain; Yahoo Finance said Micron slipped as the chip sector followed Nvidia lower. Results are due Dec. 17.","tags":["−1.58% Wed","After +5.96% Tue","Earnings Dec 17"],"news":[{"t":"Nvidia leads chip stocks lower after a $2 trillion rebound","src":"yahoo-alpha","d":"2 Dec"},{"t":"AI hardware stocks recover early losses by midday; Nvidia falls 3.1%","src":"techi-mid","d":"2 Dec"}]},"AVGO":{"why":"Ended Wednesday at $339.97 (−0.55%, 4:00 PM ET quote); Benzinga tied early chip weakness to export-control worries after Nvidia's hearings and to Marvell's mixed results. Earnings Dec. 9 after the close.","tags":["−0.55% Wed","Earnings Dec 9"],"news":[{"t":"What's going on with AMD, Intel and Broadcom stocks Wednesday?","src":"bz-chips","d":"2 Dec"},{"t":"AI hardware stocks recover early losses by midday; Nvidia falls 3.1%","src":"techi-mid","d":"2 Dec"}]},"INTC":{"why":"Ended Wednesday at $60.49 (−3.28%, 4:00 PM ET quote), giving back part of Tuesday's 5.64% gain; Benzinga tied the chip pullback to export-control worries after Nvidia's congressional testimony and to Marvell's mixed results.","tags":["−3.28% Wed","After +5.64% Tue","Export-control worries"],"news":[{"t":"What's going on with AMD, Intel and Broadcom stocks Wednesday?","src":"bz-chips","d":"2 Dec"},{"t":"Nasdaq falls, Dow gains at the open; Intel down 3%, Exxon and Chevron up 1.5%","src":"hdfc-mid","d":"2 Dec"}]},"JPM":{"why":"Ended Wednesday at $325.18 (+0.33%, 4:00 PM ET quote) as the 10-year yield rose to 5.08% (AP) and CME FedWatch showed about 90% odds of a 25 bp Fed hike next week (Yahoo Finance); no source gave a stock-specific reason.","tags":["+0.33% Wed","10-yr 5.08%","Fed hike odds ~90%"],"news":[{"t":"Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check","src":"ap-close2","d":"2 Dec"},{"t":"Citigroup adds a January Fed hike after a run of hawkish data","src":"ms-citi","d":"2 Dec"}]},"BAC":{"why":"Ended Wednesday at $48.51 (−0.39%, 4:00 PM ET quote) as the 10-year yield rose to 5.08% (AP); no source gave a stock-specific reason.","tags":["−0.39% Wed","10-yr 5.08%"],"news":[{"t":"Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check","src":"ap-close2","d":"2 Dec"},{"t":"Citigroup adds a January Fed hike after a run of hawkish data","src":"ms-citi","d":"2 Dec"}]},"SPY":{"why":"Ended Wednesday at $738.82 (−0.03%, 4:00 PM ET quote) as the S&P 500 slipped 0.03% to 7,402.22 (Reuters, preliminary); two of every three S&P 500 stocks rose, but Nvidia's drop held the index back (AP).","tags":["−0.03% Wed","S&P 7,402.22","VIX 18.31"],"news":[{"t":"Wall Street ends mixed; Nvidia weighs on Nasdaq","src":"gvwire-close","d":"2 Dec"},{"t":"Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check","src":"ap-close2","d":"2 Dec"}],"ctx":[["S&P 500, Wed close","7,402.22",-0.03],["VIX, Wed close","18.31",-5.28],["10-yr yield, Wed","5.08%",null]]},"QQQ":{"why":"Ended Wednesday at $666.23 (−0.56%, 4:00 PM ET quote) as the Nasdaq Composite fell 0.45% to 24,689.01 (Reuters, preliminary), with Nvidia and other AI-linked stocks weaker and the Philadelphia chip index down 1.8% at 2:48 PM ET.","tags":["−0.56% Wed","Nasdaq −0.45%","Chips lower"],"news":[{"t":"Wall Street ends mixed; Nvidia weighs on Nasdaq","src":"gvwire-close","d":"2 Dec"},{"t":"Wall Street mixed; Nvidia weighs on Nasdaq as the chip index falls 1.8%","src":"reuters-mid3","d":"2 Dec"}],"ctx":[["Nasdaq Composite, Wed close","24,689.01",-0.45],["Philadelphia chip index, 2:48 PM","—",-1.8],["VIX, Wed close","18.31",-5.28]]},"GLD":{"why":"Ended Wednesday at $335.42 (+1.45%, 4:00 PM ET quote); Kitco tied gold's rise to bargain hunting, Middle East tensions and modest private hiring, as the dollar approached 105. Gold futures were $3,690.90 (+1.74%) at 3:38 PM ET (Yahoo Finance).","tags":["+1.45% Wed","Gold fut +1.74% 3:38 PM","Dollar near 105"],"news":[{"t":"Gold rallies toward $3,700, silver surges as US private hiring stays subdued","src":"kitco-am","d":"2 Dec"},{"t":"Gold risks falling into the low $3,000s as hawkish Fed fuels dollar rally","src":"kitco-gold2","d":"2 Dec"}],"ctx":[["Gold futures, 3:38 PM ET","$3,690.90",1.74],["Spot gold, 9:05 AM ET","$3,674.10",1.9],["Dollar index, 9:56 AM","104.70",null]]},"SLV":{"why":"Ended Wednesday at $40.25 (+3.15%, 4:00 PM ET quote); Kitco said silver outpaced gold as investors rebuilt positions after heavy November losses, with spot silver at $44.51 (+3.41%) at 9:05 AM ET.","tags":["+3.15% Wed","Spot $44.51 9:05 AM","Rebuilding positions"],"news":[{"t":"Gold rallies toward $3,700, silver surges as US private hiring stays subdued","src":"kitco-am","d":"2 Dec"},{"t":"Precious metals briefing: gold toward $3,700 as silver surges","src":"lib-metals","d":"2 Dec"}],"ctx":[["Spot silver, 9:05 AM ET","$44.51",3.41],["Comex silver, Tue settle","$42.798",-0.28],["Gold futures, 3:38 PM ET","$3,690.90",1.74]]},"CVX":{"why":"Ended Wednesday at $215.70 (+0.98%, 4:00 PM ET quote) as WTI settled $0.58 higher at $86.99 (Newsquawk) after Iran's Guards said two more tankers hit mines in the Strait of Hormuz (Reuters).","tags":["+0.98% Wed","WTI settle $86.99","Hormuz attacks"],"news":[{"t":"Oil prices rise about 1% on shipping attacks in Strait of Hormuz","src":"reuters-oil3","d":"2 Dec"},{"t":"Crude wrap: WTI settles at $86.99, Brent at $95.33","src":"nq-crude","d":"2 Dec"}],"ctx":[["WTI crude, Wed settle","$86.99",0.67],["Brent, Wed settle","$95.33",0.57],["WTI crude, Tue settle","$86.41",4.87]]},"OXY":{"why":"Ended Wednesday at $56.09 (+0.41%, 4:00 PM ET quote) as WTI settled 0.67% higher at $86.99 (Newsquawk) after new attacks on Hormuz shipping (Reuters).","tags":["+0.41% Wed","WTI +0.67% settle"],"news":[{"t":"Oil prices rise about 1% on shipping attacks in Strait of Hormuz","src":"reuters-oil3","d":"2 Dec"},{"t":"Crude wrap: WTI settles at $86.99, Brent at $95.33","src":"nq-crude","d":"2 Dec"}],"ctx":[["WTI crude, Wed settle","$86.99",0.67],["Brent, Wed settle","$95.33",0.57],["WTI crude, Tue settle","$86.41",4.87]]},"XOM":{"why":"Ended Wednesday at $163.11 (+0.62%, 4:00 PM ET quote) after rising 1.5% early as one of the S&P 500's strongest influences (AP); oil settled higher after new Hormuz tanker attacks, and Reuters reported Exxon expects about 5 million oil-equivalent barrels per day of upstream output in 2027.","tags":["+0.62% Wed","Brent settle $95.33","2027 output ~5M boe/d"],"news":[{"t":"Oil prices rise about 1% on shipping attacks in Strait of Hormuz","src":"reuters-oil3","d":"2 Dec"},{"t":"Crude wrap: WTI settles at $86.99, Brent at $95.33","src":"nq-crude","d":"2 Dec"}],"ctx":[["WTI crude, Wed settle","$86.99",0.67],["Brent, Wed settle","$95.33",0.57],["WTI crude, Tue settle","$86.41",4.87]]},"USO":{"why":"Ended Wednesday at $145.46 (+1.33%, 4:00 PM ET quote) as WTI settled at $86.99 (+0.67%) and Brent at $95.33 (+0.57%) (Newsquawk), after Iran's Guards said two tankers struck mines in the Strait of Hormuz (Reuters).","tags":["+1.33% Wed","Brent $95.33 settle","Hormuz mines"],"news":[{"t":"Oil prices rise about 1% on shipping attacks in Strait of Hormuz","src":"reuters-oil3","d":"2 Dec"},{"t":"Crude wrap: WTI settles at $86.99, Brent at $95.33","src":"nq-crude","d":"2 Dec"}],"ctx":[["WTI crude, Wed settle","$86.99",0.67],["Brent, Wed settle","$95.33",0.57],["WTI crude, Tue settle","$86.41",4.87]]}},"sources":{"adhoc-mu":{"name":"ad-hoc-news · Micron sets fiscal first-quarter results date","url":"https://www.ad-hoc-news.de/boerse/news/corporate-news/micron-technology-stock-sets-fiscal-first-quarter-results-date/70540016"},"ap-close2":{"name":"WPTF (AP) · Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check","url":"https://www.wptf.com/2026/12/02/the-closing-bell-much-of-wall-street-rises-but-nvidias-drop-keeps-the-us-stock-market-in-check/"},"avgo-ir":{"name":"Broadcom IR · Q4 results date","url":"https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"},"bnn-ap":{"name":"BNN Bloomberg (AP) · Much of Wall Street rises, but Nvidia's drop helps keep the US stock market mixed","url":"https://www.bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress/"},"bz-chips":{"name":"TradingView (Benzinga) · What's going on with AMD, Intel and Broadcom stocks Wednesday?","url":"https://www.tradingview.com/news/benzinga:57b4f2341094b:0-what-s-going-on-with-amd-intel-and-broadcom-stocks-wednesday/"},"electrek-tsla":{"name":"Electrek · Tesla meeting puts SpaceX merger negotiator Denholm to a vote","url":"https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/"},"financefeeds-goog":{"name":"FinanceFeeds · Alphabet (GOOG) $295 Wednesday: Baird lifts target on TPU sales","url":"https://financefeeds.com/alphabet-goog-stock-295-wednesday-baird-lifts-target-on-tpu-sales-bull-322-bear-272/"},"financefeeds-tsla":{"name":"FinanceFeeds · Tesla stock before Thursday's annual meeting: France registrations up 479%, Norway down 30%","url":"https://financefeeds.com/tesla-stock-before-thursdays-annual-meeting-france-registrations-up-479-norway-down-30/"},"finwire-goog":{"name":"Finwire (Invezz) · Why is Alphabet stock falling 2% today?","url":"https://finwire.io/news/stock-markets-news/why-is-alphabet-stock-falling-2-today"},"fool-mid":{"name":"The Motley Fool · Stock Market Today, Dec. 2: Dow surges while Nasdaq slides as investors flee tech stocks","url":"https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/"},"gvwire-close":{"name":"GV Wire (Reuters) · Wall Street ends mixed; Nvidia weighs on Nasdaq","url":"https://gvwire.com/2026/12/02/wall-street-ends-mixed-nvidia-weighs-on-nasdaq/"},"h1":{"name":"Structure One feed (GitHub) · Yahoo Finance data","url":"https://github.com/STRUCTUREONETRADE/structure-one-feed"},"hdfc-mid":{"name":"HDFC Sky · US markets today: Nasdaq falls, Dow Jones gains","url":"https://hdfcsky.com/news/nasdaq-composite-slips-0-76percent-to-24611-68-as-nvidia-falls-3-31percent-on-capitol-hill-scrutiny-and-ai-trade-retreats"},"inv-crm":{"name":"Investing.com · Salesforce shares drop as Q4 outlook misses estimates, Q3 beats","url":"https://www.investing.com/news/earnings/salesforce-shares-drop-as-q4-outlook-misses-estimates-q3-beats-5062517"},"inv-msft":{"name":"Investing.com · Why is Microsoft stock sliding today?","url":"https://in.investing.com/news/stock-market-news/why-is-microsoft-stock-sliding-today-93CH-5733149"},"inv-thu":{"name":"Investing.com · Jobless claims, services PMI and ISM data highlight Thursday's economic agenda","url":"https://www.investing.com/news/stock-market-news/jobless-claims-services-pmi-and-ism-data-highlight-thursdays-economic-agenda-93CH-5062325"},"inv-week":{"name":"Investing.com · Key economic data to watch the week of Nov 30–Dec 4, 2026","url":"https://ca.investing.com/news/stock-market-news/key-economic-data-to-watch-the-week-of-nov-30dec-4-2026-93CH-4986218"},"jbiz-fut":{"name":"JBizNews · Dow futures point to a 228-point gain, Nasdaq-100 futures down 0.44% after chip-led rally","url":"https://jbiznews.com/dow-futures-point-to-a-228-point-gain-nasdaq-100-futures-down-0-44-after-chip-led-rally/"},"kitco-am":{"name":"Kitco · Gold rallies toward $3,700, silver surges as US private hiring remains subdued","url":"https://www.kitco.com/news/article/2026-12-02/gold-rallies-toward-3700-silver-surges-us-private-hiring-remains-subdued"},"kitco-fx":{"name":"Kitco (Reuters) · Dollar firm on Fed hike bets, yen at 161 puts Japan intervention in focus","url":"https://www.kitco.com/news/off-the-wire/2026-12-02/dollar-firm-fed-hike-bets-yen-161-puts-japan-intervention-focus"},"kitco-gold2":{"name":"Kitco · Gold risks falling into the low $3,000s as hawkish Fed fuels US dollar rally","url":"http://www.kitco.com/news/article/2026-12-02/gold-risks-falling-low-3000s-hawkish-fed-fuels-us-dollar-rally-analysts"},"kucoin-nvda-calls":{"name":"KuCoin (ChainCatcher) · Mystery whale buys $5.83M in Nvidia call options ahead of CEO testimony","url":"https://www.kucoin.com/news/flash/mystery-whale-buys-5-83m-nvidia-call-options-ahead-of-ceo-testimony"},"lib-fx":{"name":"The Library · Forex New York afternoon update: dollar tests 105 (Dec 2)","url":"https://thelibraryestate.com/forex-new-york-afternoon-update-dollar-tests-105-as-euro-and-sterling-extend-losses-dec-2-2026/"},"lib-metals":{"name":"The Library · Precious metals daily briefing: gold rallies toward $3,700 as silver surges (Dec 2)","url":"https://thelibraryestate.com/precious-metals-daily-briefing-gold-rallies-toward-3700-as-silver-surges-on-subdued-private-hiring-dec-2-2026/"},"mi-sectors":{"name":"Market Indicators · Sector performance (SPDR ETFs)","url":"https://marketindicators.net/sectors"},"ms-citi":{"name":"MarketScreener (Reuters) · Citigroup expects Fed to raise rates in December and January","url":"https://www.marketscreener.com/news/citigroup-expects-fed-to-raise-rates-in-december-and-january-ce7851dcdd81f423"},"nq-crude":{"name":"StockNow (Newsquawk) · Crude wrap: WTI settles $0.58 higher at $86.99; Brent $0.54 higher at $95.33","url":"https://stocknow.ai/en/breaking-news/e9vkqhlqconuowm47zz62qv7/crude-wrap-wti-f7-settles-usd-0-58-higher-at-86-99-bbl-brent-g7-settles-usd-0-54"},"reuters-mid3":{"name":"MarketScreener (Reuters) · Wall Street mixed; Nvidia weighs on Nasdaq","url":"https://www.marketscreener.com/news/wall-street-mixed-nvidia-weighs-on-nasdaq-ce7851dcd189ff26"},"reuters-oil3":{"name":"Lufkin Daily News (Reuters) · Oil prices rise about 1% on shipping attacks in Strait of Hormuz","url":"https://lufkindailynews.com/news_reuters/business/oil-prices-rise-about-1-on-shipping-attacks-in-strait-of-hormuz/article_66259744-aff2-5dbc-9b1b-e9819df17ec7.html"},"sa-adp":{"name":"StockAnalysis · US private employers add 76,000 jobs in November","url":"https://stockanalysis.com/news/adp-private-payrolls-november-2026/"},"saxo-opt":{"name":"Saxo · Stocks stop moving as one — Options Brief, 2 December 2026","url":"https://www.home.saxo/en-sg/content/articles/options/stocks-stop-moving-as-one---options-brief---2-december-2026-02122026"},"smd":{"name":"us-market-data (GitHub) · daily closes, updated after each session","url":"https://github.com/sungholee0221-ops/us-market-data"},"te-de":{"name":"Trading Economics · Germany stock market (DAX)","url":"https://tradingeconomics.com/germany/stock-market"},"te-fr":{"name":"Trading Economics · France stock market (CAC 40)","url":"https://tradingeconomics.com/france/stock-market"},"te-uk":{"name":"Trading Economics · United Kingdom stock market (FTSE 100)","url":"https://tradingeconomics.com/united-kingdom/stock-market"},"techi-mid":{"name":"TECHi · AI hardware stocks recover early losses by midday; Nvidia falls 3.1%","url":"https://www.techi.com/midday-ai-hardware-stocks-recover-premarket-losses-nvidia-falls-marvell-wednesday/"},"tldr-vix":{"name":"TLDR Daily News · VIX falls 52% in six days, closing at 18.31","url":"https://tldrdailynews.com/news/business/markets/vix-falls-52percent-in-six-days-reaching-historic-low-of-1831-s-kmaaqpca"},"yahoo-alpha":{"name":"Yahoo Finance · Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds","url":"https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-after-a-2-trillion-rebound-as-washington-scrutiny-builds-alphacheck-144328031.html"},"yahoo-amzn":{"name":"Yahoo Finance · Amazon stock pares losses during AWS keynote as it unveils new AI model and chip","url":"https://finance.yahoo.com/technology/article/amazon-stock-pares-losses-during-aws-keynote-as-it-unveils-new-ai-model-and-chip-184856030.html"},"yahoo-live4":{"name":"Yahoo Finance · Stock market today: Dow rises, S&P 500 and Nasdaq jump for third day as Nvidia leads AI trade rebound","url":"https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"},"yahoo-live5":{"name":"Yahoo Finance · Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink","url":"https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"},"yahoo-nvda-doj":{"name":"Yahoo Finance · Nvidia subpoenaed by DOJ in chip investigation","url":"https://finance.yahoo.com/technology/article/nvidia-subpoenaed-by-doj-in-chip-investigation-180510640.html"}},"es":{"Closing edition":"Edición de cierre","Wednesday's close · today's session news to 4:36 PM":"Cierre del miércoles · noticias de la sesión de hoy hasta las 4:36 PM","Mixed close: the S&P 500 ended nearly flat at 7,402.22 (−0.03%) and the Nasdaq fell 0.45% as Nvidia dropped after a DOJ subpoena report and lawmakers' criticism of Jensen Huang, while the Dow rose 0.64% and two of every three S&P 500 stocks gained, led by health care; the 10-year yield rose to 5.08%, oil settled higher after new Hormuz tanker attacks and silver jumped.":"Cierre mixto: el S&P 500 terminó casi sin cambios en 7,402.22 (−0.03%) y el Nasdaq bajó 0.45% porque Nvidia cayó tras un reporte de citación del Departamento de Justicia y las críticas de legisladores a Jensen Huang, mientras el Dow subió 0.64% y dos de cada tres acciones del S&P 500 avanzaron, encabezadas por salud; el rendimiento a 10 años subió a 5.08%, el petróleo cerró al alza tras nuevos ataques a petroleros en Ormuz y la plata se disparó.","Close: S&P 500 7,402.22 (−0.03%), Nasdaq Composite 24,689.01 (−0.45%), Dow 51,260.41 (+0.64%), preliminary (Reuters via GV Wire). After the bell, Salesforce fell about 9% on a fourth-quarter outlook below estimates (Investing.com).":"Cierre: S&P 500 7,402.22 (−0.03%), Nasdaq Composite 24,689.01 (−0.45%), Dow 51,260.41 (+0.64%), cifras preliminares (Reuters vía GV Wire). Tras la campana, Salesforce cayó cerca de 9% por una previsión del cuarto trimestre por debajo de lo esperado (Investing.com).","Mixed close: the S&P 500 ended nearly flat at 7,402.22 (−0.03%) and the Nasdaq fell 0.45% as Nvidia dropped after a DOJ subpoena report and lawmakers' criticism of Jensen Huang, while the Dow rose 0.64% and two of every three S&P 500 stocks gained, led by health care; the 10-year yield rose to 5.08%, oil settled higher after new Hormuz tanker attacks and silver jumped. Close: S&P 500 7,402.22 (−0.03%), Nasdaq Composite 24,689.01 (−0.45%), Dow 51,260.41 (+0.64%), preliminary (Reuters via GV Wire). After the bell, Salesforce fell about 9% on a fourth-quarter outlook below estimates (Investing.com).":"Cierre mixto: el S&P 500 terminó casi sin cambios en 7,402.22 (−0.03%) y el Nasdaq bajó 0.45% porque Nvidia cayó tras un reporte de citación del Departamento de Justicia y las críticas de legisladores a Jensen Huang, mientras el Dow subió 0.64% y dos de cada tres acciones del S&P 500 avanzaron, encabezadas por salud; el rendimiento a 10 años subió a 5.08%, el petróleo cerró al alza tras nuevos ataques a petroleros en Ormuz y la plata se disparó. Cierre: S&P 500 7,402.22 (−0.03%), Nasdaq Composite 24,689.01 (−0.45%), Dow 51,260.41 (+0.64%), cifras preliminares (Reuters vía GV Wire). Tras la campana, Salesforce cayó cerca de 9% por una previsión del cuarto trimestre por debajo de lo esperado (Investing.com).","Europe · Wed close":"Europa · cierre del miércoles","Asia · Wed close":"Asia · cierre del miércoles","European stocks closed broadly higher Wednesday: the CAC 40 rose 1.8% to its highest since Nov. 13 as Airbus soared, the FTSE 100 gained 1.43% and the DAX 0.99% (Trading Economics). In Asia the Kospi rose 1.22% and the Nikkei 0.46%, while the Hang Seng fell 0.60% (JBizNews).":"Las bolsas europeas cerraron con alzas generalizadas el miércoles: el CAC 40 subió 1.8% a su nivel más alto desde el 13 de noviembre impulsado por Airbus, el FTSE 100 ganó 1.43% y el DAX 0.99% (Trading Economics). En Asia el Kospi subió 1.22% y el Nikkei 0.46%, mientras el Hang Seng cayó 0.60% (JBizNews).","CME FedWatch showed about 90% odds of a 25 bp hike at the Dec. 9 decision on Wednesday, and traders added to bets on a 50 bp move (Yahoo Finance); Citigroup also expects a January hike (Reuters).":"CME FedWatch mostraba el miércoles cerca de 90% de probabilidad de un alza de 25 pb en la decisión del 9 de diciembre, y los operadores aumentaron sus apuestas por un movimiento de 50 pb (Yahoo Finance); Citigroup también espera un alza en enero (Reuters).","VIX · Wed close":"VIX · cierre del miércoles","549 large caps in us-market-data · Tue close (cap weight = SPY, equal weight = RSP)":"549 grandes empresas en us-market-data · cierre del martes (ponderado por capitalización = SPY, ponderación igual = RSP)","Sector ETFs · Tue close":"ETF sectoriales · cierre del martes","Wed close · S&P 500 and Nasdaq Composite Reuters (preliminary); 10-yr yield AP; VIX close Bloomberg via TLDR Daily News; WTI and Brent settlements Newsquawk; gold futures and Bitcoin Yahoo Finance 3:38 PM ET; silver spot Kitco 9:05 AM ET; dollar index Reuters 9:56 AM ET":"Cierre del miércoles · S&P 500 y Nasdaq Composite Reuters (preliminar); rendimiento a 10 años AP; cierre del VIX Bloomberg vía TLDR Daily News; liquidaciones de WTI y Brent Newsquawk; futuros del oro y Bitcoin Yahoo Finance 3:38 PM ET; plata al contado Kitco 9:05 AM ET; índice dólar Reuters 9:56 AM ET","Wed 09 Dec · after close":"Mié 09 dic · tras el cierre","Thu 17 Dec · after close":"Jue 17 dic · tras el cierre","Initial jobless claims":"Solicitudes iniciales de subsidio por desempleo","US market opens":"Abre el mercado de EE. UU.","S&P Global services PMI":"PMI de servicios de S&P Global","ISM services PMI":"PMI de servicios del ISM","Factory orders":"Pedidos de fábrica","Nvidia's Jensen Huang testifies to the Senate Banking Committee":"Jensen Huang de Nvidia testifica ante el Comité Bancario del Senado","EIA natural gas storage":"Inventarios de gas natural de la EIA","US market closes":"Cierra el mercado de EE. UU.","Tesla annual shareholder meeting":"Junta anual de accionistas de Tesla","S&P 500 ends nearly flat at 7,402.22 as the Dow gains 0.64% and Nvidia's slide pulls the Nasdaq down 0.45%":"El S&P 500 cierra casi plano en 7,402.22 mientras el Dow gana 0.64% y la caída de Nvidia arrastra al Nasdaq 0.45%","The S&P 500 slipped 1.98 points (−0.03%) to 7,402.22, the Nasdaq Composite fell 0.45% to 24,689.01 and the Dow rose 0.64% to 51,260.41 on preliminary figures (Reuters via GV Wire), ending the S&P 500's three-day winning streak. AP said two of every three S&P 500 stocks rose while Nvidia fell again after lawmakers called Jensen Huang evasive. Health care led the sectors and technology lagged during the session (Yahoo Finance); Amgen rose after a Wells Fargo upgrade, and the 10-year yield climbed to 5.08% (AP). After the bell, Salesforce fell about 9% as its fourth-quarter outlook missed estimates (Investing.com).":"El S&P 500 cedió 1.98 puntos (−0.03%) a 7,402.22, el Nasdaq Composite bajó 0.45% a 24,689.01 y el Dow subió 0.64% a 51,260.41 según cifras preliminares (Reuters vía GV Wire), lo que puso fin a una racha de tres alzas del S&P 500. AP dijo que dos de cada tres acciones del S&P 500 subieron, mientras Nvidia volvió a caer después de que legisladores calificaran de evasivo a Jensen Huang. Salud encabezó los sectores y tecnología se quedó atrás durante la sesión (Yahoo Finance); Amgen subió tras una mejora de recomendación de Wells Fargo, y el rendimiento a 10 años subió a 5.08% (AP). Tras la campana, Salesforce cayó cerca de 9% porque su previsión del cuarto trimestre quedó por debajo de lo esperado (Investing.com).","Broad gains under a flat index point to rotation rather than risk-off; a rules-based trader waits for SPY's and QQQ's completed 1-hour closes around Thursday's Huang hearing before treating either direction as confirmed.":"Alzas amplias bajo un índice plano apuntan a rotación más que a aversión al riesgo; un trader basado en reglas espera los cierres completos de 1 hora de SPY y QQQ en torno a la audiencia de Huang del jueves antes de dar por confirmada cualquier dirección.","S&P 500 close (7,402.22)":"Cierre del S&P 500 (7,402.22)","Close":"Cierre","Alphabet falls 2.7% on data-center spending worries; Tesla flat before Thursday's shareholder meeting":"Alphabet cae 2.7% por inquietudes sobre el gasto en centros de datos; Tesla, plana antes de la junta de accionistas del jueves","Alphabet's GOOG ended at $288.57 (−2.71%, 4:00 PM ET quote). Invezz tied the drop to its $17 billion Georgia data-center investment, where the incoming governor has proposed a moratorium on new data centers, and to continued questions about returns on AI spending. Tesla ended at $424.49 (+0.01%) a day before Thursday's 4 PM ET annual meeting, where ISS and Glass Lewis oppose Robyn Denholm's re-election and no SpaceX merger vote is on the ballot (Electrek). Microsoft rose 0.27% to $476.73 and Amazon was little changed at $262.56; Yahoo Finance said Amazon was one of only two gainers among the S&P 500's ten largest companies in early trading.":"GOOG de Alphabet terminó en $288.57 (−2.71%, cotización de las 4:00 PM ET). Invezz atribuyó la caída a su inversión de $17 mil millones en centros de datos en Georgia, donde la gobernadora entrante propuso una moratoria a nuevos centros de datos, y a las dudas persistentes sobre el retorno del gasto en IA. Tesla terminó en $424.49 (+0.01%) un día antes de su junta anual del jueves a las 4 PM ET, donde ISS y Glass Lewis se oponen a la reelección de Robyn Denholm y no hay votación sobre una fusión con SpaceX (Electrek). Microsoft subió 0.27% a $476.73 y Amazon quedó casi sin cambios en $262.56; Yahoo Finance dijo que Amazon fue una de solo dos empresas al alza entre las diez mayores del S&P 500 en las primeras operaciones.","Megacaps split on company news rather than moving as one; a rules-based trader waits for GOOG's completed 1-hour closes to see whether the drop extends, and treats Tesla's meeting as a scheduled headline risk.":"Las megacaps se dividieron por noticias propias en lugar de moverse en bloque; un trader basado en reglas espera los cierres completos de 1 hora de GOOG para ver si la caída se extiende, y trata la junta de Tesla como un riesgo de titulares programado.","GOOG, Wed 4:00 PM ET ($288.57)":"GOOG, miércoles 4:00 PM ET ($288.57)","Megacaps":"Megacaps","Intel drops 3.3% and Micron 1.6% as chip stocks follow Nvidia lower on export-control worries":"Intel cae 3.3% y Micron 1.6% mientras los fabricantes de chips siguen a Nvidia a la baja por temores a controles de exportación","Intel ended at $60.49 (−3.28%), Micron at $720.00 (−1.58%), AMD at $457.84 (−1.26%) and Broadcom at $339.97 (−0.55%) on 4:00 PM ET quotes, after Tuesday's rally. Benzinga said congressional scrutiny of Nvidia revived fears of tighter US limits on AI-chip exports to China, which analyst Bob O'Donnell said could also affect AMD and Broadcom, while Marvell's mixed results added to the weakness. The Philadelphia chip index was down 1.8% at 2:48 PM ET (Reuters); TECHi noted at midday that the group had recovered part of its pre-market losses.":"Intel terminó en $60.49 (−3.28%), Micron en $720.00 (−1.58%), AMD en $457.84 (−1.26%) y Broadcom en $339.97 (−0.55%) según cotizaciones de las 4:00 PM ET, tras el repunte del martes. Benzinga dijo que el escrutinio del Congreso sobre Nvidia reavivó los temores a límites más estrictos de EE. UU. a las exportaciones de chips de IA a China, que según el analista Bob O'Donnell también podrían afectar a AMD y Broadcom, mientras los resultados mixtos de Marvell sumaron a la debilidad. El índice de chips de Filadelfia bajaba 1.8% a las 2:48 PM ET (Reuters); TECHi señaló al mediodía que el grupo había recuperado parte de sus pérdidas previas a la apertura.","The chip group gave back part of a three-day rally without a collapse; a rules-based trader waits for completed 1-hour closes back above or below Tuesday's ranges before treating the pullback as a trend.":"El grupo de chips devolvió parte de un repunte de tres días sin desplomarse; un trader basado en reglas espera cierres completos de 1 hora por encima o por debajo de los rangos del martes antes de tratar el retroceso como tendencia.","INTC, Wed 4:00 PM ET ($60.49)":"INTC, miércoles 4:00 PM ET ($60.49)","Chips":"Chips","Chevron and Exxon gain as oil settles higher; JPMorgan up, Bank of America down with the 10-year at 5.08%":"Chevron y Exxon suben con el petróleo al alza; JPMorgan avanza y Bank of America retrocede con el bono a 10 años en 5.08%","Chevron ended at $215.70 (+0.98%) and Exxon at $163.11 (+0.62%) on 4:00 PM ET quotes, after Exxon was up 1.5% early as one of the S&P 500's strongest influences (AP). WTI settled $0.58 higher at $86.99 and Brent $0.54 higher at $95.33 (Newsquawk). Reuters reported Exxon expects upstream output of about 5 million oil-equivalent barrels per day in 2027. JPMorgan ended at $325.18 (+0.33%) and Bank of America at $48.51 (−0.39%) as the 10-year yield rose to 5.08% from 5.06% (AP).":"Chevron terminó en $215.70 (+0.98%) y Exxon en $163.11 (+0.62%) según cotizaciones de las 4:00 PM ET, después de que Exxon subiera 1.5% temprano como una de las mayores influencias al alza en el S&P 500 (AP). El WTI cerró $0.58 más alto en $86.99 y el Brent $0.54 más alto en $95.33 (Newsquawk). Reuters informó que Exxon espera una producción upstream de unos 5 millones de barriles equivalentes de petróleo por día en 2027. JPMorgan terminó en $325.18 (+0.33%) y Bank of America en $48.51 (−0.39%) mientras el rendimiento a 10 años subió a 5.08% desde 5.06% (AP).","Energy shares held only part of their early gains; a rules-based trader waits for XOM's and CVX's completed 1-hour closes to confirm direction, and watches bank shares against a 10-year yield above 5%.":"Las energéticas conservaron solo parte de sus ganancias iniciales; un trader basado en reglas espera los cierres completos de 1 hora de XOM y CVX para confirmar la dirección, y vigila a los bancos con un rendimiento a 10 años por encima de 5%.","CVX, Wed 4:00 PM ET ($215.70)":"CVX, miércoles 4:00 PM ET ($215.70)","Financials · Energy":"Financieras · Energía","Nvidia falls 3.1% after a DOJ subpoena report and lawmakers' criticism of Huang, a day before his Senate hearing":"Nvidia cae 3.1% tras un reporte de citación del Departamento de Justicia y críticas de legisladores a Huang, un día antes de su audiencia en el Senado","Nvidia ended at $151.83 (−3.09%, 4:00 PM ET quote) after closing Tuesday at $156.67. Yahoo Finance reported that the Justice Department subpoenaed Nvidia as a witness in its investigation into chip smuggling to China; Nvidia said, \"We cooperate with all government requests for information.\" AP said congressional leaders criticized Huang as evasive in 12 hours of closed-door testimony, and Nvidia general counsel Tim Teter had a closed-door interview with two House committees Wednesday morning (TECHi). Huang testifies publicly before the Senate Banking Committee Thursday at 10 AM ET.":"Nvidia terminó en $151.83 (−3.09%, cotización de las 4:00 PM ET) tras cerrar el martes en $156.67. Yahoo Finance informó que el Departamento de Justicia citó a Nvidia como testigo en su investigación sobre contrabando de chips a China; Nvidia dijo: \"Cooperamos con todas las solicitudes de información del gobierno\". AP dijo que líderes del Congreso criticaron a Huang por evasivo en 12 horas de testimonio a puerta cerrada, y el abogado general de Nvidia, Tim Teter, tuvo una entrevista a puerta cerrada con dos comités de la Cámara el miércoles por la mañana (TECHi). Huang testifica en público ante el Comité Bancario del Senado el jueves a las 10 AM ET.","Thursday's open hearing is a scheduled headline event; a rules-based trader waits for NVDA's completed 1-hour closes after it rather than trading the testimony live.":"La audiencia pública del jueves es un evento de titulares programado; un trader basado en reglas espera los cierres completos de 1 hora de NVDA después de ella en lugar de operar el testimonio en vivo.","NVDA, Wed 4:00 PM ET ($151.83)":"NVDA, miércoles 4:00 PM ET ($151.83)","Company":"Empresa","Silver ETF jumps 3.2% and gold ETF 1.5% as bargain hunters return after November's slide":"El ETF de plata salta 3.2% y el de oro 1.5% con el regreso de compradores de oportunidad tras la caída de noviembre","SLV ended at $40.25 (+3.15%) and GLD at $335.42 (+1.45%) on 4:00 PM ET quotes. Kitco had spot silver at $44.51 (+3.41%) and spot gold at $3,674.10 (+1.90%) at 9:05 AM ET, citing renewed bargain hunting, Middle East tensions and modest private hiring; Yahoo Finance showed gold futures at $3,690.90 (+1.74%) at 3:38 PM ET. The gains came as the dollar approached 105 (The Library). FOREX.com's Fawad Razaqzada told Kitco gold could fall into the low $3,000s if the dollar keeps rallying.":"SLV terminó en $40.25 (+3.15%) y GLD en $335.42 (+1.45%) según cotizaciones de las 4:00 PM ET. Kitco tenía la plata al contado en $44.51 (+3.41%) y el oro al contado en $3,674.10 (+1.90%) a las 9:05 AM ET, y citó compras de oportunidad, tensiones en Oriente Medio y una contratación privada modesta; Yahoo Finance mostraba los futuros del oro en $3,690.90 (+1.74%) a las 3:38 PM ET. Las alzas llegaron mientras el dólar se acercaba a 105 (The Library). Fawad Razaqzada, de FOREX.com, dijo a Kitco que el oro podría caer a la zona baja de $3,000 si el dólar sigue subiendo.","The metals rebounded despite yields above 5%; a rules-based trader waits for GLD and SLV to hold completed 1-hour closes above Tuesday's highs before treating the bounce as a trend.":"Los metales rebotaron pese a rendimientos por encima de 5%; un trader basado en reglas espera que GLD y SLV mantengan cierres completos de 1 hora por encima de los máximos del martes antes de tratar el rebote como tendencia.","SLV, Wed 4:00 PM ET ($40.25)":"SLV, miércoles 4:00 PM ET ($40.25)","Metals":"Metales","Oil settles higher for a second day after Iran's Guards say two more tankers hit mines in the Strait of Hormuz":"El petróleo cierra al alza por segundo día después de que la Guardia de Irán dijera que otros dos petroleros chocaron con minas en el estrecho de Ormuz","Iran's Revolutionary Guards navy said two oil tankers exploded and caught fire after striking sea mines in the Strait of Hormuz on Tuesday night, and warned of \"serious consequences\" for ships on routes Tehran has not authorized (Reuters). Brent briefly touched $96.55 before paring gains (AP) and settled $0.54 higher at $95.33, while WTI settled $0.58 higher at $86.99 (Newsquawk). USO ended at $145.46 (+1.33%) and Occidental at $56.09 (+0.41%) on 4:00 PM ET quotes.":"La armada de la Guardia Revolucionaria de Irán dijo que dos petroleros explotaron y se incendiaron tras chocar con minas marinas en el estrecho de Ormuz el martes por la noche, y advirtió de \"graves consecuencias\" para los barcos que usen rutas no autorizadas por Teherán (Reuters). El Brent tocó brevemente $96.55 antes de recortar ganancias (AP) y cerró $0.54 más alto en $95.33, mientras el WTI cerró $0.58 más alto en $86.99 (Newsquawk). USO terminó en $145.46 (+1.33%) y Occidental en $56.09 (+0.41%) según cotizaciones de las 4:00 PM ET.","Headline-driven oil moves can reverse quickly; a rules-based trader waits for USO's and OXY's completed 1-hour closes to confirm direction.":"Los movimientos del petróleo impulsados por titulares pueden revertirse rápido; un trader basado en reglas espera los cierres completos de 1 hora de USO y OXY para confirmar la dirección.","Brent, Wed settle (+0.57%)":"Brent, cierre del miércoles (+0.57%)","Geopolitics":"Geopolítica","VIX falls to 18.31, its lowest close since Nov. 12, as index options price about a 1.2% move into Friday's payrolls":"El VIX baja a 18.31, su cierre más bajo desde el 12 de noviembre, mientras las opciones sobre índices descuentan un movimiento de cerca de 1.2% hacia la nómina del viernes","The Cboe Volatility Index closed at 18.31 on Wednesday, its lowest level since Nov. 12, per Bloomberg data cited by TLDR Daily News, down from 19.33 on Tuesday and a peak of 40 on Nov. 20. Saxo's Dec. 2 options brief said S&P 500 index options priced a 0.66% move for Wednesday's expiry and 1.21% into Friday, with the Cboe SKEW index at 152.58 and rising for a fourth session.":"El índice de volatilidad Cboe cerró en 18.31 el miércoles, su nivel más bajo desde el 12 de noviembre, según datos de Bloomberg citados por TLDR Daily News, por debajo de 19.33 del martes y de un máximo de 40 el 20 de noviembre. El informe de opciones de Saxo del 2 de diciembre dijo que las opciones sobre el S&P 500 descontaban un movimiento de 0.66% para el vencimiento del miércoles y de 1.21% hasta el viernes, con el índice SKEW de Cboe en 152.58 y subiendo por cuarta sesión.","Lower implied volatility cheapens SPY premium, but Thursday's hearing, Friday's payrolls and the Dec. 9 Fed decision are scheduled events a rules-based trader plans around.":"Una volatilidad implícita más baja abarata la prima de SPY, pero la audiencia del jueves, la nómina del viernes y la decisión de la Fed del 9 de diciembre son eventos programados que un trader basado en reglas tiene en cuenta.","VIX, Wed close (−5.28%)":"VIX, cierre del miércoles (−5.28%)","Volatility":"Volatilidad","10-year yield rises to 5.08% and the dollar nears 105 as traders price a Fed hike next week":"El rendimiento a 10 años sube a 5.08% y el dólar se acerca a 105 mientras los operadores descuentan un alza de la Fed la próxima semana","The 10-year Treasury yield rose to 5.08% from 5.06% late Tuesday and 4.85% before Thanksgiving (AP), staying above 5% for a second session as yields rose across the curve (Reuters). CME FedWatch showed about 90% odds of a 25 bp hike at next week's meeting, and traders added bets on a 50 bp move (Yahoo Finance). The dollar index approached 105.00 for the first time since March 2025 and the yen weakened past 161 per dollar (The Library; Reuters via Kitco). Citigroup expects a further hike in January (Reuters).":"El rendimiento del Tesoro a 10 años subió a 5.08% desde 5.06% al cierre del martes y 4.85% antes de Acción de Gracias (AP), y se mantuvo por encima de 5% por segunda sesión con alzas en toda la curva (Reuters). CME FedWatch mostraba cerca de 90% de probabilidad de un alza de 25 pb en la reunión de la próxima semana, y los operadores aumentaron sus apuestas por un movimiento de 50 pb (Yahoo Finance). El índice dólar se acercó a 105.00 por primera vez desde marzo de 2025 y el yen se debilitó más allá de 161 por dólar (The Library; Reuters vía Kitco). Citigroup espera otra alza en enero (Reuters).","Rising yields keep pressure on rate-sensitive groups; a rules-based trader watches SPY's hourly closes around Friday's payrolls rather than anticipating the Fed.":"El alza de los rendimientos mantiene la presión sobre los sectores sensibles a las tasas; un trader basado en reglas vigila los cierres horarios de SPY en torno a la nómina del viernes en lugar de anticipar a la Fed.","10-yr yield, Wed":"Rendimiento a 10 años, miércoles","Rates":"Tasas","FTSE 100 rises 1.4% and CAC 40 1.8% as Europe closes broadly higher; Kospi led Asia":"El FTSE 100 sube 1.4% y el CAC 40 1.8% con un cierre europeo al alza; el Kospi lideró en Asia","In Europe on Wednesday the FTSE 100 rose 1.43% to close at 10,939, the DAX 0.99% to 25,812 and the CAC 40 1.8% to 8,368, its highest since Nov. 13, with Airbus leading Paris (Trading Economics); Trading Economics listed the Euro Stoxx 50 at 6,207.10 (+1.18%). Earlier in Asia the Kospi closed up 1.22% at 5,348.86 and the Nikkei 225 0.46% at 60,632.73, while the Hang Seng fell 0.60% to 22,663.35 (JBizNews).":"En Europa el miércoles el FTSE 100 subió 1.43% para cerrar en 10,939, el DAX 0.99% a 25,812 y el CAC 40 1.8% a 8,368, su nivel más alto desde el 13 de noviembre, con Airbus al frente en París (Trading Economics); Trading Economics ubicó al Euro Stoxx 50 en 6,207.10 (+1.18%). Antes, en Asia, el Kospi cerró con alza de 1.22% en 5,348.86 y el Nikkei 225 de 0.46% en 60,632.73, mientras el Hang Seng cayó 0.60% a 22,663.35 (JBizNews).","Europe's broad gains contrasted with a flat S&P 500; a rules-based trader treats overseas closes as context only and waits for completed 1-hour US closes.":"Las alzas amplias de Europa contrastaron con un S&P 500 plano; un trader basado en reglas trata los cierres extranjeros solo como contexto y espera cierres completos de 1 hora en EE. UU.","CAC 40, Wed close (8,368)":"CAC 40, cierre del miércoles (8,368)","World markets":"Mercados mundiales","ADP: private employers added 76,000 jobs in November; October revised down to 67,000":"ADP: los empleadores privados sumaron 76,000 empleos en noviembre; octubre se revisó a la baja a 67,000","ADP said private payrolls rose by 76,000 in November, against 75,000 expected by economists polled by Dow Jones (StockAnalysis); Yahoo Finance cited an 80,000 forecast. October was revised down to 67,000 from 86,000, and base pay rose 3.3% year over year. Treasury yields rose after the report, with the 10-year at 5.08% late in the day (AP). Economists expect 92,000 in Friday's November payrolls after 165,000, with unemployment at 4.1% (Investing.com).":"ADP dijo que la nómina privada aumentó en 76,000 en noviembre, frente a 75,000 esperados por economistas consultados por Dow Jones (StockAnalysis); Yahoo Finance citó un pronóstico de 80,000. Octubre se revisó a la baja a 67,000 desde 86,000, y el salario base subió 3.3% anual. Los rendimientos del Tesoro subieron tras el informe, con el de 10 años en 5.08% al final del día (AP). Los economistas esperan 92,000 en la nómina de noviembre del viernes, tras 165,000, con desempleo de 4.1% (Investing.com).","ADP landed near forecasts, leaving Friday's 8:30 AM payrolls as the bigger data catalyst; a rules-based trader waits for completed 1-hour closes after that release.":"ADP quedó cerca de lo previsto, por lo que la nómina del viernes a las 8:30 AM es el mayor catalizador de datos; un trader basado en reglas espera cierres completos de 1 hora después de esa publicación.","ADP private payrolls, Nov":"Nómina privada ADP, noviembre","Economy":"Economía","Options: Nvidia's implied-volatility rank drops to 55 and S&P options price a 1.2% move into Friday":"Opciones: el rango de volatilidad implícita de Nvidia baja a 55 y las opciones del S&P descuentan un movimiento de 1.2% hasta el viernes","Saxo's Dec. 2 options brief put Nvidia's implied-volatility rank at 55.0, down from 67.0, and read large Nvidia call totals as deep in-the-money rolls rather than new bets; the Nasdaq-100 fund's IV rank fell to 35.4 from 44.7, and Saxo saw no notable buying of index protection. ChainCatcher reported a buyer of 3,969 Nvidia $135 calls expiring Dec. 2 at about $14.70 each (about $5.83 million), with a $149.70 break-even; Nvidia's 4:00 PM ET quote was $151.83.":"El informe de opciones de Saxo del 2 de diciembre situó el rango de volatilidad implícita de Nvidia en 55.0, desde 67.0, e interpretó los grandes volúmenes de calls de Nvidia como renovaciones muy dentro del dinero y no como apuestas nuevas; el rango de volatilidad implícita del fondo del Nasdaq-100 bajó a 35.4 desde 44.7, y Saxo no vio compras notables de protección sobre índices. ChainCatcher informó de un comprador de 3,969 calls de Nvidia con precio de ejercicio de $135 y vencimiento el 2 de diciembre a unos $14.70 cada una (unos $5.83 millones), con punto de equilibrio en $149.70; la cotización de Nvidia a las 4:00 PM ET fue $151.83.","Option pricing describes expected ranges, not direction; this is market data, not a signal, and a rules-based trader still waits for completed 1-hour closes.":"El precio de las opciones describe rangos esperados, no dirección; son datos de mercado, no una señal, y un trader basado en reglas sigue esperando cierres completos de 1 hora.","NVDA IV rank (from 67.0)":"Rango de VI de NVDA (desde 67.0)","Options":"Opciones","Ahead: Huang's Senate hearing, ISM services and Tesla's meeting Thursday; payrolls Friday; the Fed and Broadcom on Dec. 9":"Próximamente: audiencia de Huang en el Senado, ISM de servicios y junta de Tesla el jueves; nómina el viernes; la Fed y Broadcom el 9 de diciembre","Thursday, Dec. 3: jobless claims at 8:30 AM ET (forecast 188K, prior 189K) and the ISM services index at 10:00 AM (forecast 54.5, prior 54.5) (Investing.com); Jensen Huang's public Senate Banking Committee hearing at 10 AM ET (TECHi); Tesla's annual meeting at 3 PM CT / 4 PM ET (Electrek). Friday, Dec. 4: November payrolls at 8:30 AM ET (forecast 92K, prior 165K, per Investing.com), Nvidia's quarterly-report filing deadline (TECHi) and Rocket Companies joins the S&P 500 before the open (Reuters). The Fed decides on Dec. 9; Broadcom reports Dec. 9 after the close and Micron on Dec. 17.":"Jueves 3 de diciembre: solicitudes de subsidio por desempleo a las 8:30 AM ET (pronóstico 188K, previo 189K) e índice ISM de servicios a las 10:00 AM (pronóstico 54.5, previo 54.5) (Investing.com); audiencia pública de Jensen Huang ante el Comité Bancario del Senado a las 10 AM ET (TECHi); junta anual de Tesla a las 3 PM CT / 4 PM ET (Electrek). Viernes 4 de diciembre: nómina de noviembre a las 8:30 AM ET (pronóstico 92K, previo 165K, según Investing.com), plazo de Nvidia para presentar su informe trimestral (TECHi) y Rocket Companies entra al S&P 500 antes de la apertura (Reuters). La Fed decide el 9 de diciembre; Broadcom reporta el 9 de diciembre tras el cierre y Micron el 17 de diciembre.","Several scheduled catalysts land in the next two sessions before the Fed; a rules-based trader marks them and does not treat a pre-release hourly candle as confirmation.":"Varios catalizadores programados llegan en las próximas dos sesiones antes de la Fed; un trader basado en reglas los marca y no toma una vela horaria previa a la publicación como confirmación.","Huang Senate hearing, 10 AM ET":"Audiencia de Huang en el Senado, 10 AM ET","Ahead":"Próximamente","Ended Wednesday at $738.82 (−0.03%, 4:00 PM ET quote) as the S&P 500 slipped 0.03% to 7,402.22 (Reuters, preliminary); two of every three S&P 500 stocks rose, but Nvidia's drop held the index back (AP).":"Terminó el miércoles en $738.82 (−0.03%, cotización de las 4:00 PM ET) mientras el S&P 500 cedió 0.03% a 7,402.22 (Reuters, preliminar); dos de cada tres acciones del S&P 500 subieron, pero la caída de Nvidia frenó al índice (AP).","−0.03% Wed":"−0.03% mié","S&P 7,402.22":"S&P 7,402.22","VIX 18.31":"VIX 18.31","Wall Street ends mixed; Nvidia weighs on Nasdaq":"Wall Street cierra mixto; Nvidia pesa sobre el Nasdaq","Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check":"Buena parte de Wall Street sube, pero la caída de Nvidia frena al mercado de EE. UU.","S&P 500, Wed close":"S&P 500, cierre del miércoles","VIX, Wed close":"VIX, cierre del miércoles","Ended Wednesday at $666.23 (−0.56%, 4:00 PM ET quote) as the Nasdaq Composite fell 0.45% to 24,689.01 (Reuters, preliminary), with Nvidia and other AI-linked stocks weaker and the Philadelphia chip index down 1.8% at 2:48 PM ET.":"Terminó el miércoles en $666.23 (−0.56%, cotización de las 4:00 PM ET) mientras el Nasdaq Composite bajó 0.45% a 24,689.01 (Reuters, preliminar), con Nvidia y otras acciones ligadas a la IA a la baja y el índice de chips de Filadelfia con −1.8% a las 2:48 PM ET.","−0.56% Wed":"−0.56% mié","Nasdaq −0.45%":"Nasdaq −0.45%","Chips lower":"Chips a la baja","Wall Street mixed; Nvidia weighs on Nasdaq as the chip index falls 1.8%":"Wall Street mixto; Nvidia pesa sobre el Nasdaq y el índice de chips cae 1.8%","Nasdaq Composite, Wed close":"Nasdaq Composite, cierre del miércoles","Philadelphia chip index, 2:48 PM":"Índice de chips de Filadelfia, 2:48 PM","Ended Wednesday at $351.04 (−0.04%, 4:00 PM ET quote); no source gave a stock-specific reason. Reuters noted Apple is the biggest contributor to the S&P 500's roughly 8% gain this year.":"Terminó el miércoles en $351.04 (−0.04%, cotización de las 4:00 PM ET); ninguna fuente dio una razón específica. Reuters señaló que Apple es el mayor contribuyente a la ganancia de cerca de 8% del S&P 500 este año.","−0.04% Wed":"−0.04% mié","Top S&P contributor YTD":"Mayor aporte al S&P en el año","Ended Wednesday at $476.73 (+0.27%, 4:00 PM ET quote) after Tuesday's 2.41% drop; no source gave a stock-specific reason for Wednesday's move.":"Terminó el miércoles en $476.73 (+0.27%, cotización de las 4:00 PM ET) tras la caída de 2.41% del martes; ninguna fuente dio una razón específica para el movimiento del miércoles.","+0.27% Wed":"+0.27% mié","After −2.41% Tue":"Tras −2.41% el martes","Microsoft slides as Amazon's AI office apps and an EU gatekeeper designation weigh":"Microsoft cae por las apps de oficina con IA de Amazon y una designación de guardián en la UE","Ended Wednesday at $151.83 (−3.09%, 4:00 PM ET quote) after Yahoo Finance reported a DOJ subpoena naming Nvidia as a witness in a chip-smuggling probe and lawmakers called Jensen Huang evasive (AP). He testifies to the Senate Banking Committee Thursday at 10 AM ET.":"Terminó el miércoles en $151.83 (−3.09%, cotización de las 4:00 PM ET) después de que Yahoo Finance informara de una citación del Departamento de Justicia a Nvidia como testigo en una investigación de contrabando de chips y de que legisladores calificaran de evasivo a Jensen Huang (AP). Él testifica ante el Comité Bancario del Senado el jueves a las 10 AM ET.","−3.09% Wed":"−3.09% mié","DOJ subpoena (witness)":"Citación del DOJ (testigo)","Senate hearing Thu 10 AM":"Audiencia en el Senado jue 10 AM","Nvidia subpoenaed by DOJ in chip investigation":"Nvidia, citada por el Departamento de Justicia en una investigación sobre chips","Ended Wednesday at $457.84 (−1.26%, 4:00 PM ET quote) after Tuesday's 8.40% jump; Benzinga said congressional scrutiny of Nvidia revived fears of tighter AI-chip export limits, which analyst Bob O'Donnell said could also affect AMD.":"Terminó el miércoles en $457.84 (−1.26%, cotización de las 4:00 PM ET) tras el salto de 8.40% del martes; Benzinga dijo que el escrutinio del Congreso sobre Nvidia reavivó los temores a límites más estrictos a la exportación de chips de IA, que según el analista Bob O'Donnell también podrían afectar a AMD.","−1.26% Wed":"−1.26% mié","After +8.40% Tue":"Tras +8.40% el martes","Export-control worries":"Temor a controles de exportación","What's going on with AMD, Intel and Broadcom stocks Wednesday?":"¿Qué pasa con las acciones de AMD, Intel y Broadcom este miércoles?","AI hardware stocks recover early losses by midday; Nvidia falls 3.1%":"Las acciones de hardware de IA recuperan pérdidas iniciales al mediodía; Nvidia cae 3.1%","Ended Wednesday at $339.97 (−0.55%, 4:00 PM ET quote); Benzinga tied early chip weakness to export-control worries after Nvidia's hearings and to Marvell's mixed results. Earnings Dec. 9 after the close.":"Terminó el miércoles en $339.97 (−0.55%, cotización de las 4:00 PM ET); Benzinga atribuyó la debilidad inicial de los chips a los temores por controles de exportación tras las audiencias de Nvidia y a los resultados mixtos de Marvell. Resultados el 9 de diciembre tras el cierre.","−0.55% Wed":"−0.55% mié","Earnings Dec 9":"Resultados 9 dic","Ended Wednesday at $720.00 (−1.58%, 4:00 PM ET quote) after Tuesday's 5.96% gain; Yahoo Finance said Micron slipped as the chip sector followed Nvidia lower. Results are due Dec. 17.":"Terminó el miércoles en $720.00 (−1.58%, cotización de las 4:00 PM ET) tras la ganancia de 5.96% del martes; Yahoo Finance dijo que Micron cedió mientras el sector de chips seguía a Nvidia a la baja. Sus resultados se esperan el 17 de diciembre.","−1.58% Wed":"−1.58% mié","After +5.96% Tue":"Tras +5.96% el martes","Earnings Dec 17":"Resultados 17 dic","Nvidia leads chip stocks lower after a $2 trillion rebound":"Nvidia lidera la baja de los chips tras un rebote de $2 billones","Ended Wednesday at $60.49 (−3.28%, 4:00 PM ET quote), giving back part of Tuesday's 5.64% gain; Benzinga tied the chip pullback to export-control worries after Nvidia's congressional testimony and to Marvell's mixed results.":"Terminó el miércoles en $60.49 (−3.28%, cotización de las 4:00 PM ET), devolviendo parte de la ganancia de 5.64% del martes; Benzinga atribuyó el retroceso de los chips a los temores por controles de exportación tras el testimonio de Nvidia en el Congreso y a los resultados mixtos de Marvell.","−3.28% Wed":"−3.28% mié","After +5.64% Tue":"Tras +5.64% el martes","Nasdaq falls, Dow gains at the open; Intel down 3%, Exxon and Chevron up 1.5%":"El Nasdaq baja y el Dow sube en la apertura; Intel cae 3%, Exxon y Chevron suben 1.5%","Ended Wednesday at $262.56 (+0.03%, 4:00 PM ET quote); Yahoo Finance said it was one of only two gainers among the S&P 500's ten largest companies in early trading. No source gave a stock-specific reason.":"Terminó el miércoles en $262.56 (+0.03%, cotización de las 4:00 PM ET); Yahoo Finance dijo que fue una de solo dos empresas al alza entre las diez mayores del S&P 500 en las primeras operaciones. Ninguna fuente dio una razón específica.","+0.03% Wed":"+0.03% mié","After +1.45% Tue":"Tras +1.45% el martes","Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink":"Bolsa hoy: el Nasdaq corta un repunte de tres días por la caída de Nvidia","Amazon pares losses during AWS keynote as it unveils new AI model and chip":"Amazon recorta pérdidas en la conferencia de AWS al presentar un nuevo modelo de IA y un chip","Ended Wednesday at $288.57 (−2.71%, 4:00 PM ET quote). Invezz tied the drop to its $17 billion Georgia data-center investment, where the incoming governor has proposed a data-center moratorium, and to questions about returns on AI spending.":"Terminó el miércoles en $288.57 (−2.71%, cotización de las 4:00 PM ET). Invezz atribuyó la caída a su inversión de $17 mil millones en centros de datos en Georgia, donde la gobernadora entrante propuso una moratoria a centros de datos, y a las dudas sobre el retorno del gasto en IA.","−2.71% Wed":"−2.71% mié","$17B Georgia data center":"Centro de datos de $17 mil millones en Georgia","Baird target $383":"Objetivo de Baird $383","Why is Alphabet stock falling 2% today?":"¿Por qué cae 2% hoy la acción de Alphabet?","Alphabet at $295 premarket as Baird lifts target on TPU sales":"Alphabet en $295 antes de la apertura mientras Baird eleva su precio objetivo por ventas de TPU","Ended Wednesday at $646.52 (−0.22%, 4:00 PM ET quote); no source gave a stock-specific reason. The Motley Fool said communication services lagged in midday trade.":"Terminó el miércoles en $646.52 (−0.22%, cotización de las 4:00 PM ET); ninguna fuente dio una razón específica. The Motley Fool dijo que servicios de comunicación se quedó atrás al mediodía.","−0.22% Wed":"−0.22% mié","Comm. services lagged":"Comunicaciones rezagadas","Stock Market Today, Dec. 2: Dow surges while Nasdaq slides as investors flee tech":"Bolsa hoy, 2 de diciembre: el Dow sube con fuerza y el Nasdaq cae mientras los inversionistas salen de tecnología","Meta begins selling the $299 Muse Charm AI device in the US":"Meta empieza a vender en EE. UU. el dispositivo de IA Muse Charm de $299","Ended Wednesday at $60.22 (−1.31%, 4:00 PM ET quote); no source gave a stock-specific reason. The Motley Fool said communication services lagged in midday trade.":"Terminó el miércoles en $60.22 (−1.31%, cotización de las 4:00 PM ET); ninguna fuente dio una razón específica. The Motley Fool dijo que servicios de comunicación se quedó atrás al mediodía.","−1.31% Wed":"−1.31% mié","Ended Wednesday at $424.49 (+0.01%, 4:00 PM ET quote) a day before Thursday's 4 PM ET annual meeting, where ISS and Glass Lewis recommend voting against Robyn Denholm and no SpaceX merger vote is on the ballot (Electrek).":"Terminó el miércoles en $424.49 (+0.01%, cotización de las 4:00 PM ET) un día antes de la junta anual del jueves a las 4 PM ET, donde ISS y Glass Lewis recomiendan votar contra Robyn Denholm y no hay votación sobre una fusión con SpaceX (Electrek).","+0.01% Wed":"+0.01% mié","Annual meeting Thu 4 PM ET":"Junta anual jue 4 PM ET","France regs +479% Nov":"Matriculaciones Francia +479% nov","Tesla meeting puts SpaceX merger negotiator Denholm to a vote":"La junta de Tesla somete a votación a Denholm, negociadora de la fusión con SpaceX","Tesla before Thursday's meeting: France registrations up 479%, Norway down 30%":"Tesla antes de la junta del jueves: matriculaciones en Francia +479%, Noruega −30%","Ended Wednesday at $325.18 (+0.33%, 4:00 PM ET quote) as the 10-year yield rose to 5.08% (AP) and CME FedWatch showed about 90% odds of a 25 bp Fed hike next week (Yahoo Finance); no source gave a stock-specific reason.":"Terminó el miércoles en $325.18 (+0.33%, cotización de las 4:00 PM ET) mientras el rendimiento a 10 años subió a 5.08% (AP) y CME FedWatch mostraba cerca de 90% de probabilidad de un alza de 25 pb de la Fed la próxima semana (Yahoo Finance); ninguna fuente dio una razón específica.","+0.33% Wed":"+0.33% mié","10-yr 5.08%":"10 años 5.08%","Fed hike odds ~90%":"Prob. de alza de la Fed ~90%","Citigroup adds a January Fed hike after a run of hawkish data":"Citigroup suma un alza de la Fed en enero tras una serie de datos duros","Ended Wednesday at $48.51 (−0.39%, 4:00 PM ET quote) as the 10-year yield rose to 5.08% (AP); no source gave a stock-specific reason.":"Terminó el miércoles en $48.51 (−0.39%, cotización de las 4:00 PM ET) mientras el rendimiento a 10 años subió a 5.08% (AP); ninguna fuente dio una razón específica.","−0.39% Wed":"−0.39% mié","Ended Wednesday at $163.11 (+0.62%, 4:00 PM ET quote) after rising 1.5% early as one of the S&P 500's strongest influences (AP); oil settled higher after new Hormuz tanker attacks, and Reuters reported Exxon expects about 5 million oil-equivalent barrels per day of upstream output in 2027.":"Terminó el miércoles en $163.11 (+0.62%, cotización de las 4:00 PM ET) tras subir 1.5% temprano como una de las mayores influencias en el S&P 500 (AP); el petróleo cerró al alza tras nuevos ataques a petroleros en Ormuz, y Reuters informó que Exxon espera unos 5 millones de barriles equivalentes de petróleo por día de producción upstream en 2027.","+0.62% Wed":"+0.62% mié","Brent settle $95.33":"Brent cierre $95.33","2027 output ~5M boe/d":"Producción 2027 ~5M bep/d","Oil prices rise about 1% on shipping attacks in Strait of Hormuz":"El petróleo sube cerca de 1% por ataques a buques en el estrecho de Ormuz","Crude wrap: WTI settles at $86.99, Brent at $95.33":"Resumen del crudo: el WTI cierra en $86.99 y el Brent en $95.33","WTI crude, Wed settle":"WTI, cierre del miércoles","Brent, Wed settle":"Brent, cierre del miércoles","WTI crude, Tue settle":"WTI, cierre del martes","Ended Wednesday at $215.70 (+0.98%, 4:00 PM ET quote) as WTI settled $0.58 higher at $86.99 (Newsquawk) after Iran's Guards said two more tankers hit mines in the Strait of Hormuz (Reuters).":"Terminó el miércoles en $215.70 (+0.98%, cotización de las 4:00 PM ET) mientras el WTI cerró $0.58 más alto en $86.99 (Newsquawk) después de que la Guardia de Irán dijera que otros dos petroleros chocaron con minas en el estrecho de Ormuz (Reuters).","+0.98% Wed":"+0.98% mié","WTI settle $86.99":"WTI cierre $86.99","Hormuz attacks":"Ataques en Ormuz","Ended Wednesday at $56.09 (+0.41%, 4:00 PM ET quote) as WTI settled 0.67% higher at $86.99 (Newsquawk) after new attacks on Hormuz shipping (Reuters).":"Terminó el miércoles en $56.09 (+0.41%, cotización de las 4:00 PM ET) mientras el WTI cerró 0.67% más alto en $86.99 (Newsquawk) tras nuevos ataques a buques en Ormuz (Reuters).","+0.41% Wed":"+0.41% mié","WTI +0.67% settle":"WTI +0.67% al cierre","Ended Wednesday at $145.46 (+1.33%, 4:00 PM ET quote) as WTI settled at $86.99 (+0.67%) and Brent at $95.33 (+0.57%) (Newsquawk), after Iran's Guards said two tankers struck mines in the Strait of Hormuz (Reuters).":"Terminó el miércoles en $145.46 (+1.33%, cotización de las 4:00 PM ET) mientras el WTI cerró en $86.99 (+0.67%) y el Brent en $95.33 (+0.57%) (Newsquawk), después de que la Guardia de Irán dijera que dos petroleros chocaron con minas en el estrecho de Ormuz (Reuters).","+1.33% Wed":"+1.33% mié","Brent $95.33 settle":"Brent $95.33 al cierre","Hormuz mines":"Minas en Ormuz","Ended Wednesday at $335.42 (+1.45%, 4:00 PM ET quote); Kitco tied gold's rise to bargain hunting, Middle East tensions and modest private hiring, as the dollar approached 105. Gold futures were $3,690.90 (+1.74%) at 3:38 PM ET (Yahoo Finance).":"Terminó el miércoles en $335.42 (+1.45%, cotización de las 4:00 PM ET); Kitco atribuyó el alza del oro a compras de oportunidad, tensiones en Oriente Medio y una contratación privada modesta, mientras el dólar se acercaba a 105. Los futuros del oro estaban en $3,690.90 (+1.74%) a las 3:38 PM ET (Yahoo Finance).","+1.45% Wed":"+1.45% mié","Gold fut +1.74% 3:38 PM":"Futuros del oro +1.74% 3:38 PM","Dollar near 105":"Dólar cerca de 105","Gold rallies toward $3,700, silver surges as US private hiring stays subdued":"El oro sube hacia $3,700 y la plata se dispara con una contratación privada moderada en EE. UU.","Gold risks falling into the low $3,000s as hawkish Fed fuels dollar rally":"El oro podría caer a la zona baja de $3,000 si una Fed restrictiva impulsa al dólar","Gold futures, 3:38 PM ET":"Futuros del oro, 3:38 PM ET","Spot gold, 9:05 AM ET":"Oro al contado, 9:05 AM ET","Dollar index, 9:56 AM":"Índice dólar, 9:56 AM","Ended Wednesday at $40.25 (+3.15%, 4:00 PM ET quote); Kitco said silver outpaced gold as investors rebuilt positions after heavy November losses, with spot silver at $44.51 (+3.41%) at 9:05 AM ET.":"Terminó el miércoles en $40.25 (+3.15%, cotización de las 4:00 PM ET); Kitco dijo que la plata superó al oro porque los inversionistas reconstruyeron posiciones tras fuertes pérdidas en noviembre, con la plata al contado en $44.51 (+3.41%) a las 9:05 AM ET.","+3.15% Wed":"+3.15% mié","Spot $44.51 9:05 AM":"Contado $44.51 9:05 AM","Rebuilding positions":"Reconstrucción de posiciones","Precious metals briefing: gold toward $3,700 as silver surges":"Informe de metales preciosos: el oro hacia $3,700 y la plata se dispara","Spot silver, 9:05 AM ET":"Plata al contado, 9:05 AM ET","Comex silver, Tue settle":"Plata Comex, cierre del martes"}}
+{
+"run":{
+"mode":"pre",
+"date":"2026-12-03",
+"at":"2026-12-03T14:15:04Z"
+},
+"edition":"Pre-open edition",
+"asofText":"9:14 AM ET",
+"dateText":"Thu · 3 Dec 2026",
+"basis":"Wednesday's close and overnight futures",
+"stories":[
+{
+"title":"S&P 500 futures fall 0.8% as bitcoin plunges on an encryption warning and Nvidia's Senate hearing nears",
+"body":"S&P 500 futures were at 7,353.50 (−0.83%), Nasdaq-100 futures at 27,234.75 (−0.66%) and Dow futures at 50,862 (−0.91%) about 8:55 AM ET, after falling about 1.3% earlier in the morning (Yahoo Finance). Bitcoin slid more than 12% to its lowest since August 2024 after the NSA urged a faster move to post-quantum encryption, sinking crypto stocks and lifting cybersecurity names; Nvidia fell before Jensen Huang's 10 AM ET Senate hearing and Salesforce dropped about 10% on its outlook (Reuters). On Wednesday the S&P 500 ended at 7,401.26 (−0.04%), the Dow at 51,257.32 (+0.63%) and the Nasdaq Composite at 24,689.01 (−0.45%) (JournalArta).",
+"why":"A gap lower into a scheduled 10 AM hearing and the 10 AM ISM report is headline-driven; a rules-based trader waits for SPY's and QQQ's first completed 1-hour closes before treating the gap as direction.",
+"src":[
+"yahoo-live-thu",
+"reuters-fut",
+"jarta-fut"
+],
+"stat":"−0.83%",
+"statK":"S&P 500 futures, ~8:55 AM ET (7,353.50)",
+"color":"down",
+"tag":"macro",
+"tagText":"Close",
+"syms":[
+"SPY",
+"QQQ"
+],
+"t":"2026-12-03T13:55:00Z",
+"img":"nyse"
+},
+{
+"title":"Microsoft falls 2.1% and Alphabet 1.4% before the bell after Big Tech backs the NSA's post-quantum encryption push",
+"body":"Amazon, Apple, Google and Microsoft were among eight companies that signed a statement late Wednesday urging organizations to move to post-quantum cryptography as soon as possible, after a White House, NSA and CISA release said AI companies had disclosed findings that \"impact the security of some cryptography currently in use\" but \"do not present an immediate and widespread threat\" (Bitcoin Magazine). Alphabet's GOOG was at $284.59 (−1.4%) at 8:11 AM ET and Microsoft was down 2.1% before the open (FinanceFeeds); Meta was just over 2% lower pre-market at $633.33 (Longbridge). On Wednesday GOOG closed at $288.49 (−2.73%), Microsoft at $476.54 (+0.23%), Meta at $646.30 (−0.26%) and Amazon at $262.47 (unchanged).",
+"why":"Megacaps are gapping lower on a sector-wide security headline rather than company results; a rules-based trader waits for completed 1-hour closes to see whether Wednesday's lows hold.",
+"src":[
+"ff-goog",
+"bm-pqc",
+"lb-meta",
+"smd"
+],
+"stat":"−1.4%",
+"statK":"GOOG pre-market, 8:11 AM ET ($284.59)",
+"color":"down",
+"tag":"sector",
+"tagText":"Megacaps",
+"syms":[
+"MSFT",
+"GOOG",
+"META",
+"AMZN"
+],
+"t":"2026-12-03T13:11:00Z",
+"img":"microsoft"
+},
+{
+"title":"AMD, Broadcom and Intel slip more than 1% pre-market as Nvidia's hearing nears; Micron edges up after Korea's chip rally",
+"body":"AMD, Broadcom and Intel were each down more than 1% before the open while Micron edged higher, as SK Hynix also rose (Yahoo Finance). In Seoul the Kospi jumped 3.2% with Samsung Electronics up 2.8% and SK Hynix 3.6%, and Tokyo Electron rose 5% in Tokyo (AP). On Wednesday the Philadelphia chip index fell about 2.6% (Saxo); Intel closed at $60.50 (−3.26%), Micron at $719.51 (−1.65%), AMD at $457.75 (−1.28%) and Broadcom at $340.36 (−0.44%).",
+"why":"Chip names are split between Asia's rally and Nvidia's hearing risk; a rules-based trader waits for completed 1-hour closes after the 10 AM hearing begins rather than trading the pre-market split.",
+"src":[
+"yahoo-live-thu",
+"ap-asia",
+"saxo-brew",
+"smd"
+],
+"stat":"−3.26%",
+"statK":"INTC, Wed close ($60.50)",
+"color":"down",
+"tag":"sector",
+"tagText":"Chips",
+"syms":[
+"AMD",
+"AVGO",
+"INTC",
+"MU"
+],
+"t":"2026-12-03T13:55:00Z",
+"img":"chips"
+},
+{
+"title":"Oil drops pre-market as US crude stocks rise; banks face a 10-year yield back at 5.03% after record-low claims",
+"body":"WTI crude was at $85.07 (−2.21%) about 8:55 AM ET and the 10-year Treasury yield at 5.03%, down 5 bp (Yahoo Finance), after US commercial crude inventories rose 3.3 million barrels to 422.2 million in the week to Nov. 27 (Angel One). On Wednesday Chevron closed at $215.67 (+0.96%), Exxon at $163.06 (+0.59%), JPMorgan at $325.10 (+0.31%) and Bank of America at $48.50 (−0.41%), as the energy sector ETF rose 0.84% and financials 0.67% (Market Indicators). In Frankfurt, Commerzbank and Deutsche Bank fell 3.9% and 3.5% on cybersecurity and AI-related worries (Trading Economics).",
+"why":"Energy shares open against a falling oil price and banks against easing yields; a rules-based trader waits for XOM's, CVX's, JPM's and BAC's completed 1-hour closes to confirm direction.",
+"src":[
+"yahoo-live-thu",
+"angel-oil",
+"mi-sectors",
+"te-de",
+"smd"
+],
+"stat":"−2.21%",
+"statK":"WTI crude, ~8:55 AM ET ($85.07)",
+"color":"down",
+"tag":"sector",
+"tagText":"Financials · Energy",
+"syms":[
+"JPM",
+"BAC",
+"XOM",
+"CVX"
+],
+"t":"2026-12-03T13:55:00Z",
+"img":"bank"
+},
+{
+"title":"Nvidia slips 2.7% pre-market before Jensen Huang's 10 AM Senate hearing on chip exports",
+"body":"Nvidia was at $147.67 (−2.67%) at 8:58 AM ET, after falling more than 4% earlier (Yahoo Finance), following Wednesday's close at $151.72 (−3.16%). Huang is the only witness at the Senate Banking Committee's 10 AM ET hearing, \"Protecting America's AI Advantage: Oversight of U.S. Export Controls\" (Admiral Markets). His prepared remarks say Nvidia did not sell chips to customers that diverted them to China (Yahoo Finance). AP said general counsel Tim Teter's closed-door account Wednesday appeared to contradict parts of Huang's earlier testimony, and Newsquawk said the House Intelligence Committee chairman requested a classified hearing with Huang. The Justice Department has subpoenaed the company (Blockonomi).",
+"why":"The hearing is a scheduled headline event during the first trading hour; a rules-based trader waits for NVDA's completed 1-hour closes after it rather than trading the testimony live.",
+"src":[
+"yahoo-live-thu",
+"admiral-nvda",
+"ap-asia",
+"nq-us",
+"blockonomi-movers",
+"smd"
+],
+"stat":"−2.67%",
+"statK":"NVDA pre-market, 8:58 AM ET ($147.67)",
+"color":"down",
+"tag":"sector",
+"tagText":"Company",
+"syms":[
+"NVDA"
+],
+"t":"2026-12-03T13:58:00Z",
+"img":"nvidia"
+},
+{
+"title":"Gold futures jump 2.6% toward $3,780 and silver gains 4% as bitcoin slides",
+"body":"Gold futures were at $3,776.00 (+2.62%) about 8:55 AM ET (Yahoo Finance), after opening at their highest level in two weeks ahead of Friday's jobs report (Yahoo Finance). Spot silver was at $46.41 (+4.11%) pre-market (TradingKey). Citi cut its 0–3 month gold target to $3,700 from $4,500 (Newsquawk), and the dollar index reached 105.00 for the first time since early 2025 (Saxo). On Wednesday GLD closed at $335.41 (+1.45%) and SLV at $40.25 (+3.15%).",
+"why":"The metals are gapping higher on a risk-off morning; a rules-based trader waits for GLD's and SLV's completed 1-hour closes to show whether the gap holds above Wednesday's highs.",
+"src":[
+"yahoo-live-thu",
+"yahoo-gold",
+"tk-pre",
+"nq-us",
+"saxo-qt",
+"h1"
+],
+"stat":"+2.62%",
+"statK":"Gold futures, ~8:55 AM ET ($3,776.00)",
+"color":"up",
+"tag":"sector",
+"tagText":"Metals",
+"syms":[
+"GLD",
+"SLV"
+],
+"t":"2026-12-03T13:55:00Z",
+"img":"gold"
+},
+{
+"title":"Oil reverses lower after Iran's Guards claim more tanker blasts near Hormuz and clashes reach their most intense since summer",
+"body":"Iran's Revolutionary Guards claimed tankers exploded near the Strait of Hormuz, including two north of Khasab, according to ISNA, and the New York Times said the fighting is the most intense since summer; US and Israeli officials said Netanyahu plans strikes on Iranian chemical and nuclear sites (Newsquawk). Saxo said the clashes included attacks on oil-linked tugboats. Brent rose to $95.82 at 7:55 PM ET Wednesday (Angel One) after settling at $95.33 (Saxo), then fell to $94.02 (−1.37%) by about 5:48 AM ET (TipRanks); WTI was at $85.07 (−2.21%) about 8:55 AM ET (Yahoo Finance). On Wednesday USO closed at $145.46 (+1.33%) and Occidental at $56.08 (+0.39%).",
+"why":"Headline-driven oil moves have reversed within hours this week; a rules-based trader waits for USO's and OXY's completed 1-hour closes to confirm direction.",
+"src":[
+"nq-us",
+"saxo-qt",
+"angel-oil",
+"tipranks-thu",
+"yahoo-live-thu",
+"h1"
+],
+"stat":"$94.02",
+"statK":"Brent, ~5:48 AM ET (−1.37%)",
+"color":"down",
+"tag":"geo",
+"tagText":"Geopolitics",
+"syms":[
+"OXY",
+"USO"
+],
+"t":"2026-12-03T10:48:00Z",
+"img":"tanker"
+},
+{
+"title":"VIX jumps back above 20 pre-market after closing Wednesday at 18.38",
+"body":"The Cboe Volatility Index closed Wednesday at 18.38 (−4.6%), with the one-day VIX1D at 13.39, the three-month VIX3M at 20.25, the term structure in contango, SKEW at an elevated 152.80 and VVIX at 86.95 (Saxo). Yahoo Finance's ticker showed the VIX at 20.75 (+12.89%) about 8:55 AM ET as futures fell. Cboe's Mandy Xu wrote on Nov. 30 that implied volatility trades well below realized volatility, with QQQ one-month implied about 21 points below realized.",
+"why":"A higher VIX makes SPY premium more expensive at the open; a rules-based trader plans around today's 10 AM events and Friday's payrolls rather than reacting to the pre-market jump.",
+"src":[
+"saxo-qt",
+"yahoo-live-thu",
+"cboe-vol"
+],
+"stat":"20.75",
+"statK":"VIX, ~8:55 AM ET (+12.89%)",
+"color":"up",
+"tag":"sector",
+"tagText":"Volatility",
+"syms":[
+"SPY"
+],
+"t":"2026-12-03T13:55:00Z",
+"img":"screen"
+},
+{
+"title":"10-year yield eases to 5.03% after jobless claims fall to 181,000; a Fed hike next week is priced at about 91%",
+"body":"The 10-year Treasury yield was at 5.03%, down 5 bp, about 8:55 AM ET (Yahoo Finance), after ending Wednesday near 5.07% with the 2-year near 4.86% (Saxo). CME FedWatch showed a 91.3% probability of a 25 bp hike at the Dec. 9 decision, with the rest on 50 bp (Saxo), and Reuters said traders see about 68% odds of another 25 bp hike in January. The dollar index reached 105.00 for the first time since early 2025 (Saxo); Treasury Secretary Bessent and Japan's Finance Minister Katayama meet online at 9 AM ET as the yen trades near 160–161 per dollar (Newsquawk; Saxo).",
+"why":"Yields and the dollar set the backdrop for rate-sensitive groups into Friday's payrolls; a rules-based trader watches SPY's completed hourly closes rather than anticipating the Fed.",
+"src":[
+"yahoo-live-thu",
+"saxo-qt",
+"saxo-brew",
+"reuters-fut",
+"nq-us"
+],
+"stat":"5.03%",
+"statK":"10-yr yield, ~8:55 AM ET (−5 bp)",
+"color":"down",
+"tag":"fed",
+"tagText":"Rates",
+"syms":[
+"SPY"
+],
+"t":"2026-12-03T13:55:00Z",
+"img":"fed"
+},
+{
+"title":"Kospi jumps 3.2% and Nikkei 1.6% on chip stocks; Europe trades near flat as German banks slide",
+"body":"In Asia on Thursday the Kospi closed up 3.2% at 5,518.27, the Nikkei 225 rose 1.6% to 61,609.90 for a sixth straight gain, and Australia's S&P/ASX 200 gained 0.6% to 9,121.60, while the Hang Seng fell 0.5% to 22,558.15 and the Shanghai Composite 0.3% to 3,656.55 (AP; Trading Economics). In Europe, in-session readings from Trading Economics had the DAX about flat at 25,786.40 (−0.06%) as Commerzbank and Deutsche Bank fell, the FTSE 100 at 10,937.18 (+0.12%) after touching its highest since July, and the CAC 40 up 0.2% at 8,380, a three-month high. The euro-zone final services PMI was 51.4 against 51.2 expected (Newsquawk).",
+"why":"Asia's chip rally did not carry into US futures; a rules-based trader treats overseas moves as context and waits for completed 1-hour US closes.",
+"src":[
+"ap-asia",
+"te-jp",
+"te-de",
+"te-uk",
+"te-fr",
+"nq-us"
+],
+"stat":"+3.2%",
+"statK":"Kospi, Thu close (5,518.27)",
+"color":"up",
+"tag":"global",
+"tagText":"World markets",
+"syms":[
+"MU",
+"NVDA"
+],
+"t":"2026-12-03T11:27:00Z",
+"img":"asia"
+},
+{
+"title":"Jobless claims fall to 181,000, the lowest since May 1969",
+"body":"Initial jobless claims fell 10,000 to 181,000 in the week ended Nov. 28, against 195,000 forecast in a Reuters poll, the lowest since May 1969; continuing claims rose 44,000 to 1.730 million in the week ended Nov. 21 (Reuters via Investing.com). TMGM put the prior week at 191,000, revised from 189,000, and the four-week average at 194,000. Challenger reported 75,321 announced job cuts in November, up from 43,994 in October (Newsquawk). Friday's November payrolls are expected at about 92,000 with unemployment at 4.1% (Saxo).",
+"why":"A strong claims print keeps Friday's payrolls and the Dec. 9 Fed decision in focus; a rules-based trader waits for completed 1-hour closes after the 10 AM ISM release.",
+"src":[
+"inv-claims",
+"tmgm-claims",
+"nq-us",
+"saxo-brew"
+],
+"stat":"181K",
+"statK":"Initial jobless claims, week to Nov. 28",
+"color":"down",
+"tag":"macro",
+"tagText":"Economy",
+"syms":[
+"SPY"
+],
+"t":"2026-12-03T13:30:00Z",
+"img":"dollar"
+},
+{
+"title":"Options: S&P 500 options price a 0.62% move today and 0.91% into Friday's payrolls; Nvidia's implied volatility near a one-year high",
+"body":"Saxo's Dec. 3 quick take said S&P 500 options priced about 46 points (0.62%) for Thursday's expiry and about 67 points (0.91%) for Friday's payrolls expiry, with the Nasdaq-100 volatility index VXN at 26.46 against the VIX's 18.38. Cboe's Mandy Xu wrote on Nov. 30 that SPX options implied roughly a 1.7% one-day move around next week's Fed decision and that options positioning showed little upside chasing. Ahead of this week's hearings, a moomoo Options Chatter column put Nvidia's implied volatility at 69.49%, in the 98th percentile of its past-year range.",
+"why":"Implied moves describe expected ranges, not direction; this is market data, not a signal, and a rules-based trader still waits for completed 1-hour closes.",
+"src":[
+"saxo-qt",
+"cboe-vol",
+"moomoo-nvda"
+],
+"stat":"0.91%",
+"statK":"SPX implied move into Friday (Saxo)",
+"color":"flat",
+"tag":"sector",
+"tagText":"Options",
+"syms":[
+"NVDA"
+],
+"t":"2026-12-03T04:00:00Z",
+"img":"screen2"
+},
+{
+"title":"Ahead: Huang at 10 AM and Tesla's annual meeting at 4 PM today; payrolls Friday; the Fed and Broadcom on Dec. 9",
+"body":"Thursday, Dec. 3: the ISM services index and October factory orders at 10:00 AM ET (Saxo), Jensen Huang's Senate Banking Committee hearing at 10 AM ET (Admiral Markets) and Tesla's annual meeting at 4 PM ET, where Robyn Denholm's re-election is contested and no SpaceX merger is on the ballot (Electrek); Tesla was down 1.8% pre-market (Blockonomi). Friday, Dec. 4: November payrolls (consensus 92,000, unemployment 4.1%) and preliminary University of Michigan sentiment (Saxo), plus Nvidia's reported Form 10-Q deadline (Admiral Markets). The Fed meets Dec. 8–9 with its decision on Dec. 9 (Saxo); Broadcom reports Dec. 9 after the close and Micron on Dec. 17.",
+"why":"Several scheduled catalysts land before the Fed; a rules-based trader marks them and does not treat a pre-release hourly candle as confirmation.",
+"src":[
+"saxo-brew",
+"admiral-nvda",
+"electrek-tsla",
+"blockonomi-movers",
+"avgo-ir",
+"adhoc-mu"
+],
+"stat":"4 PM ET",
+"statK":"Tesla annual meeting, today",
+"color":"flat",
+"tag":"earn",
+"tagText":"Ahead",
+"syms":[
+"TSLA",
+"AVGO"
+],
+"t":"2026-12-03T13:05:00Z",
+"img":"tesla"
+}
+],
+"tone":{
+"on":"RISK-OFF",
+"text":"Risk-off pre-open: index futures are down about 0.7–0.9% as bitcoin slides more than 12% after an NSA warning on AI and encryption, Nvidia slips before Jensen Huang's 10 AM Senate hearing and Salesforce drops on its outlook; gold is up 2.6%, the VIX is back above 20 and the 10-year yield eased to 5.03% after jobless claims fell to 181,000, the lowest since 1969."
+},
+"futures":{
+"text":"Pre-open (about 8:55 AM ET): S&P 500 futures 7,353.50 (−0.83%), Nasdaq-100 futures 27,234.75 (−0.66%), Dow futures 50,862 (−0.91%), after losses of about 1.3% earlier (Yahoo Finance). Wednesday's close: S&P 500 7,401.26 (−0.04%), Dow 51,257.32 (+0.63%), Nasdaq Composite 24,689.01 (−0.45%) (JournalArta).",
+"src":"yahoo-live-thu"
+},
+"global":{
+"asia":{
+"label":"Asia · Thu close",
+"rows":[
+[
+"Nikkei 225",
+"61,609.90",
+1.6
+],
+[
+"KOSPI",
+"5,518.27",
+3.2
+],
+[
+"Hang Seng",
+"22,558.15",
+-0.5
+],
+[
+"Shanghai Composite",
+"3,656.55",
+-0.3
+],
+[
+"ASX 200",
+"9,121.60",
+0.6
+]
+]
+},
+"europe":{
+"label":"Europe · Thu in-session (about 9 AM ET)",
+"rows":[
+[
+"FTSE 100",
+"10,937.18",
+0.12
+],
+[
+"DAX",
+"25,786.40",
+-0.06
+],
+[
+"CAC 40",
+"8,380",
+0.2
+]
+]
+},
+"note":"Asian markets closed mostly higher Thursday: the Kospi jumped 3.2% led by Samsung Electronics and SK Hynix and the Nikkei 225 rose 1.6% for a sixth straight gain, while the Hang Seng fell 0.5% and the Shanghai Composite 0.3% (AP; Trading Economics). In Europe the DAX pared early gains to trade about flat as Commerzbank and Deutsche Bank fell on cybersecurity and AI worries, while the FTSE 100 touched its highest since July (Trading Economics).",
+"noteSrc":"ap-asia",
+"src":"te-de"
+},
+"vol":{
+"vix":"18.38",
+"vixChg":-4.6,
+"vixLabel":"VIX · Wed close",
+"vixPre":"20.75",
+"vixPreChg":12.89,
+"vxn":"26.46",
+"hike":91,
+"hikeNote":"CME FedWatch showed a 91.3% probability of a 25 bp hike at the Dec. 9 decision, with the rest on 50 bp (Saxo); Reuters said traders see about 68% odds of another 25 bp hike in January.",
+"src":"saxo-qt"
+},
+"breadth":{
+"adv":348,
+"dec":198,
+"cw":-0.03,
+"ew":0.47,
+"label":"547 large caps in us-market-data · Wed close (cap weight = SPY, equal weight = RSP)",
+"src":"smd"
+},
+"sectors":[
+[
+"Health care",
+1.65
+],
+[
+"Utilities",
+1.44
+],
+[
+"Staples",
+1.26
+],
+[
+"Energy",
+0.84
+],
+[
+"Financials",
+0.67
+],
+[
+"Real estate",
+0.57
+],
+[
+"Industrials",
+0.5
+],
+[
+"Consumer disc",
+-0.09
+],
+[
+"Materials",
+-0.31
+],
+[
+"Communication",
+-0.32
+],
+[
+"Technology",
+-0.91
+]
+],
+"sectorsSrc":"mi-sectors",
+"sectorsLabel":"Sector ETFs · Wed close",
+"tape":[
+[
+"S&P 500 futures (~8:55 AM)",
+"7,353.50",
+-0.83
+],
+[
+"Nasdaq-100 futures (~8:55 AM)",
+"27,234.75",
+-0.66
+],
+[
+"10-yr yield (~8:55 AM)",
+"5.03%",
+null
+],
+[
+"VIX (~8:55 AM)",
+"20.75",
+12.89
+],
+[
+"WTI crude (~8:55 AM)",
+"$85.07",
+-2.21
+],
+[
+"Brent (~5:48 AM)",
+"$94.02",
+-1.37
+],
+[
+"Gold futures (~8:55 AM)",
+"$3,776.00",
+2.62
+],
+[
+"Silver spot (pre-market)",
+"$46.41",
+4.11
+],
+[
+"Dollar index (5:30 AM)",
+"104.88",
+null
+],
+[
+"Bitcoin (~8:55 AM)",
+"$52,350",
+-12.42
+]
+],
+"tapeSrc":"yahoo-live-thu",
+"tapeLabel":"Thu pre-market · index futures, 10-yr yield, VIX, WTI, gold futures and Bitcoin from Yahoo Finance's live page about 8:55 AM ET; Brent TipRanks about 5:48 AM ET; silver spot TradingKey pre-market; dollar index Newsquawk 5:30 AM ET",
+"ticker":[
+[
+"S&P 500",
+"7,401.26",
+-0.04
+],
+[
+"Nasdaq",
+"24,689.01",
+-0.45
+],
+[
+"Dow",
+"51,257.32",
+0.63
+],
+[
+"VIX",
+"18.38",
+-4.6
+]
+],
+"earnings":[
+[
+"AVGO",
+"Wed 09 Dec · after close",
+"watch",
+"EARNINGS WINDOW",
+"avgo-ir"
+],
+[
+"MU",
+"Thu 17 Dec · after close",
+"watch",
+"EARNINGS WINDOW",
+"adhoc-mu"
+]
+],
+"clock":[
+[
+"8:30 AM",
+"Initial jobless claims (actual 181K)",
+"195K",
+"191K",
+"m"
+],
+[
+"9:00 AM",
+"Bessent–Katayama online meeting",
+"—",
+"—",
+"l"
+],
+[
+"9:30 AM",
+"US market opens",
+"—",
+"—",
+"m"
+],
+[
+"9:45 AM",
+"S&P Global services PMI (final)",
+"—",
+"—",
+"l"
+],
+[
+"10:00 AM",
+"ISM services PMI",
+"—",
+"—",
+"h"
+],
+[
+"10:00 AM",
+"Factory orders (Oct)",
+"—",
+"—",
+"m"
+],
+[
+"10:00 AM",
+"Nvidia's Jensen Huang testifies to the Senate Banking Committee",
+"—",
+"—",
+"h"
+],
+[
+"4:00 PM",
+"US market closes",
+"—",
+"—",
+"m"
+],
+[
+"4:00 PM",
+"Tesla annual shareholder meeting",
+"—",
+"—",
+"m"
+]
+],
+"clockFor":"2026-12-03",
+"clockSrc":"nq-us",
+"maptext":{
+"AAPL":{
+"why":"Closed Wednesday at $350.95 (−0.07%); no source gave a stock-specific reason. Apple was among eight companies, with Amazon, Google and Microsoft, that signed a statement late Wednesday urging a fast switch to post-quantum encryption (Bitcoin Magazine), as index futures fell before the open.",
+"tags":[
+"−0.07% Wed",
+"Post-quantum statement",
+"S&P fut −0.83%"
+],
+"news":[
+{
+"t":"Apple, Google and OpenAI back NSA's urgent push for post-quantum encryption",
+"src":"bm-pqc",
+"d":"3 Dec"
+},
+{
+"t":"Wall Street ends mixed; Nvidia weighs on Nasdaq",
+"src":"gvwire-close",
+"d":"2 Dec"
+}
+]
+},
+"AMZN":{
+"why":"Closed Wednesday at $262.47 (unchanged); no source gave a stock-specific reason. Amazon was among the eight companies that signed a statement urging a fast move to post-quantum encryption after an NSA warning (StockAnalysis; Bitcoin Magazine).",
+"tags":[
+"0.00% Wed",
+"Post-quantum statement"
+],
+"news":[
+{
+"t":"Bitcoin falls 10% and cybersecurity stocks jump as Big Tech urges a fast switch to post-quantum encryption",
+"src":"sa-btc",
+"d":"3 Dec"
+},
+{
+"t":"Apple, Google and OpenAI back NSA's urgent push for post-quantum encryption",
+"src":"bm-pqc",
+"d":"3 Dec"
+}
+]
+},
+"GOOG":{
+"why":"Closed Wednesday at $288.49 (−2.73%) and was at $284.59 (−1.4%) at 8:11 AM ET pre-market, as an NSA warning that AI advances could threaten current cryptography hit tech; Google signed the industry statement urging a faster move to post-quantum encryption (FinanceFeeds).",
+"tags":[
+"−2.73% Wed",
+"Pre-mkt −1.4% 8:11 AM",
+"Baird PT $383"
+],
+"news":[
+{
+"t":"GOOG stock $285: Alphabet extends Wednesday's 2.7% drop",
+"src":"ff-goog",
+"d":"3 Dec"
+},
+{
+"t":"Apple, Google and OpenAI back NSA's urgent push for post-quantum encryption",
+"src":"bm-pqc",
+"d":"3 Dec"
+}
+]
+},
+"META":{
+"why":"Closed Wednesday at $646.30 (−0.26%) and was just over 2% lower pre-market at $633.33 (Longbridge, 6:35 AM ET); no source gave a stock-specific reason, as communication services ETFs fell 0.32% on Wednesday.",
+"tags":[
+"−0.26% Wed",
+"Pre-mkt $633.33"
+],
+"news":[
+{
+"t":"Meta shares drop over 2% in US pre-market trading",
+"src":"lb-meta",
+"d":"3 Dec"
+},
+{
+"t":"Stock market today: Dow, S&P 500, Nasdaq futures drop, crypto plunges amid encryption fears",
+"src":"yahoo-live-thu",
+"d":"3 Dec"
+}
+]
+},
+"MSFT":{
+"why":"Closed Wednesday at $476.54 (+0.23%) and was down 2.1% before the open (FinanceFeeds) after Microsoft joined the industry statement urging a fast switch to post-quantum encryption following an NSA warning (Bitcoin Magazine).",
+"tags":[
+"+0.23% Wed",
+"Pre-mkt −2.1%",
+"Post-quantum statement"
+],
+"news":[
+{
+"t":"GOOG stock $285: Alphabet extends Wednesday's 2.7% drop",
+"src":"ff-goog",
+"d":"3 Dec"
+},
+{
+"t":"Apple, Google and OpenAI back NSA's urgent push for post-quantum encryption",
+"src":"bm-pqc",
+"d":"3 Dec"
+}
+]
+},
+"NFLX":{
+"why":"Closed Wednesday at $60.20 (−1.34%); no source gave a stock-specific reason, as communication services ETFs fell 0.32% and index futures were lower before Thursday's open.",
+"tags":[
+"−1.34% Wed",
+"Comm. svcs −0.32%"
+],
+"news":[
+{
+"t":"Stock market today: Dow, S&P 500, Nasdaq futures drop, crypto plunges amid encryption fears",
+"src":"yahoo-live-thu",
+"d":"3 Dec"
+}
+]
+},
+"NVDA":{
+"why":"Closed Wednesday at $151.72 (−3.16%) and was at $147.67 (−2.67%) at 8:58 AM ET before Jensen Huang's 10 AM ET Senate Banking Committee hearing on export controls (Yahoo Finance); AP said general counsel Tim Teter's account appeared to contradict parts of Huang's earlier testimony.",
+"tags":[
+"−3.16% Wed",
+"Pre-mkt −2.67% 8:58 AM",
+"Senate hearing 10 AM"
+],
+"news":[
+{
+"t":"Stock market today: Dow, S&P 500, Nasdaq futures drop, crypto plunges amid encryption fears",
+"src":"yahoo-live-thu",
+"d":"3 Dec"
+},
+{
+"t":"Jensen Huang Senate hearing 3 Dec: time and Nvidia stock",
+"src":"admiral-nvda",
+"d":"3 Dec"
+},
+{
+"t":"World stocks are mostly higher as the Nvidia inquiry widens in the U.S.",
+"src":"ap-asia",
+"d":"3 Dec"
+}
+]
+},
+"TSLA":{
+"why":"Closed Wednesday at $424.59 (+0.03%) and was down 1.8% pre-market (Blockonomi) before Thursday's 4 PM ET annual meeting, where Robyn Denholm's re-election is contested and no SpaceX merger is on the ballot (Electrek).",
+"tags":[
+"+0.03% Wed",
+"Pre-mkt −1.8%",
+"Annual meeting 4 PM"
+],
+"news":[
+{
+"t":"Today's market movers: Strategy, Coinbase, Nvidia and Salesforce fall as bitcoin hits two-year low",
+"src":"blockonomi-movers",
+"d":"3 Dec"
+},
+{
+"t":"Tesla meeting puts SpaceX merger negotiator Denholm to a vote",
+"src":"electrek-tsla",
+"d":"2 Dec"
+}
+]
+},
+"AMD":{
+"why":"Closed Wednesday at $457.75 (−1.28%) and was down more than 1% pre-market as chip stocks slipped before Nvidia CEO Jensen Huang's Senate hearing (Yahoo Finance).",
+"tags":[
+"−1.28% Wed",
+"Pre-mkt down >1%"
+],
+"news":[
+{
+"t":"Stock market today: Dow, S&P 500, Nasdaq futures drop, crypto plunges amid encryption fears",
+"src":"yahoo-live-thu",
+"d":"3 Dec"
+},
+{
+"t":"Wall Street ends mixed; Nvidia weighs on Nasdaq",
+"src":"gvwire-close",
+"d":"2 Dec"
+}
+]
+},
+"MU":{
+"why":"Closed Wednesday at $719.51 (−1.65%) and edged higher pre-market as SK Hynix rose (Yahoo Finance), after the Kospi jumped 3.2% with Samsung Electronics and SK Hynix higher (AP); Micron reports Dec. 17.",
+"tags":[
+"−1.65% Wed",
+"Pre-mkt edging up",
+"Kospi +3.2%"
+],
+"news":[
+{
+"t":"Stock market today: Dow, S&P 500, Nasdaq futures drop, crypto plunges amid encryption fears",
+"src":"yahoo-live-thu",
+"d":"3 Dec"
+},
+{
+"t":"World stocks are mostly higher as the Nvidia inquiry widens in the U.S.",
+"src":"ap-asia",
+"d":"3 Dec"
+}
+]
+},
+"AVGO":{
+"why":"Closed Wednesday at $340.36 (−0.44%) and was down more than 1% pre-market with other chip names before Nvidia's Senate hearing (Yahoo Finance); Broadcom reports Dec. 9 after the close.",
+"tags":[
+"−0.44% Wed",
+"Pre-mkt down >1%",
+"Earnings Dec 9"
+],
+"news":[
+{
+"t":"Stock market today: Dow, S&P 500, Nasdaq futures drop, crypto plunges amid encryption fears",
+"src":"yahoo-live-thu",
+"d":"3 Dec"
+},
+{
+"t":"Wall Street ends mixed; Nvidia weighs on Nasdaq",
+"src":"gvwire-close",
+"d":"2 Dec"
+}
+]
+},
+"INTC":{
+"why":"Closed Wednesday at $60.50 (−3.26%) as the Philadelphia chip index fell about 2.6% (Saxo), and was down more than 1% pre-market Thursday (Yahoo Finance).",
+"tags":[
+"−3.26% Wed",
+"Pre-mkt down >1%"
+],
+"news":[
+{
+"t":"Stock market today: Dow, S&P 500, Nasdaq futures drop, crypto plunges amid encryption fears",
+"src":"yahoo-live-thu",
+"d":"3 Dec"
+},
+{
+"t":"Morning Brew, December 3, 2026",
+"src":"saxo-brew",
+"d":"3 Dec"
+}
+]
+},
+"JPM":{
+"why":"Closed Wednesday at $325.10 (+0.31%) as financials ETFs rose 0.67%; no source gave a stock-specific reason. The 10-year yield eased to 5.03% pre-market (Yahoo Finance) and German banks fell on cybersecurity and AI worries (Trading Economics).",
+"tags":[
+"+0.31% Wed",
+"Financials +0.67%",
+"10-yr 5.03%"
+],
+"news":[
+{
+"t":"Stock market today: Dow, S&P 500, Nasdaq futures drop, crypto plunges amid encryption fears",
+"src":"yahoo-live-thu",
+"d":"3 Dec"
+},
+{
+"t":"DAX turns almost flat",
+"src":"te-de",
+"d":"3 Dec"
+}
+]
+},
+"BAC":{
+"why":"Closed Wednesday at $48.50 (−0.41%) even as financials ETFs rose 0.67%; no source gave a stock-specific reason. The 10-year yield eased to 5.03% pre-market Thursday (Yahoo Finance).",
+"tags":[
+"−0.41% Wed",
+"10-yr 5.03%"
+],
+"news":[
+{
+"t":"Stock market today: Dow, S&P 500, Nasdaq futures drop, crypto plunges amid encryption fears",
+"src":"yahoo-live-thu",
+"d":"3 Dec"
+},
+{
+"t":"DAX turns almost flat",
+"src":"te-de",
+"d":"3 Dec"
+}
+]
+},
+"SPY":{
+"why":"Closed Wednesday at $738.86 (−0.03%) as the S&P 500 ended at 7,401.26 (−0.04%) (JournalArta); S&P 500 futures were at 7,353.50 (−0.83%) about 8:55 AM ET as bitcoin slid on an NSA encryption warning and Nvidia fell before Huang's hearing (Yahoo Finance).",
+"tags":[
+"−0.03% Wed",
+"S&P fut −0.83%",
+"VIX 20.75"
+],
+"news":[
+{
+"t":"Stock market today: Dow, S&P 500, Nasdaq futures drop, crypto plunges amid encryption fears",
+"src":"yahoo-live-thu",
+"d":"3 Dec"
+},
+{
+"t":"Wall St futures fall as investors await Nvidia CEO Huang's Senate hearing",
+"src":"reuters-fut",
+"d":"3 Dec"
+},
+{
+"t":"S&P 500 risks break below 7,375 as US futures fall 0.7% ahead of open",
+"src":"jarta-fut",
+"d":"3 Dec"
+}
+],
+"ctx":[
+[
+"S&P 500, Wed close",
+"7,401.26",
+-0.04
+],
+[
+"S&P 500 futures, ~8:55 AM ET",
+"7,353.50",
+-0.83
+],
+[
+"VIX, ~8:55 AM ET",
+"20.75",
+12.89
+]
+]
+},
+"QQQ":{
+"why":"Closed Wednesday at $666.26 (−0.56%) as the Nasdaq-100 fell 0.6% to 27,368 (Saxo); Nasdaq-100 futures were at 27,234.75 (−0.66%) about 8:55 AM ET with Microsoft and Nvidia lower pre-market (Yahoo Finance; FinanceFeeds).",
+"tags":[
+"−0.56% Wed",
+"NDX fut −0.66%",
+"VXN 26.46"
+],
+"news":[
+{
+"t":"Stock market today: Dow, S&P 500, Nasdaq futures drop, crypto plunges amid encryption fears",
+"src":"yahoo-live-thu",
+"d":"3 Dec"
+},
+{
+"t":"GOOG stock $285: Alphabet extends Wednesday's 2.7% drop",
+"src":"ff-goog",
+"d":"3 Dec"
+},
+{
+"t":"Morning Brew, December 3, 2026",
+"src":"saxo-brew",
+"d":"3 Dec"
+}
+],
+"ctx":[
+[
+"Nasdaq Composite, Wed close",
+"24,689.01",
+-0.45
+],
+[
+"Nasdaq-100 futures, ~8:55 AM ET",
+"27,234.75",
+-0.66
+],
+[
+"VXN, Wed close",
+"26.46",
+null
+]
+]
+},
+"GLD":{
+"why":"Closed Wednesday at $335.41 (+1.45%); gold futures were at $3,776.00 (+2.62%) about 8:55 AM ET (Yahoo Finance) after opening at a two-week high ahead of Friday's jobs report, even as Citi cut its 0–3 month target to $3,700 (Newsquawk).",
+"tags":[
+"+1.45% Wed",
+"Gold fut +2.62%",
+"Citi target $3,700"
+],
+"news":[
+{
+"t":"Gold prices today, Thursday, December 3, 2026: gold prices firm ahead of tomorrow's employment report",
+"src":"yahoo-gold",
+"d":"3 Dec"
+},
+{
+"t":"Newsquawk Daily US Opening News, 3 December 2026",
+"src":"nq-us",
+"d":"3 Dec"
+}
+],
+"ctx":[
+[
+"Gold futures, ~8:55 AM ET",
+"$3,776.00",
+2.62
+],
+[
+"Dollar index, 5:30 AM ET",
+"104.88",
+null
+],
+[
+"10-yr yield, ~8:55 AM ET",
+"5.03%",
+null
+]
+]
+},
+"SLV":{
+"why":"Closed Wednesday at $40.25 (+3.15%); spot silver was at $46.41 (+4.11%) pre-market Thursday (TradingKey), with spot silver outperforming in early trade (Newsquawk).",
+"tags":[
+"+3.15% Wed",
+"Silver +4.11% pre-mkt"
+],
+"news":[
+{
+"t":"US pre-market: bitcoin plunges over 11%, Salesforce tumbles over 10%, gold tops $3,700",
+"src":"tk-pre",
+"d":"3 Dec"
+},
+{
+"t":"Newsquawk Daily US Opening News, 3 December 2026",
+"src":"nq-us",
+"d":"3 Dec"
+}
+],
+"ctx":[
+[
+"Silver spot, pre-market",
+"$46.41",
+4.11
+],
+[
+"Gold futures, ~8:55 AM ET",
+"$3,776.00",
+2.62
+]
+]
+},
+"CVX":{
+"why":"Closed Wednesday at $215.67 (+0.96%) as energy ETFs rose 0.84%; oil fell pre-market Thursday, with WTI at $85.07 (−2.21%) about 8:55 AM ET (Yahoo Finance), after US crude inventories rose 3.3 million barrels (Angel One).",
+"tags":[
+"+0.96% Wed",
+"WTI −2.21% pre-mkt"
+],
+"news":[
+{
+"t":"Stock market today: Dow, S&P 500, Nasdaq futures drop, crypto plunges amid encryption fears",
+"src":"yahoo-live-thu",
+"d":"3 Dec"
+},
+{
+"t":"Crude oil prices extend three-day rally as US-Iran clashes raise Strait of Hormuz supply concerns",
+"src":"angel-oil",
+"d":"3 Dec"
+}
+],
+"ctx":[
+[
+"WTI crude, ~8:55 AM ET",
+"$85.07",
+-2.21
+],
+[
+"Brent, ~5:48 AM ET",
+"$94.02",
+-1.37
+],
+[
+"Brent, Wed settle",
+"$95.33",
+null
+]
+]
+},
+"OXY":{
+"why":"Closed Wednesday at $56.08 (+0.39%); oil turned lower pre-market Thursday, with Brent at $94.02 (−1.37%) about 5:48 AM ET (TipRanks), despite Iran's Guards claiming more tanker blasts near Hormuz (Newsquawk).",
+"tags":[
+"+0.39% Wed",
+"Brent −1.37% early",
+"Hormuz"
+],
+"news":[
+{
+"t":"Newsquawk Daily US Opening News, 3 December 2026",
+"src":"nq-us",
+"d":"3 Dec"
+},
+{
+"t":"Crude oil prices extend three-day rally as US-Iran clashes raise Strait of Hormuz supply concerns",
+"src":"angel-oil",
+"d":"3 Dec"
+}
+],
+"ctx":[
+[
+"Brent, ~5:48 AM ET",
+"$94.02",
+-1.37
+],
+[
+"WTI crude, ~8:55 AM ET",
+"$85.07",
+-2.21
+],
+[
+"Brent, Wed settle",
+"$95.33",
+null
+]
+]
+},
+"XOM":{
+"why":"Closed Wednesday at $163.06 (+0.59%) as energy ETFs rose 0.84%; WTI was at $85.07 (−2.21%) about 8:55 AM ET (Yahoo Finance) as US crude stocks rose to 422.2 million barrels (Angel One).",
+"tags":[
+"+0.59% Wed",
+"WTI −2.21% pre-mkt"
+],
+"news":[
+{
+"t":"Stock market today: Dow, S&P 500, Nasdaq futures drop, crypto plunges amid encryption fears",
+"src":"yahoo-live-thu",
+"d":"3 Dec"
+},
+{
+"t":"Crude oil prices extend three-day rally as US-Iran clashes raise Strait of Hormuz supply concerns",
+"src":"angel-oil",
+"d":"3 Dec"
+}
+],
+"ctx":[
+[
+"WTI crude, ~8:55 AM ET",
+"$85.07",
+-2.21
+],
+[
+"Brent, ~5:48 AM ET",
+"$94.02",
+-1.37
+]
+]
+},
+"USO":{
+"why":"Closed Wednesday at $145.46 (+1.33%) after Brent settled at $95.33 (Saxo); oil reversed lower Thursday, with WTI at $85.07 (−2.21%) about 8:55 AM ET (Yahoo Finance), as US crude stocks rose even as Iran's Guards claimed more tanker blasts near Hormuz (Angel One; Newsquawk).",
+"tags":[
+"+1.33% Wed",
+"WTI −2.21% pre-mkt",
+"Hormuz"
+],
+"news":[
+{
+"t":"Newsquawk Daily US Opening News, 3 December 2026",
+"src":"nq-us",
+"d":"3 Dec"
+},
+{
+"t":"Crude oil prices extend three-day rally as US-Iran clashes raise Strait of Hormuz supply concerns",
+"src":"angel-oil",
+"d":"3 Dec"
+},
+{
+"t":"Market Quick Take: Jensen Huang Senate hearing, Bessent–Katayama meeting in focus",
+"src":"saxo-qt",
+"d":"3 Dec"
+}
+],
+"ctx":[
+[
+"WTI crude, ~8:55 AM ET",
+"$85.07",
+-2.21
+],
+[
+"Brent, ~5:48 AM ET",
+"$94.02",
+-1.37
+],
+[
+"Brent, Wed settle",
+"$95.33",
+null
+]
+]
+}
+},
+"sources":{
+"h1":{
+"name":"Structure One feed (GitHub) · Yahoo Finance data",
+"url":"https://github.com/STRUCTUREONETRADE/structure-one-feed"
+},
+"smd":{
+"name":"us-market-data (GitHub) · daily closes, updated after each session",
+"url":"https://github.com/sungholee0221-ops/us-market-data"
+},
+"yahoo-live-thu":{
+"name":"Yahoo Finance · Stock market today: Dow, S&P 500, Nasdaq futures drop, crypto plunges amid encryption fears",
+"url":"https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html"
+},
+"reuters-fut":{
+"name":"Yahoo Finance (Reuters) · Wall St futures fall as investors await Nvidia CEO Huang's Senate hearing",
+"url":"https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html"
+},
+"jarta-fut":{
+"name":"JournalArta · S&P 500 risks break below 7,375 as US futures fall 0.7% ahead of open",
+"url":"https://journalarta.com/en/2026/12/03/sp-500-risks-break-below-7375-as-us-futures-fall-0-7-ahead-of-open/"
+},
+"ap-asia":{
+"name":"BNN Bloomberg (AP) · World stocks are mostly higher as the Nvidia inquiry widens in the U.S.",
+"url":"https://www.bnnbloomberg.ca/markets/2026/12/03/world-stocks-are-mostly-higher-as-the-nvidia-inquiry-widens-in-the-us/"
+},
+"ff-goog":{
+"name":"FinanceFeeds · GOOG stock $285: Alphabet extends Wednesday's 2.7% drop",
+"url":"https://financefeeds.com/alphabet-goog-stock-285-thursday-extends-wednesday-drop-bull-298-bear-272"
+},
+"bm-pqc":{
+"name":"Bitcoin Magazine · Apple, Google and OpenAI back NSA's post-quantum push",
+"url":"https://bitcoinmagazine.com/news/tech-giants-back-nsa-post-quantum-push"
+},
+"sa-btc":{
+"name":"StockAnalysis · Bitcoin falls 10% and cybersecurity stocks jump as Big Tech urges a fast switch to post-quantum encryption",
+"url":"https://stockanalysis.com/news/bitcoin-sinks-cybersecurity-stocks-jump-big-tech-encryption/"
+},
+"lb-meta":{
+"name":"Longbridge · Meta shares drop over 2% in US pre-market trading",
+"url":"https://longbridge.com/en/news/307610500"
+},
+"blockonomi-movers":{
+"name":"Blockonomi · Today's market movers: Strategy, Coinbase, Nvidia and Salesforce fall as bitcoin hits two-year low",
+"url":"https://blockonomi.com/todays-market-movers-strategy-coinbase-nvidia-and-salesforce-fall-as-bitcoin-hits-two-year-low/"
+},
+"saxo-qt":{
+"name":"Saxo · Market Quick Take, 3 December 2026",
+"url":"https://www.home.saxo/content/articles/macro/market-quick-take---jensen-huang-senate-hearing-bessent-katayama-meeting-in-focus---3-december-2026-03122026"
+},
+"saxo-brew":{
+"name":"Saxo · Morning Brew, December 3, 2026",
+"url":"https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-3-2026-03122026"
+},
+"mi-sectors":{
+"name":"Market Indicators · Sector performance (SPDR ETFs)",
+"url":"https://marketindicators.net/sectors"
+},
+"te-de":{
+"name":"Trading Economics · Germany stock market (DAX)",
+"url":"https://tradingeconomics.com/germany/stock-market"
+},
+"te-uk":{
+"name":"Trading Economics · United Kingdom stock market (FTSE 100)",
+"url":"https://tradingeconomics.com/united-kingdom/stock-market"
+},
+"te-fr":{
+"name":"Trading Economics · France stock market (CAC 40)",
+"url":"https://tradingeconomics.com/france/stock-market"
+},
+"te-jp":{
+"name":"Trading Economics · Japan stock market (Nikkei 225)",
+"url":"https://tradingeconomics.com/japan/stock-market"
+},
+"nq-us":{
+"name":"Newsquawk · Daily US Opening News, 3 December 2026",
+"url":"https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---3rd-december-2026"
+},
+"angel-oil":{
+"name":"Angel One · Crude oil prices extend three-day rally as US-Iran clashes raise Strait of Hormuz supply concerns",
+"url":"https://www.angelone.in/news/commodities/crude-oil-prices-extend-three-day-rally-as-us-iran-clashes-raise-strait-of-hormuz-supply-concerns-december-3-2026"
+},
+"tipranks-thu":{
+"name":"TipRanks · Stock market today, Dec. 3: Wall Street cautious ahead of Jensen Huang's public testimony",
+"url":"https://www.tipranks.com/news/stock-market-today-dec-3-wall-street-cautious-ahead-of-jensen-huangs-public-testimony"
+},
+"tk-pre":{
+"name":"TradingKey · US pre-market: bitcoin plunges over 11%, Salesforce tumbles over 10%, gold tops $3,700",
+"url":"https://www.tradingkey.com/analysis/stocks/us-stocks/262333276-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-btc-eth-adp-tradingkey"
+},
+"yahoo-gold":{
+"name":"Yahoo Finance · Gold prices today, Thursday, December 3, 2026",
+"url":"https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-thursday-december-3-2026-gold-prices-firm-ahead-of-tomorrows-employment-report-121909968.html"
+},
+"admiral-nvda":{
+"name":"Admiral Markets · Jensen Huang Senate hearing 3 Dec: time and Nvidia stock",
+"url":"https://admiralmarkets.com/analytics/traders-blog/jensen-huang-congress-testimony-december-1-nvidia-stock"
+},
+"inv-claims":{
+"name":"Investing.com (Reuters) · US weekly jobless claims drop to more than 57-year low",
+"url":"https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579"
+},
+"tmgm-claims":{
+"name":"TMGM · US initial jobless claims dropped to 181K last week",
+"url":"https://www.tmgm.com/en/analysis/market-news/article/us-initial-jobless-claims-dropped-to-181k-last-week-202612031339"
+},
+"cboe-vol":{
+"name":"Cboe · Week of 11/30/2026: VIX falls, but the options market isn't buying the rebound",
+"url":"https://www.cboe.com/insights/posts/week-of-11-30-2026-vix-falls-but-the-options-market-isnt-buying-the-rebound/"
+},
+"moomoo-nvda":{
+"name":"moomoo · Nvidia options still expensive as export controls tighten ahead of hearings: Options Chatter",
+"url":"https://www.moomoo.com/community/feed/nvidia-options-mear-most-expensive-in-a-year-as-export-117706116628885"
+},
+"electrek-tsla":{
+"name":"Electrek · Tesla meeting puts SpaceX merger negotiator Denholm to a vote",
+"url":"https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/"
+},
+"avgo-ir":{
+"name":"Broadcom IR · Q4 results date",
+"url":"https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+},
+"adhoc-mu":{
+"name":"ad-hoc-news · Micron sets fiscal first-quarter results date",
+"url":"https://www.ad-hoc-news.de/boerse/news/corporate-news/micron-technology-stock-sets-fiscal-first-quarter-results-date/70540016"
+},
+"gvwire-close":{
+"name":"GV Wire (Reuters) · Wall Street ends mixed; Nvidia weighs on Nasdaq",
+"url":"https://gvwire.com/2026/12/02/wall-street-ends-mixed-nvidia-weighs-on-nasdaq/"
+}
+},
+"es":{
+"Pre-open edition":"Edición previa a la apertura",
+"Thu · 3 Dec 2026":"Jue · 3 dic 2026",
+"Wednesday's close and overnight futures":"Cierre del miércoles y futuros de la noche",
+"S&P 500 futures fall 0.8% as bitcoin plunges on an encryption warning and Nvidia's Senate hearing nears":"Los futuros del S&P 500 caen 0.8% mientras el bitcoin se desploma por una alerta de cifrado y se acerca la audiencia de Nvidia en el Senado",
+"S&P 500 futures were at 7,353.50 (−0.83%), Nasdaq-100 futures at 27,234.75 (−0.66%) and Dow futures at 50,862 (−0.91%) about 8:55 AM ET, after falling about 1.3% earlier in the morning (Yahoo Finance). Bitcoin slid more than 12% to its lowest since August 2024 after the NSA urged a faster move to post-quantum encryption, sinking crypto stocks and lifting cybersecurity names; Nvidia fell before Jensen Huang's 10 AM ET Senate hearing and Salesforce dropped about 10% on its outlook (Reuters). On Wednesday the S&P 500 ended at 7,401.26 (−0.04%), the Dow at 51,257.32 (+0.63%) and the Nasdaq Composite at 24,689.01 (−0.45%) (JournalArta).":"Los futuros del S&P 500 estaban en 7,353.50 (−0.83%), los del Nasdaq-100 en 27,234.75 (−0.66%) y los del Dow en 50,862 (−0.91%) hacia las 8:55 AM ET, tras caer cerca de 1.3% más temprano (Yahoo Finance). El bitcoin se hundió más de 12% a su nivel más bajo desde agosto de 2024 después de que la NSA pidió acelerar el paso al cifrado poscuántico, lo que golpeó a las acciones cripto e impulsó a las de ciberseguridad; Nvidia bajó antes de la audiencia de Jensen Huang en el Senado a las 10 AM ET y Salesforce cayó cerca de 10% por su previsión (Reuters). El miércoles el S&P 500 cerró en 7,401.26 (−0.04%), el Dow en 51,257.32 (+0.63%) y el Nasdaq Composite en 24,689.01 (−0.45%) (JournalArta).",
+"A gap lower into a scheduled 10 AM hearing and the 10 AM ISM report is headline-driven; a rules-based trader waits for SPY's and QQQ's first completed 1-hour closes before treating the gap as direction.":"Un gap a la baja antes de una audiencia programada a las 10 AM y del ISM de las 10 AM responde a titulares; un trader basado en reglas espera los primeros cierres completos de 1 hora de SPY y QQQ antes de tomar el gap como dirección.",
+"S&P 500 futures, ~8:55 AM ET (7,353.50)":"Futuros del S&P 500, ~8:55 AM ET (7,353.50)",
+"Close":"Cierre",
+"Microsoft falls 2.1% and Alphabet 1.4% before the bell after Big Tech backs the NSA's post-quantum encryption push":"Microsoft cae 2.1% y Alphabet 1.4% antes de la campana después de que las grandes tecnológicas respaldaran el impulso de la NSA al cifrado poscuántico",
+"Amazon, Apple, Google and Microsoft were among eight companies that signed a statement late Wednesday urging organizations to move to post-quantum cryptography as soon as possible, after a White House, NSA and CISA release said AI companies had disclosed findings that \"impact the security of some cryptography currently in use\" but \"do not present an immediate and widespread threat\" (Bitcoin Magazine). Alphabet's GOOG was at $284.59 (−1.4%) at 8:11 AM ET and Microsoft was down 2.1% before the open (FinanceFeeds); Meta was just over 2% lower pre-market at $633.33 (Longbridge). On Wednesday GOOG closed at $288.49 (−2.73%), Microsoft at $476.54 (+0.23%), Meta at $646.30 (−0.26%) and Amazon at $262.47 (unchanged).":"Amazon, Apple, Google y Microsoft estuvieron entre las ocho empresas que firmaron el miércoles por la noche un comunicado que pide a las organizaciones pasar al cifrado poscuántico lo antes posible, luego de que un comunicado de la Casa Blanca, la NSA y CISA dijera que empresas de IA revelaron hallazgos que \"afectan la seguridad de parte de la criptografía en uso\" pero que \"no representan una amenaza inmediata y generalizada\" (Bitcoin Magazine). GOOG de Alphabet estaba en $284.59 (−1.4%) a las 8:11 AM ET y Microsoft bajaba 2.1% antes de la apertura (FinanceFeeds); Meta caía algo más de 2% en preapertura a $633.33 (Longbridge). El miércoles GOOG cerró en $288.49 (−2.73%), Microsoft en $476.54 (+0.23%), Meta en $646.30 (−0.26%) y Amazon en $262.47 (sin cambios).",
+"Megacaps are gapping lower on a sector-wide security headline rather than company results; a rules-based trader waits for completed 1-hour closes to see whether Wednesday's lows hold.":"Las megacaps abren con gap a la baja por un titular de seguridad de todo el sector y no por resultados; un trader basado en reglas espera cierres completos de 1 hora para ver si se sostienen los mínimos del miércoles.",
+"GOOG pre-market, 8:11 AM ET ($284.59)":"GOOG en preapertura, 8:11 AM ET ($284.59)",
+"Megacaps":"Megacaps",
+"AMD, Broadcom and Intel slip more than 1% pre-market as Nvidia's hearing nears; Micron edges up after Korea's chip rally":"AMD, Broadcom e Intel bajan más de 1% en preapertura ante la audiencia de Nvidia; Micron sube levemente tras el repunte de chips en Corea",
+"AMD, Broadcom and Intel were each down more than 1% before the open while Micron edged higher, as SK Hynix also rose (Yahoo Finance). In Seoul the Kospi jumped 3.2% with Samsung Electronics up 2.8% and SK Hynix 3.6%, and Tokyo Electron rose 5% in Tokyo (AP). On Wednesday the Philadelphia chip index fell about 2.6% (Saxo); Intel closed at $60.50 (−3.26%), Micron at $719.51 (−1.65%), AMD at $457.75 (−1.28%) and Broadcom at $340.36 (−0.44%).":"AMD, Broadcom e Intel bajaban cada una más de 1% antes de la apertura, mientras Micron subía levemente y SK Hynix también avanzaba (Yahoo Finance). En Seúl el Kospi saltó 3.2%, con Samsung Electronics arriba 2.8% y SK Hynix 3.6%, y Tokyo Electron subió 5% en Tokio (AP). El miércoles el índice de chips de Filadelfia cayó cerca de 2.6% (Saxo); Intel cerró en $60.50 (−3.26%), Micron en $719.51 (−1.65%), AMD en $457.75 (−1.28%) y Broadcom en $340.36 (−0.44%).",
+"Chip names are split between Asia's rally and Nvidia's hearing risk; a rules-based trader waits for completed 1-hour closes after the 10 AM hearing begins rather than trading the pre-market split.":"Los chips están divididos entre el repunte de Asia y el riesgo de la audiencia de Nvidia; un trader basado en reglas espera cierres completos de 1 hora después de que empiece la audiencia de las 10 AM en lugar de operar la división de la preapertura.",
+"INTC, Wed close ($60.50)":"INTC, cierre del miércoles ($60.50)",
+"Chips":"Chips",
+"Oil drops pre-market as US crude stocks rise; banks face a 10-year yield back at 5.03% after record-low claims":"El petróleo cae en preapertura al subir los inventarios de crudo de EE. UU.; los bancos enfrentan un rendimiento a 10 años de nuevo en 5.03% tras solicitudes de desempleo en mínimos",
+"WTI crude was at $85.07 (−2.21%) about 8:55 AM ET and the 10-year Treasury yield at 5.03%, down 5 bp (Yahoo Finance), after US commercial crude inventories rose 3.3 million barrels to 422.2 million in the week to Nov. 27 (Angel One). On Wednesday Chevron closed at $215.67 (+0.96%), Exxon at $163.06 (+0.59%), JPMorgan at $325.10 (+0.31%) and Bank of America at $48.50 (−0.41%), as the energy sector ETF rose 0.84% and financials 0.67% (Market Indicators). In Frankfurt, Commerzbank and Deutsche Bank fell 3.9% and 3.5% on cybersecurity and AI-related worries (Trading Economics).":"El crudo WTI estaba en $85.07 (−2.21%) hacia las 8:55 AM ET y el rendimiento del Tesoro a 10 años en 5.03%, 5 pb menos (Yahoo Finance), después de que los inventarios comerciales de crudo de EE. UU. subieron 3.3 millones de barriles a 422.2 millones en la semana al 27 de noviembre (Angel One). El miércoles Chevron cerró en $215.67 (+0.96%), Exxon en $163.06 (+0.59%), JPMorgan en $325.10 (+0.31%) y Bank of America en $48.50 (−0.41%), mientras el ETF del sector energía subió 0.84% y el financiero 0.67% (Market Indicators). En Fráncfort, Commerzbank y Deutsche Bank cayeron 3.9% y 3.5% por preocupaciones de ciberseguridad e IA (Trading Economics).",
+"Energy shares open against a falling oil price and banks against easing yields; a rules-based trader waits for XOM's, CVX's, JPM's and BAC's completed 1-hour closes to confirm direction.":"Las energéticas abren contra un petróleo a la baja y los bancos contra rendimientos que ceden; un trader basado en reglas espera los cierres completos de 1 hora de XOM, CVX, JPM y BAC para confirmar la dirección.",
+"WTI crude, ~8:55 AM ET ($85.07)":"Crudo WTI, ~8:55 AM ET ($85.07)",
+"Financials · Energy":"Financieras · Energía",
+"Nvidia slips 2.7% pre-market before Jensen Huang's 10 AM Senate hearing on chip exports":"Nvidia baja 2.7% en preapertura antes de la audiencia de Jensen Huang en el Senado a las 10 AM sobre exportaciones de chips",
+"Nvidia was at $147.67 (−2.67%) at 8:58 AM ET, after falling more than 4% earlier (Yahoo Finance), following Wednesday's close at $151.72 (−3.16%). Huang is the only witness at the Senate Banking Committee's 10 AM ET hearing, \"Protecting America's AI Advantage: Oversight of U.S. Export Controls\" (Admiral Markets). His prepared remarks say Nvidia did not sell chips to customers that diverted them to China (Yahoo Finance). AP said general counsel Tim Teter's closed-door account Wednesday appeared to contradict parts of Huang's earlier testimony, and Newsquawk said the House Intelligence Committee chairman requested a classified hearing with Huang. The Justice Department has subpoenaed the company (Blockonomi).":"Nvidia estaba en $147.67 (−2.67%) a las 8:58 AM ET, tras caer más de 4% más temprano (Yahoo Finance), luego del cierre del miércoles en $151.72 (−3.16%). Huang es el único testigo en la audiencia del Comité Bancario del Senado a las 10 AM ET, \"Protecting America's AI Advantage: Oversight of U.S. Export Controls\" (Admiral Markets). Sus palabras preparadas dicen que Nvidia no vendió chips a clientes que los desviaron a China (Yahoo Finance). AP dijo que la declaración a puerta cerrada del abogado general Tim Teter el miércoles pareció contradecir partes del testimonio previo de Huang, y Newsquawk informó que el presidente del Comité de Inteligencia de la Cámara pidió una audiencia clasificada con Huang. El Departamento de Justicia citó a la empresa (Blockonomi).",
+"The hearing is a scheduled headline event during the first trading hour; a rules-based trader waits for NVDA's completed 1-hour closes after it rather than trading the testimony live.":"La audiencia es un evento programado durante la primera hora de operaciones; un trader basado en reglas espera los cierres completos de 1 hora de NVDA después de ella en lugar de operar el testimonio en vivo.",
+"NVDA pre-market, 8:58 AM ET ($147.67)":"NVDA en preapertura, 8:58 AM ET ($147.67)",
+"Company":"Empresa",
+"Gold futures jump 2.6% toward $3,780 and silver gains 4% as bitcoin slides":"Los futuros del oro saltan 2.6% hacia $3,780 y la plata gana 4% mientras cae el bitcoin",
+"Gold futures were at $3,776.00 (+2.62%) about 8:55 AM ET (Yahoo Finance), after opening at their highest level in two weeks ahead of Friday's jobs report (Yahoo Finance). Spot silver was at $46.41 (+4.11%) pre-market (TradingKey). Citi cut its 0–3 month gold target to $3,700 from $4,500 (Newsquawk), and the dollar index reached 105.00 for the first time since early 2025 (Saxo). On Wednesday GLD closed at $335.41 (+1.45%) and SLV at $40.25 (+3.15%).":"Los futuros del oro estaban en $3,776.00 (+2.62%) hacia las 8:55 AM ET (Yahoo Finance), después de abrir en su nivel más alto en dos semanas antes del informe de empleo del viernes (Yahoo Finance). La plata al contado estaba en $46.41 (+4.11%) en preapertura (TradingKey). Citi recortó su objetivo para el oro a 0–3 meses a $3,700 desde $4,500 (Newsquawk), y el índice del dólar llegó a 105.00 por primera vez desde inicios de 2025 (Saxo). El miércoles GLD cerró en $335.41 (+1.45%) y SLV en $40.25 (+3.15%).",
+"The metals are gapping higher on a risk-off morning; a rules-based trader waits for GLD's and SLV's completed 1-hour closes to show whether the gap holds above Wednesday's highs.":"Los metales abren con gap al alza en una mañana de aversión al riesgo; un trader basado en reglas espera los cierres completos de 1 hora de GLD y SLV para ver si el gap se sostiene sobre los máximos del miércoles.",
+"Gold futures, ~8:55 AM ET ($3,776.00)":"Futuros del oro, ~8:55 AM ET ($3,776.00)",
+"Metals":"Metales",
+"Oil reverses lower after Iran's Guards claim more tanker blasts near Hormuz and clashes reach their most intense since summer":"El petróleo se da vuelta a la baja tras nuevas explosiones de petroleros cerca de Ormuz reclamadas por la Guardia de Irán y choques en su punto más intenso desde el verano",
+"Iran's Revolutionary Guards claimed tankers exploded near the Strait of Hormuz, including two north of Khasab, according to ISNA, and the New York Times said the fighting is the most intense since summer; US and Israeli officials said Netanyahu plans strikes on Iranian chemical and nuclear sites (Newsquawk). Saxo said the clashes included attacks on oil-linked tugboats. Brent rose to $95.82 at 7:55 PM ET Wednesday (Angel One) after settling at $95.33 (Saxo), then fell to $94.02 (−1.37%) by about 5:48 AM ET (TipRanks); WTI was at $85.07 (−2.21%) about 8:55 AM ET (Yahoo Finance). On Wednesday USO closed at $145.46 (+1.33%) and Occidental at $56.08 (+0.39%).":"La Guardia Revolucionaria de Irán afirmó que petroleros explotaron cerca del estrecho de Ormuz, incluidos dos al norte de Khasab, según ISNA, y el New York Times dijo que los combates son los más intensos desde el verano; funcionarios de EE. UU. e Israel dijeron que Netanyahu planea ataques contra instalaciones químicas y nucleares iraníes (Newsquawk). Saxo dijo que los choques incluyeron ataques a remolcadores vinculados al petróleo. El Brent subió a $95.82 a las 7:55 PM ET del miércoles (Angel One) tras cerrar en $95.33 (Saxo), y luego cayó a $94.02 (−1.37%) hacia las 5:48 AM ET (TipRanks); el WTI estaba en $85.07 (−2.21%) hacia las 8:55 AM ET (Yahoo Finance). El miércoles USO cerró en $145.46 (+1.33%) y Occidental en $56.08 (+0.39%).",
+"Headline-driven oil moves have reversed within hours this week; a rules-based trader waits for USO's and OXY's completed 1-hour closes to confirm direction.":"Los movimientos del petróleo impulsados por titulares se han revertido en horas esta semana; un trader basado en reglas espera los cierres completos de 1 hora de USO y OXY para confirmar la dirección.",
+"Brent, ~5:48 AM ET (−1.37%)":"Brent, ~5:48 AM ET (−1.37%)",
+"Geopolitics":"Geopolítica",
+"VIX jumps back above 20 pre-market after closing Wednesday at 18.38":"El VIX vuelve a superar 20 en preapertura tras cerrar el miércoles en 18.38",
+"The Cboe Volatility Index closed Wednesday at 18.38 (−4.6%), with the one-day VIX1D at 13.39, the three-month VIX3M at 20.25, the term structure in contango, SKEW at an elevated 152.80 and VVIX at 86.95 (Saxo). Yahoo Finance's ticker showed the VIX at 20.75 (+12.89%) about 8:55 AM ET as futures fell. Cboe's Mandy Xu wrote on Nov. 30 that implied volatility trades well below realized volatility, with QQQ one-month implied about 21 points below realized.":"El índice de volatilidad de Cboe cerró el miércoles en 18.38 (−4.6%), con el VIX1D de un día en 13.39, el VIX3M de tres meses en 20.25, la estructura temporal en contango, el SKEW elevado en 152.80 y el VVIX en 86.95 (Saxo). El indicador de Yahoo Finance mostraba el VIX en 20.75 (+12.89%) hacia las 8:55 AM ET mientras caían los futuros. Mandy Xu, de Cboe, escribió el 30 de noviembre que la volatilidad implícita está muy por debajo de la realizada, con la implícita a un mes de QQQ unos 21 puntos por debajo de la realizada.",
+"A higher VIX makes SPY premium more expensive at the open; a rules-based trader plans around today's 10 AM events and Friday's payrolls rather than reacting to the pre-market jump.":"Un VIX más alto encarece la prima de SPY en la apertura; un trader basado en reglas planifica en torno a los eventos de las 10 AM de hoy y la nómina del viernes en lugar de reaccionar al salto de la preapertura.",
+"VIX, ~8:55 AM ET (+12.89%)":"VIX, ~8:55 AM ET (+12.89%)",
+"Volatility":"Volatilidad",
+"10-year yield eases to 5.03% after jobless claims fall to 181,000; a Fed hike next week is priced at about 91%":"El rendimiento a 10 años cede a 5.03% tras bajar las solicitudes de desempleo a 181,000; una subida de la Fed la próxima semana se descuenta en torno a 91%",
+"The 10-year Treasury yield was at 5.03%, down 5 bp, about 8:55 AM ET (Yahoo Finance), after ending Wednesday near 5.07% with the 2-year near 4.86% (Saxo). CME FedWatch showed a 91.3% probability of a 25 bp hike at the Dec. 9 decision, with the rest on 50 bp (Saxo), and Reuters said traders see about 68% odds of another 25 bp hike in January. The dollar index reached 105.00 for the first time since early 2025 (Saxo); Treasury Secretary Bessent and Japan's Finance Minister Katayama meet online at 9 AM ET as the yen trades near 160–161 per dollar (Newsquawk; Saxo).":"El rendimiento del Tesoro a 10 años estaba en 5.03%, 5 pb menos, hacia las 8:55 AM ET (Yahoo Finance), tras cerrar el miércoles cerca de 5.07% con el de 2 años cerca de 4.86% (Saxo). CME FedWatch mostraba 91.3% de probabilidad de una subida de 25 pb en la decisión del 9 de diciembre, con el resto en 50 pb (Saxo), y Reuters dijo que los operadores ven cerca de 68% de probabilidad de otra subida de 25 pb en enero. El índice del dólar llegó a 105.00 por primera vez desde inicios de 2025 (Saxo); el secretario del Tesoro Bessent y la ministra de Finanzas de Japón Katayama se reúnen en línea a las 9 AM ET con el yen cerca de 160–161 por dólar (Newsquawk; Saxo).",
+"Yields and the dollar set the backdrop for rate-sensitive groups into Friday's payrolls; a rules-based trader watches SPY's completed hourly closes rather than anticipating the Fed.":"Los rendimientos y el dólar marcan el contexto para los sectores sensibles a tasas antes de la nómina del viernes; un trader basado en reglas observa los cierres horarios completos de SPY en lugar de anticipar a la Fed.",
+"10-yr yield, ~8:55 AM ET (−5 bp)":"Rendimiento a 10 años, ~8:55 AM ET (−5 pb)",
+"Rates":"Tasas",
+"Kospi jumps 3.2% and Nikkei 1.6% on chip stocks; Europe trades near flat as German banks slide":"El Kospi salta 3.2% y el Nikkei 1.6% por los chips; Europa opera casi sin cambios con caídas en la banca alemana",
+"In Asia on Thursday the Kospi closed up 3.2% at 5,518.27, the Nikkei 225 rose 1.6% to 61,609.90 for a sixth straight gain, and Australia's S&P/ASX 200 gained 0.6% to 9,121.60, while the Hang Seng fell 0.5% to 22,558.15 and the Shanghai Composite 0.3% to 3,656.55 (AP; Trading Economics). In Europe, in-session readings from Trading Economics had the DAX about flat at 25,786.40 (−0.06%) as Commerzbank and Deutsche Bank fell, the FTSE 100 at 10,937.18 (+0.12%) after touching its highest since July, and the CAC 40 up 0.2% at 8,380, a three-month high. The euro-zone final services PMI was 51.4 against 51.2 expected (Newsquawk).":"En Asia el jueves el Kospi cerró con alza de 3.2% en 5,518.27, el Nikkei 225 subió 1.6% a 61,609.90 en su sexta ganancia seguida y el S&P/ASX 200 de Australia ganó 0.6% a 9,121.60, mientras el Hang Seng bajó 0.5% a 22,558.15 y el Shanghai Composite 0.3% a 3,656.55 (AP; Trading Economics). En Europa, lecturas en sesión de Trading Economics mostraban el DAX casi plano en 25,786.40 (−0.06%) con caídas de Commerzbank y Deutsche Bank, el FTSE 100 en 10,937.18 (+0.12%) tras tocar su nivel más alto desde julio y el CAC 40 arriba 0.2% en 8,380, máximo de tres meses. El PMI final de servicios de la zona euro fue 51.4 frente a 51.2 esperado (Newsquawk).",
+"Asia's chip rally did not carry into US futures; a rules-based trader treats overseas moves as context and waits for completed 1-hour US closes.":"El repunte de chips en Asia no se trasladó a los futuros de EE. UU.; un trader basado en reglas toma los movimientos externos como contexto y espera cierres completos de 1 hora en EE. UU.",
+"Kospi, Thu close (5,518.27)":"Kospi, cierre del jueves (5,518.27)",
+"World markets":"Mercados mundiales",
+"Jobless claims fall to 181,000, the lowest since May 1969":"Las solicitudes de desempleo bajan a 181,000, el nivel más bajo desde mayo de 1969",
+"Initial jobless claims fell 10,000 to 181,000 in the week ended Nov. 28, against 195,000 forecast in a Reuters poll, the lowest since May 1969; continuing claims rose 44,000 to 1.730 million in the week ended Nov. 21 (Reuters via Investing.com). TMGM put the prior week at 191,000, revised from 189,000, and the four-week average at 194,000. Challenger reported 75,321 announced job cuts in November, up from 43,994 in October (Newsquawk). Friday's November payrolls are expected at about 92,000 with unemployment at 4.1% (Saxo).":"Las solicitudes iniciales de desempleo bajaron 10,000 a 181,000 en la semana al 28 de noviembre, frente a 195,000 previstas en un sondeo de Reuters, el nivel más bajo desde mayo de 1969; las solicitudes continuas subieron 44,000 a 1.730 millones en la semana al 21 de noviembre (Reuters vía Investing.com). TMGM situó la semana previa en 191,000, revisada desde 189,000, y el promedio de cuatro semanas en 194,000. Challenger reportó 75,321 recortes de empleo anunciados en noviembre, frente a 43,994 en octubre (Newsquawk). Se espera que la nómina de noviembre del viernes muestre unos 92,000 empleos con desempleo de 4.1% (Saxo).",
+"A strong claims print keeps Friday's payrolls and the Dec. 9 Fed decision in focus; a rules-based trader waits for completed 1-hour closes after the 10 AM ISM release.":"Un dato fuerte de solicitudes mantiene el foco en la nómina del viernes y la decisión de la Fed del 9 de diciembre; un trader basado en reglas espera cierres completos de 1 hora después del ISM de las 10 AM.",
+"Initial jobless claims, week to Nov. 28":"Solicitudes iniciales de desempleo, semana al 28 de nov.",
+"Economy":"Economía",
+"Options: S&P 500 options price a 0.62% move today and 0.91% into Friday's payrolls; Nvidia's implied volatility near a one-year high":"Opciones: las opciones del S&P 500 descuentan un movimiento de 0.62% hoy y de 0.91% hasta la nómina del viernes; la volatilidad implícita de Nvidia cerca de máximos de un año",
+"Saxo's Dec. 3 quick take said S&P 500 options priced about 46 points (0.62%) for Thursday's expiry and about 67 points (0.91%) for Friday's payrolls expiry, with the Nasdaq-100 volatility index VXN at 26.46 against the VIX's 18.38. Cboe's Mandy Xu wrote on Nov. 30 that SPX options implied roughly a 1.7% one-day move around next week's Fed decision and that options positioning showed little upside chasing. Ahead of this week's hearings, a moomoo Options Chatter column put Nvidia's implied volatility at 69.49%, in the 98th percentile of its past-year range.":"El resumen de Saxo del 3 de diciembre indicó que las opciones del S&P 500 descontaban unos 46 puntos (0.62%) para el vencimiento del jueves y unos 67 puntos (0.91%) para el vencimiento del viernes, día de la nómina, con el índice de volatilidad del Nasdaq-100, VXN, en 26.46 frente a 18.38 del VIX. Mandy Xu, de Cboe, escribió el 30 de noviembre que las opciones del SPX implicaban un movimiento de alrededor de 1.7% en un día en torno a la decisión de la Fed de la próxima semana y que el posicionamiento mostraba poca persecución al alza. Antes de las audiencias de esta semana, una columna Options Chatter de moomoo situó la volatilidad implícita de Nvidia en 69.49%, en el percentil 98 de su rango del último año.",
+"Implied moves describe expected ranges, not direction; this is market data, not a signal, and a rules-based trader still waits for completed 1-hour closes.":"Los movimientos implícitos describen rangos esperados, no dirección; esto es un dato de mercado, no una señal, y un trader basado en reglas igual espera cierres completos de 1 hora.",
+"SPX implied move into Friday (Saxo)":"Movimiento implícito del SPX hasta el viernes (Saxo)",
+"Options":"Opciones",
+"Ahead: Huang at 10 AM and Tesla's annual meeting at 4 PM today; payrolls Friday; the Fed and Broadcom on Dec. 9":"Próximamente: Huang a las 10 AM y la junta anual de Tesla a las 4 PM hoy; nómina el viernes; la Fed y Broadcom el 9 de diciembre",
+"Thursday, Dec. 3: the ISM services index and October factory orders at 10:00 AM ET (Saxo), Jensen Huang's Senate Banking Committee hearing at 10 AM ET (Admiral Markets) and Tesla's annual meeting at 4 PM ET, where Robyn Denholm's re-election is contested and no SpaceX merger is on the ballot (Electrek); Tesla was down 1.8% pre-market (Blockonomi). Friday, Dec. 4: November payrolls (consensus 92,000, unemployment 4.1%) and preliminary University of Michigan sentiment (Saxo), plus Nvidia's reported Form 10-Q deadline (Admiral Markets). The Fed meets Dec. 8–9 with its decision on Dec. 9 (Saxo); Broadcom reports Dec. 9 after the close and Micron on Dec. 17.":"Jueves 3 de diciembre: el índice ISM de servicios y los pedidos de fábrica de octubre a las 10:00 AM ET (Saxo), la audiencia de Jensen Huang ante el Comité Bancario del Senado a las 10 AM ET (Admiral Markets) y la junta anual de Tesla a las 4 PM ET, donde la reelección de Robyn Denholm está en disputa y no hay fusión con SpaceX en la boleta (Electrek); Tesla bajaba 1.8% en preapertura (Blockonomi). Viernes 4 de diciembre: la nómina de noviembre (consenso 92,000, desempleo 4.1%) y el sentimiento preliminar de la Universidad de Michigan (Saxo), además del plazo reportado del Formulario 10-Q de Nvidia (Admiral Markets). La Fed se reúne el 8 y 9 de diciembre con su decisión el 9 (Saxo); Broadcom reporta el 9 de diciembre tras el cierre y Micron el 17 de diciembre.",
+"Several scheduled catalysts land before the Fed; a rules-based trader marks them and does not treat a pre-release hourly candle as confirmation.":"Varios catalizadores programados llegan antes de la Fed; un trader basado en reglas los marca y no toma una vela horaria previa al dato como confirmación.",
+"Tesla annual meeting, today":"Junta anual de Tesla, hoy",
+"Ahead":"Próximamente",
+"Risk-off pre-open: index futures are down about 0.7–0.9% as bitcoin slides more than 12% after an NSA warning on AI and encryption, Nvidia slips before Jensen Huang's 10 AM Senate hearing and Salesforce drops on its outlook; gold is up 2.6%, the VIX is back above 20 and the 10-year yield eased to 5.03% after jobless claims fell to 181,000, the lowest since 1969.":"Aversión al riesgo antes de la apertura: los futuros de los índices bajan cerca de 0.7–0.9% mientras el bitcoin cae más de 12% tras una alerta de la NSA sobre IA y cifrado, Nvidia retrocede antes de la audiencia de Jensen Huang en el Senado a las 10 AM y Salesforce cae por su previsión; el oro sube 2.6%, el VIX vuelve a superar 20 y el rendimiento a 10 años cedió a 5.03% después de que las solicitudes de desempleo bajaran a 181,000, el nivel más bajo desde 1969.",
+"Pre-open (about 8:55 AM ET): S&P 500 futures 7,353.50 (−0.83%), Nasdaq-100 futures 27,234.75 (−0.66%), Dow futures 50,862 (−0.91%), after losses of about 1.3% earlier (Yahoo Finance). Wednesday's close: S&P 500 7,401.26 (−0.04%), Dow 51,257.32 (+0.63%), Nasdaq Composite 24,689.01 (−0.45%) (JournalArta).":"Antes de la apertura (hacia las 8:55 AM ET): futuros del S&P 500 en 7,353.50 (−0.83%), del Nasdaq-100 en 27,234.75 (−0.66%) y del Dow en 50,862 (−0.91%), tras pérdidas de cerca de 1.3% más temprano (Yahoo Finance). Cierre del miércoles: S&P 500 7,401.26 (−0.04%), Dow 51,257.32 (+0.63%), Nasdaq Composite 24,689.01 (−0.45%) (JournalArta).",
+"Risk-off pre-open: index futures are down about 0.7–0.9% as bitcoin slides more than 12% after an NSA warning on AI and encryption, Nvidia slips before Jensen Huang's 10 AM Senate hearing and Salesforce drops on its outlook; gold is up 2.6%, the VIX is back above 20 and the 10-year yield eased to 5.03% after jobless claims fell to 181,000, the lowest since 1969. Pre-open (about 8:55 AM ET): S&P 500 futures 7,353.50 (−0.83%), Nasdaq-100 futures 27,234.75 (−0.66%), Dow futures 50,862 (−0.91%), after losses of about 1.3% earlier (Yahoo Finance). Wednesday's close: S&P 500 7,401.26 (−0.04%), Dow 51,257.32 (+0.63%), Nasdaq Composite 24,689.01 (−0.45%) (JournalArta).":"Aversión al riesgo antes de la apertura: los futuros de los índices bajan cerca de 0.7–0.9% mientras el bitcoin cae más de 12% tras una alerta de la NSA sobre IA y cifrado, Nvidia retrocede antes de la audiencia de Jensen Huang en el Senado a las 10 AM y Salesforce cae por su previsión; el oro sube 2.6%, el VIX vuelve a superar 20 y el rendimiento a 10 años cedió a 5.03% después de que las solicitudes de desempleo bajaran a 181,000, el nivel más bajo desde 1969. Antes de la apertura (hacia las 8:55 AM ET): futuros del S&P 500 en 7,353.50 (−0.83%), del Nasdaq-100 en 27,234.75 (−0.66%) y del Dow en 50,862 (−0.91%), tras pérdidas de cerca de 1.3% más temprano (Yahoo Finance). Cierre del miércoles: S&P 500 7,401.26 (−0.04%), Dow 51,257.32 (+0.63%), Nasdaq Composite 24,689.01 (−0.45%) (JournalArta).",
+"Asia · Thu close":"Asia · cierre del jueves",
+"Europe · Thu in-session (about 9 AM ET)":"Europa · jueves en sesión (hacia las 9 AM ET)",
+"Asian markets closed mostly higher Thursday: the Kospi jumped 3.2% led by Samsung Electronics and SK Hynix and the Nikkei 225 rose 1.6% for a sixth straight gain, while the Hang Seng fell 0.5% and the Shanghai Composite 0.3% (AP; Trading Economics). In Europe the DAX pared early gains to trade about flat as Commerzbank and Deutsche Bank fell on cybersecurity and AI worries, while the FTSE 100 touched its highest since July (Trading Economics).":"Los mercados de Asia cerraron mayormente al alza el jueves: el Kospi saltó 3.2% impulsado por Samsung Electronics y SK Hynix y el Nikkei 225 subió 1.6% en su sexta ganancia seguida, mientras el Hang Seng bajó 0.5% y el Shanghai Composite 0.3% (AP; Trading Economics). En Europa el DAX recortó sus avances iniciales y operaba casi plano con caídas de Commerzbank y Deutsche Bank por preocupaciones de ciberseguridad e IA, mientras el FTSE 100 tocó su nivel más alto desde julio (Trading Economics).",
+"VIX · Wed close":"VIX · cierre del miércoles",
+"CME FedWatch showed a 91.3% probability of a 25 bp hike at the Dec. 9 decision, with the rest on 50 bp (Saxo); Reuters said traders see about 68% odds of another 25 bp hike in January.":"CME FedWatch mostraba 91.3% de probabilidad de una subida de 25 pb en la decisión del 9 de diciembre, con el resto en 50 pb (Saxo); Reuters dijo que los operadores ven cerca de 68% de probabilidad de otra subida de 25 pb en enero.",
+"547 large caps in us-market-data · Wed close (cap weight = SPY, equal weight = RSP)":"547 grandes empresas en us-market-data · cierre del miércoles (ponderado por capitalización = SPY, ponderación igual = RSP)",
+"Sector ETFs · Wed close":"ETF sectoriales · cierre del miércoles",
+"S&P 500 futures (~8:55 AM)":"Futuros del S&P 500 (~8:55 AM)",
+"Nasdaq-100 futures (~8:55 AM)":"Futuros del Nasdaq-100 (~8:55 AM)",
+"10-yr yield (~8:55 AM)":"Rendimiento a 10 años (~8:55 AM)",
+"VIX (~8:55 AM)":"VIX (~8:55 AM)",
+"WTI crude (~8:55 AM)":"Crudo WTI (~8:55 AM)",
+"Brent (~5:48 AM)":"Brent (~5:48 AM)",
+"Gold futures (~8:55 AM)":"Futuros del oro (~8:55 AM)",
+"Silver spot (pre-market)":"Plata al contado (preapertura)",
+"Dollar index (5:30 AM)":"Índice del dólar (5:30 AM)",
+"Bitcoin (~8:55 AM)":"Bitcoin (~8:55 AM)",
+"Thu pre-market · index futures, 10-yr yield, VIX, WTI, gold futures and Bitcoin from Yahoo Finance's live page about 8:55 AM ET; Brent TipRanks about 5:48 AM ET; silver spot TradingKey pre-market; dollar index Newsquawk 5:30 AM ET":"Preapertura del jueves · futuros de índices, rendimiento a 10 años, VIX, WTI, futuros del oro y Bitcoin de la página en vivo de Yahoo Finance hacia las 8:55 AM ET; Brent de TipRanks hacia las 5:48 AM ET; plata al contado de TradingKey en preapertura; índice del dólar de Newsquawk a las 5:30 AM ET",
+"Wed 09 Dec · after close":"Mié 09 dic · tras el cierre",
+"Thu 17 Dec · after close":"Jue 17 dic · tras el cierre",
+"Initial jobless claims (actual 181K)":"Solicitudes iniciales de desempleo (dato 181K)",
+"Bessent–Katayama online meeting":"Reunión en línea Bessent–Katayama",
+"US market opens":"Abre el mercado de EE. UU.",
+"S&P Global services PMI (final)":"PMI de servicios de S&P Global (final)",
+"ISM services PMI":"PMI de servicios del ISM",
+"Factory orders (Oct)":"Pedidos de fábrica (oct)",
+"Nvidia's Jensen Huang testifies to the Senate Banking Committee":"Jensen Huang, de Nvidia, testifica ante el Comité Bancario del Senado",
+"US market closes":"Cierra el mercado de EE. UU.",
+"Tesla annual shareholder meeting":"Junta anual de accionistas de Tesla",
+"Closed Wednesday at $350.95 (−0.07%); no source gave a stock-specific reason. Apple was among eight companies, with Amazon, Google and Microsoft, that signed a statement late Wednesday urging a fast switch to post-quantum encryption (Bitcoin Magazine), as index futures fell before the open.":"Cerró el miércoles en $350.95 (−0.07%); ninguna fuente dio un motivo específico. Apple estuvo entre las ocho empresas, junto con Amazon, Google y Microsoft, que firmaron el miércoles por la noche un comunicado que pide pasar rápido al cifrado poscuántico (Bitcoin Magazine), mientras los futuros caían antes de la apertura.",
+"−0.07% Wed":"−0.07% mié",
+"Post-quantum statement":"Comunicado poscuántico",
+"S&P fut −0.83%":"Fut. S&P −0.83%",
+"Apple, Google and OpenAI back NSA's urgent push for post-quantum encryption":"Apple, Google y OpenAI respaldan el impulso urgente de la NSA al cifrado poscuántico",
+"Wall Street ends mixed; Nvidia weighs on Nasdaq":"Wall Street cierra mixto; Nvidia pesa sobre el Nasdaq",
+"Closed Wednesday at $262.47 (unchanged); no source gave a stock-specific reason. Amazon was among the eight companies that signed a statement urging a fast move to post-quantum encryption after an NSA warning (StockAnalysis; Bitcoin Magazine).":"Cerró el miércoles en $262.47 (sin cambios); ninguna fuente dio un motivo específico. Amazon estuvo entre las ocho empresas que firmaron un comunicado que pide pasar rápido al cifrado poscuántico tras una alerta de la NSA (StockAnalysis; Bitcoin Magazine).",
+"0.00% Wed":"0.00% mié",
+"Bitcoin falls 10% and cybersecurity stocks jump as Big Tech urges a fast switch to post-quantum encryption":"El bitcoin cae 10% y las acciones de ciberseguridad saltan mientras las grandes tecnológicas piden pasar rápido al cifrado poscuántico",
+"Closed Wednesday at $288.49 (−2.73%) and was at $284.59 (−1.4%) at 8:11 AM ET pre-market, as an NSA warning that AI advances could threaten current cryptography hit tech; Google signed the industry statement urging a faster move to post-quantum encryption (FinanceFeeds).":"Cerró el miércoles en $288.49 (−2.73%) y estaba en $284.59 (−1.4%) a las 8:11 AM ET en preapertura, mientras una alerta de la NSA de que los avances de la IA podrían amenazar la criptografía actual golpeaba a la tecnología; Google firmó el comunicado del sector que pide acelerar el paso al cifrado poscuántico (FinanceFeeds).",
+"−2.73% Wed":"−2.73% mié",
+"Pre-mkt −1.4% 8:11 AM":"Preap. −1.4% 8:11 AM",
+"Baird PT $383":"Baird PO $383",
+"GOOG stock $285: Alphabet extends Wednesday's 2.7% drop":"Acción GOOG $285: Alphabet extiende la caída de 2.7% del miércoles",
+"Closed Wednesday at $646.30 (−0.26%) and was just over 2% lower pre-market at $633.33 (Longbridge, 6:35 AM ET); no source gave a stock-specific reason, as communication services ETFs fell 0.32% on Wednesday.":"Cerró el miércoles en $646.30 (−0.26%) y caía algo más de 2% en preapertura a $633.33 (Longbridge, 6:35 AM ET); ninguna fuente dio un motivo específico, mientras el ETF de servicios de comunicación bajó 0.32% el miércoles.",
+"−0.26% Wed":"−0.26% mié",
+"Pre-mkt $633.33":"Preap. $633.33",
+"Meta shares drop over 2% in US pre-market trading":"Las acciones de Meta caen más de 2% en la preapertura de EE. UU.",
+"Stock market today: Dow, S&P 500, Nasdaq futures drop, crypto plunges amid encryption fears":"Bolsa hoy: caen los futuros del Dow, S&P 500 y Nasdaq; se desploman las cripto por temores sobre el cifrado",
+"Closed Wednesday at $476.54 (+0.23%) and was down 2.1% before the open (FinanceFeeds) after Microsoft joined the industry statement urging a fast switch to post-quantum encryption following an NSA warning (Bitcoin Magazine).":"Cerró el miércoles en $476.54 (+0.23%) y bajaba 2.1% antes de la apertura (FinanceFeeds) después de que Microsoft se sumara al comunicado del sector que pide pasar rápido al cifrado poscuántico tras una alerta de la NSA (Bitcoin Magazine).",
+"+0.23% Wed":"+0.23% mié",
+"Pre-mkt −2.1%":"Preap. −2.1%",
+"Closed Wednesday at $60.20 (−1.34%); no source gave a stock-specific reason, as communication services ETFs fell 0.32% and index futures were lower before Thursday's open.":"Cerró el miércoles en $60.20 (−1.34%); ninguna fuente dio un motivo específico, mientras el ETF de servicios de comunicación bajó 0.32% y los futuros caían antes de la apertura del jueves.",
+"−1.34% Wed":"−1.34% mié",
+"Comm. svcs −0.32%":"Comunicación −0.32%",
+"Closed Wednesday at $151.72 (−3.16%) and was at $147.67 (−2.67%) at 8:58 AM ET before Jensen Huang's 10 AM ET Senate Banking Committee hearing on export controls (Yahoo Finance); AP said general counsel Tim Teter's account appeared to contradict parts of Huang's earlier testimony.":"Cerró el miércoles en $151.72 (−3.16%) y estaba en $147.67 (−2.67%) a las 8:58 AM ET antes de la audiencia de Jensen Huang ante el Comité Bancario del Senado sobre controles de exportación a las 10 AM ET (Yahoo Finance); AP dijo que la declaración del abogado general Tim Teter pareció contradecir partes del testimonio previo de Huang.",
+"−3.16% Wed":"−3.16% mié",
+"Pre-mkt −2.67% 8:58 AM":"Preap. −2.67% 8:58 AM",
+"Senate hearing 10 AM":"Audiencia Senado 10 AM",
+"Jensen Huang Senate hearing 3 Dec: time and Nvidia stock":"Audiencia de Jensen Huang en el Senado el 3 de diciembre: horario y acción de Nvidia",
+"World stocks are mostly higher as the Nvidia inquiry widens in the U.S.":"Las bolsas mundiales suben en su mayoría mientras se amplía la investigación sobre Nvidia en EE. UU.",
+"Closed Wednesday at $424.59 (+0.03%) and was down 1.8% pre-market (Blockonomi) before Thursday's 4 PM ET annual meeting, where Robyn Denholm's re-election is contested and no SpaceX merger is on the ballot (Electrek).":"Cerró el miércoles en $424.59 (+0.03%) y bajaba 1.8% en preapertura (Blockonomi) antes de la junta anual del jueves a las 4 PM ET, donde la reelección de Robyn Denholm está en disputa y no hay fusión con SpaceX en la boleta (Electrek).",
+"+0.03% Wed":"+0.03% mié",
+"Pre-mkt −1.8%":"Preap. −1.8%",
+"Annual meeting 4 PM":"Junta anual 4 PM",
+"Today's market movers: Strategy, Coinbase, Nvidia and Salesforce fall as bitcoin hits two-year low":"Los protagonistas de hoy: Strategy, Coinbase, Nvidia y Salesforce caen con el bitcoin en mínimos de dos años",
+"Tesla meeting puts SpaceX merger negotiator Denholm to a vote":"La junta de Tesla somete a votación a Denholm, negociadora de la fusión con SpaceX",
+"Closed Wednesday at $457.75 (−1.28%) and was down more than 1% pre-market as chip stocks slipped before Nvidia CEO Jensen Huang's Senate hearing (Yahoo Finance).":"Cerró el miércoles en $457.75 (−1.28%) y bajaba más de 1% en preapertura mientras los chips retrocedían antes de la audiencia en el Senado de Jensen Huang, CEO de Nvidia (Yahoo Finance).",
+"−1.28% Wed":"−1.28% mié",
+"Pre-mkt down >1%":"Preap. baja >1%",
+"Closed Wednesday at $719.51 (−1.65%) and edged higher pre-market as SK Hynix rose (Yahoo Finance), after the Kospi jumped 3.2% with Samsung Electronics and SK Hynix higher (AP); Micron reports Dec. 17.":"Cerró el miércoles en $719.51 (−1.65%) y subía levemente en preapertura mientras SK Hynix avanzaba (Yahoo Finance), tras un salto de 3.2% del Kospi con alzas de Samsung Electronics y SK Hynix (AP); Micron reporta el 17 de diciembre.",
+"−1.65% Wed":"−1.65% mié",
+"Pre-mkt edging up":"Preap. leve alza",
+"Kospi +3.2%":"Kospi +3.2%",
+"Closed Wednesday at $340.36 (−0.44%) and was down more than 1% pre-market with other chip names before Nvidia's Senate hearing (Yahoo Finance); Broadcom reports Dec. 9 after the close.":"Cerró el miércoles en $340.36 (−0.44%) y bajaba más de 1% en preapertura junto con otros chips antes de la audiencia de Nvidia en el Senado (Yahoo Finance); Broadcom reporta el 9 de diciembre tras el cierre.",
+"−0.44% Wed":"−0.44% mié",
+"Earnings Dec 9":"Resultados 9 dic",
+"Closed Wednesday at $60.50 (−3.26%) as the Philadelphia chip index fell about 2.6% (Saxo), and was down more than 1% pre-market Thursday (Yahoo Finance).":"Cerró el miércoles en $60.50 (−3.26%) mientras el índice de chips de Filadelfia caía cerca de 2.6% (Saxo), y bajaba más de 1% en la preapertura del jueves (Yahoo Finance).",
+"−3.26% Wed":"−3.26% mié",
+"Morning Brew, December 3, 2026":"Morning Brew, 3 de diciembre de 2026",
+"Closed Wednesday at $325.10 (+0.31%) as financials ETFs rose 0.67%; no source gave a stock-specific reason. The 10-year yield eased to 5.03% pre-market (Yahoo Finance) and German banks fell on cybersecurity and AI worries (Trading Economics).":"Cerró el miércoles en $325.10 (+0.31%) mientras el ETF financiero subía 0.67%; ninguna fuente dio un motivo específico. El rendimiento a 10 años cedió a 5.03% en preapertura (Yahoo Finance) y los bancos alemanes cayeron por preocupaciones de ciberseguridad e IA (Trading Economics).",
+"+0.31% Wed":"+0.31% mié",
+"Financials +0.67%":"Financieras +0.67%",
+"10-yr 5.03%":"10 años 5.03%",
+"DAX turns almost flat":"El DAX queda casi plano",
+"Closed Wednesday at $48.50 (−0.41%) even as financials ETFs rose 0.67%; no source gave a stock-specific reason. The 10-year yield eased to 5.03% pre-market Thursday (Yahoo Finance).":"Cerró el miércoles en $48.50 (−0.41%) aunque el ETF financiero subió 0.67%; ninguna fuente dio un motivo específico. El rendimiento a 10 años cedió a 5.03% en la preapertura del jueves (Yahoo Finance).",
+"−0.41% Wed":"−0.41% mié",
+"Closed Wednesday at $738.86 (−0.03%) as the S&P 500 ended at 7,401.26 (−0.04%) (JournalArta); S&P 500 futures were at 7,353.50 (−0.83%) about 8:55 AM ET as bitcoin slid on an NSA encryption warning and Nvidia fell before Huang's hearing (Yahoo Finance).":"Cerró el miércoles en $738.86 (−0.03%) mientras el S&P 500 terminó en 7,401.26 (−0.04%) (JournalArta); los futuros del S&P 500 estaban en 7,353.50 (−0.83%) hacia las 8:55 AM ET con el bitcoin a la baja por una alerta de cifrado de la NSA y Nvidia cayendo antes de la audiencia de Huang (Yahoo Finance).",
+"−0.03% Wed":"−0.03% mié",
+"VIX 20.75":"VIX 20.75",
+"Wall St futures fall as investors await Nvidia CEO Huang's Senate hearing":"Caen los futuros de Wall St mientras los inversionistas esperan la audiencia de Huang, CEO de Nvidia, en el Senado",
+"S&P 500 risks break below 7,375 as US futures fall 0.7% ahead of open":"El S&P 500 arriesga romper bajo 7,375 con futuros de EE. UU. abajo 0.7% antes de la apertura",
+"S&P 500, Wed close":"S&P 500, cierre del miércoles",
+"S&P 500 futures, ~8:55 AM ET":"Futuros del S&P 500, ~8:55 AM ET",
+"VIX, ~8:55 AM ET":"VIX, ~8:55 AM ET",
+"Closed Wednesday at $666.26 (−0.56%) as the Nasdaq-100 fell 0.6% to 27,368 (Saxo); Nasdaq-100 futures were at 27,234.75 (−0.66%) about 8:55 AM ET with Microsoft and Nvidia lower pre-market (Yahoo Finance; FinanceFeeds).":"Cerró el miércoles en $666.26 (−0.56%) mientras el Nasdaq-100 bajó 0.6% a 27,368 (Saxo); los futuros del Nasdaq-100 estaban en 27,234.75 (−0.66%) hacia las 8:55 AM ET con Microsoft y Nvidia a la baja en preapertura (Yahoo Finance; FinanceFeeds).",
+"−0.56% Wed":"−0.56% mié",
+"NDX fut −0.66%":"Fut. NDX −0.66%",
+"VXN 26.46":"VXN 26.46",
+"Nasdaq Composite, Wed close":"Nasdaq Composite, cierre del miércoles",
+"Nasdaq-100 futures, ~8:55 AM ET":"Futuros del Nasdaq-100, ~8:55 AM ET",
+"VXN, Wed close":"VXN, cierre del miércoles",
+"Closed Wednesday at $335.41 (+1.45%); gold futures were at $3,776.00 (+2.62%) about 8:55 AM ET (Yahoo Finance) after opening at a two-week high ahead of Friday's jobs report, even as Citi cut its 0–3 month target to $3,700 (Newsquawk).":"Cerró el miércoles en $335.41 (+1.45%); los futuros del oro estaban en $3,776.00 (+2.62%) hacia las 8:55 AM ET (Yahoo Finance) tras abrir en máximos de dos semanas antes del informe de empleo del viernes, aunque Citi recortó su objetivo a 0–3 meses a $3,700 (Newsquawk).",
+"+1.45% Wed":"+1.45% mié",
+"Gold fut +2.62%":"Fut. oro +2.62%",
+"Citi target $3,700":"Objetivo Citi $3,700",
+"Gold prices today, Thursday, December 3, 2026: gold prices firm ahead of tomorrow's employment report":"Precios del oro hoy, jueves 3 de diciembre de 2026: el oro se afirma antes del informe de empleo de mañana",
+"Newsquawk Daily US Opening News, 3 December 2026":"Newsquawk: noticias de apertura de EE. UU., 3 de diciembre de 2026",
+"Gold futures, ~8:55 AM ET":"Futuros del oro, ~8:55 AM ET",
+"Dollar index, 5:30 AM ET":"Índice del dólar, 5:30 AM ET",
+"10-yr yield, ~8:55 AM ET":"Rendimiento a 10 años, ~8:55 AM ET",
+"Closed Wednesday at $40.25 (+3.15%); spot silver was at $46.41 (+4.11%) pre-market Thursday (TradingKey), with spot silver outperforming in early trade (Newsquawk).":"Cerró el miércoles en $40.25 (+3.15%); la plata al contado estaba en $46.41 (+4.11%) en la preapertura del jueves (TradingKey), con la plata al contado destacándose en las primeras operaciones (Newsquawk).",
+"+3.15% Wed":"+3.15% mié",
+"Silver +4.11% pre-mkt":"Plata +4.11% preap.",
+"US pre-market: bitcoin plunges over 11%, Salesforce tumbles over 10%, gold tops $3,700":"Preapertura en EE. UU.: el bitcoin se desploma más de 11%, Salesforce cae más de 10%, el oro supera $3,700",
+"Silver spot, pre-market":"Plata al contado, preapertura",
+"Closed Wednesday at $215.67 (+0.96%) as energy ETFs rose 0.84%; oil fell pre-market Thursday, with WTI at $85.07 (−2.21%) about 8:55 AM ET (Yahoo Finance), after US crude inventories rose 3.3 million barrels (Angel One).":"Cerró el miércoles en $215.67 (+0.96%) mientras el ETF de energía subía 0.84%; el petróleo cayó en la preapertura del jueves, con el WTI en $85.07 (−2.21%) hacia las 8:55 AM ET (Yahoo Finance), tras un aumento de 3.3 millones de barriles en los inventarios de crudo de EE. UU. (Angel One).",
+"+0.96% Wed":"+0.96% mié",
+"WTI −2.21% pre-mkt":"WTI −2.21% preap.",
+"Crude oil prices extend three-day rally as US-Iran clashes raise Strait of Hormuz supply concerns":"El crudo extiende su alza de tres días mientras los choques entre EE. UU. e Irán elevan la preocupación por el suministro en Ormuz",
+"WTI crude, ~8:55 AM ET":"Crudo WTI, ~8:55 AM ET",
+"Brent, ~5:48 AM ET":"Brent, ~5:48 AM ET",
+"Brent, Wed settle":"Brent, cierre del miércoles",
+"Closed Wednesday at $56.08 (+0.39%); oil turned lower pre-market Thursday, with Brent at $94.02 (−1.37%) about 5:48 AM ET (TipRanks), despite Iran's Guards claiming more tanker blasts near Hormuz (Newsquawk).":"Cerró el miércoles en $56.08 (+0.39%); el petróleo giró a la baja en la preapertura del jueves, con el Brent en $94.02 (−1.37%) hacia las 5:48 AM ET (TipRanks), pese a que la Guardia de Irán afirmó nuevas explosiones de petroleros cerca de Ormuz (Newsquawk).",
+"+0.39% Wed":"+0.39% mié",
+"Brent −1.37% early":"Brent −1.37% temprano",
+"Hormuz":"Ormuz",
+"Closed Wednesday at $163.06 (+0.59%) as energy ETFs rose 0.84%; WTI was at $85.07 (−2.21%) about 8:55 AM ET (Yahoo Finance) as US crude stocks rose to 422.2 million barrels (Angel One).":"Cerró el miércoles en $163.06 (+0.59%) mientras el ETF de energía subía 0.84%; el WTI estaba en $85.07 (−2.21%) hacia las 8:55 AM ET (Yahoo Finance) con los inventarios de crudo de EE. UU. en 422.2 millones de barriles (Angel One).",
+"+0.59% Wed":"+0.59% mié",
+"Closed Wednesday at $145.46 (+1.33%) after Brent settled at $95.33 (Saxo); oil reversed lower Thursday, with WTI at $85.07 (−2.21%) about 8:55 AM ET (Yahoo Finance), as US crude stocks rose even as Iran's Guards claimed more tanker blasts near Hormuz (Angel One; Newsquawk).":"Cerró el miércoles en $145.46 (+1.33%) después de que el Brent cerrara en $95.33 (Saxo); el petróleo se dio vuelta a la baja el jueves, con el WTI en $85.07 (−2.21%) hacia las 8:55 AM ET (Yahoo Finance), al subir los inventarios de crudo de EE. UU. aun cuando la Guardia de Irán afirmó nuevas explosiones de petroleros cerca de Ormuz (Angel One; Newsquawk).",
+"+1.33% Wed":"+1.33% mié",
+"Market Quick Take: Jensen Huang Senate hearing, Bessent–Katayama meeting in focus":"Market Quick Take: en foco la audiencia de Jensen Huang en el Senado y la reunión Bessent–Katayama"
+}
+}
