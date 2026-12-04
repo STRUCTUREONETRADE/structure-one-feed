@@ -1,0 +1,61 @@
+name: Session keeper
+# v390 (3 Dec 2026) · starts the session loop (feed-loop.yml) at 9:20 AM ET every weekday without relying on GitHub's
+# scheduler, which skipped every scheduled run on Dec 3. It waits in links of at most 5h40m (GitHub's job limit is 6 h):
+# each link either starts the next link or, when 9:20 AM ET is near, the loop. The loop starts the keeper again when the
+# day is done (after=done) or when it fails (after=crash: restart the loop in about 2 minutes, during the session).
+# Uses the built-in GITHUB_TOKEN only. One keeper at a time (concurrency group); a newer waiting run replaces an older one.
+# To start the chain by hand: Actions > Session keeper > Run workflow (after = start).
+on:
+  workflow_dispatch:
+    inputs:
+      after:
+        description: "start · done (the day's loop finished) · crash (restart the loop now, during the session)"
+        default: "start"
+  schedule:
+    - cron: "40 21 * * 1-5"   # 4:40 PM ET in winter · backup: restarts the chain if a link was lost
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  group: keeper
+  cancel-in-progress: false
+jobs:
+  keep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - name: Wait, then start the next link or the session loop
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AFTER: ${{ inputs.after || 'start' }}
+        run: |
+          read action wait <<< "$(python3 - <<'PY'
+          import os, datetime as dt
+          from zoneinfo import ZoneInfo
+          NY = ZoneInfo("America/New_York")
+          # NYSE full-day closures (the loop would only re-save unchanged data, so these just skip a wasted day)
+          HOL = {"2026-12-25","2027-01-01","2027-01-18","2027-02-15","2027-03-26","2027-05-31","2027-06-18","2027-07-05",
+                 "2027-09-06","2027-11-25","2027-12-24"}
+          now = dt.datetime.now(NY); after = os.environ.get("AFTER", "start")
+          def trading(d): return d.weekday() < 5 and d.isoformat() not in HOL
+          start = dt.time(9, 20); stop = dt.time(16, 15)
+          if after == "crash" and trading(now.date()) and start <= now.time() < stop:
+              print("loop 90"); raise SystemExit
+          if after != "done" and trading(now.date()) and start <= now.time() < stop:
+              print("loop 0"); raise SystemExit      # a manual or backup start during the session: start the loop now
+          d = now.date()
+          if after == "done" or now.time() >= start: d += dt.timedelta(days=1)
+          while not trading(d): d += dt.timedelta(days=1)
+          target = dt.datetime.combine(d, start, NY)
+          wait = int((target - now).total_seconds())
+          print(("keeper 20400" if wait > 20400 else f"loop {max(wait, 0)}"))
+          PY
+          )"
+          echo "after=$AFTER · next: $action in ${wait}s (now $(TZ=America/New_York date '+%a %H:%M') ET)"
+          sleep "$wait"
+          for i in 1 2 3; do
+            if [[ "$action" == "loop" ]]; then gh workflow run feed-loop.yml -R "$GITHUB_REPOSITORY" --ref main && { echo "started the session loop"; exit 0; }
+            else gh workflow run keeper.yml -R "$GITHUB_REPOSITORY" --ref main -f after=start && { echo "started the next keeper link"; exit 0; }; fi
+            sleep 15
+          done
+          echo "could not start $action"; exit 1
