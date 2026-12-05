@@ -107,7 +107,7 @@ jobs:
             # (minutes ending in 3 or 8) and at 4:01 / 4:20 PM, in the background, written to the runner's temp folder (never into
             # the worktree while git pulls) and copied into data/ just before a save commits it
             if [[ -f context.py && ( "$target" =~ [38]$ || "$target" == "16:01" || "$target" == "16:20" ) ]]; then
-              ( flock -n 8 || exit 0; CTX_OUT="$RUNNER_TEMP/context.json" python context.py > "$RUNNER_TEMP/ctx.log" 2>&1; tail -n 1 "$RUNNER_TEMP/ctx.log" ) 8>"$RUNNER_TEMP/ctx.lock" &
+              ( flock -n 8 || exit 0; CTX_OUT="$RUNNER_TEMP/context.json" GLOB_OUT="$RUNNER_TEMP/global.json" python context.py > "$RUNNER_TEMP/ctx.log" 2>&1; tail -n 1 "$RUNNER_TEMP/ctx.log" ) 8>"$RUNNER_TEMP/ctx.lock" &
             fi
             git pull -q --rebase origin main || true
             if [[ "$target" == *:01 || "$target" == "16:20" ]]; then
@@ -115,12 +115,14 @@ jobs:
               python forming.py || echo "forming failed at $target"
               python calib.py || echo "calibration failed at $target"
               [[ -f "$RUNNER_TEMP/context.json" ]] && cp "$RUNNER_TEMP/context.json" data/context.json
+              [[ -f "$RUNNER_TEMP/global.json" ]] && cp "$RUNNER_TEMP/global.json" data/global.json
               git add data
               msg="Hourly close $target ET"
             else
               python forming.py || { echo "forming failed at $target"; continue; }
               git add data/forming.json
               if [[ -f "$RUNNER_TEMP/context.json" ]]; then cp "$RUNNER_TEMP/context.json" data/context.json; git add data/context.json; fi
+              if [[ -f "$RUNNER_TEMP/global.json" ]]; then cp "$RUNNER_TEMP/global.json" data/global.json; git add data/global.json; fi
               msg="Forming candle $target ET"
             fi
             git commit -q -m "$msg $(date -u +%FT%TZ)" || { echo "No changes"; continue; }

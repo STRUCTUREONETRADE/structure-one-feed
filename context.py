@@ -17,7 +17,8 @@ from zoneinfo import ZoneInfo
 
 NY = ZoneInfo("America/New_York")
 UTC = dt.timezone.utc
-OUT = os.environ.get("CTX_OUT") or "data/context.json"   # the session loop writes to its temp folder and copies it in before a commit
+OUT = os.environ.get("CTX_OUT") or "data/context.json"
+GLOB = os.environ.get("GLOB_OUT") or "data/global.json"   # Feed 429b · the global-session history (the page's Genie read)   # the session loop writes to its temp folder and copies it in before a commit
 U22 = ["AAPL", "AMZN", "GOOG", "META", "MSFT", "NFLX", "NVDA", "TSLA", "AMD", "MU", "AVGO", "INTC", "JPM", "BAC",
        "SPY", "QQQ", "GLD", "SLV", "CVX", "OXY", "XOM", "USO"]
 # key: (Yahoo symbol, display name, group, unit, exchange time zone or "fut" / "utc")
@@ -191,6 +192,39 @@ def session(now):
     return "pre" if 240 <= h < 570 else "regular" if h < 960 else "post" if h < 1200 else "closed"
 
 
+def update_global(now, a, e):
+    """Feed 429b · keep data/global.json: today's [Asia, Europe] is set before the 9:30 AM ET open (updated on every pre-market
+    run) and, if the pre-market job did not run, once by the first session run; after that it never changes. Weekends and
+    holidays are skipped (no US session)."""
+    if now.weekday() >= 5 or (a is None and e is None):
+        return "unchanged"
+    d = now.date().isoformat()
+    try:
+        G = None
+        for f in (GLOB, "data/global.json"):
+            try:
+                G = json.load(open(f))
+                break
+            except Exception:
+                continue
+        if not G or not isinstance(G.get("days"), dict):
+            return "missing"
+        pre = session(now) == "pre"
+        if not pre and d in G["days"]:
+            return "kept"
+        if session(now) not in ("pre", "regular"):
+            return "unchanged"
+        G["days"][d] = [a, e]
+        G["upd"] = dt.datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
+        tmp = GLOB + ".tmp"
+        with open(tmp, "w") as f:
+            json.dump(G, f, separators=(",", ":"))
+        os.replace(tmp, GLOB)
+        return f"{d} set {a} / {e}"
+    except Exception as ex:
+        return f"error {type(ex).__name__}"
+
+
 def main():
     now = dt.datetime.now(NY)
     log = []
@@ -243,9 +277,10 @@ def main():
     with open(tmp, "w") as f:
         json.dump(J, f, separators=(",", ":"))
     os.replace(tmp, OUT)
+    gl = update_global(now, a, e)
     print(f"context {now:%H:%M} ET · quotes {len(quotes)}/22 (schwab {sum(1 for v in quotes.values() if v['src']=='schwab')}) "
           f"· ctx {len(ctx)}/{len(CTX)} · sectors {len(sectors['rows'])}/11 ({sectors['basis']}) · global asia {a} eu {e} active {glob['active']} "
-          f"· notes {len(log)}")
+          f"· notes {len(log)} · global.json {gl}")
 
 
 if __name__ == "__main__":
