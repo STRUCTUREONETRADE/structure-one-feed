@@ -1,0 +1,240 @@
+# Structure One feed · CONTEXT AND PRE-MARKET QUOTES (Feed 429, 4 Dec 2026) → data/context.json
+#   Pre-market (7:00–9:20 AM ET, premarket.yml) and every 5 minutes in the session (the session loop), plus 4:01 and 4:20 PM.
+#   - quotes: the 22 symbols' latest trade with its time (pre-market, regular or after hours). Schwab quotes first (read-only
+#     market data, same weekly sign-in as the feed), Yahoo 1-minute bars with pre/post hours as the fallback. The previous
+#     close is the feed's own last completed daily close (data/h1.json), so % changes match the page.
+#   - ctx: index futures, US indexes, VIX, 10-year yield, dollar index, WTI, Brent, natural gas, gold, silver, bitcoin,
+#     the 11 SPDR sector ETFs and SMH, and the main Asia / Europe indexes (Yahoo, delayed per exchange rules).
+#   - global: the r18 global-session read (Asia = mean session % of Nikkei, KOSPI, Taiwan, Hang Seng; Europe = Euro STOXX 50
+#     vs its previous close; ACTIVE when either is 1% or more either way). Advisory data only: nothing here gates a trade.
+#   Every figure is copied from a source with its time; a figure that cannot be read is left out, never estimated.
+import datetime as dt
+import json
+import os
+import sys
+import time
+from zoneinfo import ZoneInfo
+
+NY = ZoneInfo("America/New_York")
+UTC = dt.timezone.utc
+OUT = "data/context.json"
+U22 = ["AAPL", "AMZN", "GOOG", "META", "MSFT", "NFLX", "NVDA", "TSLA", "AMD", "MU", "AVGO", "INTC", "JPM", "BAC",
+       "SPY", "QQQ", "GLD", "SLV", "CVX", "OXY", "XOM", "USO"]
+# key: (Yahoo symbol, display name, group, unit, exchange time zone or "fut" / "utc")
+CTX = {
+    "es": ("ES=F", "S&P 500 futures", "futures", "%", "fut"),
+    "nq": ("NQ=F", "Nasdaq-100 futures", "futures", "%", "fut"),
+    "ym": ("YM=F", "Dow futures", "futures", "%", "fut"),
+    "rty": ("RTY=F", "Russell 2000 futures", "futures", "%", "fut"),
+    "spx": ("^GSPC", "S&P 500", "index", "%", "America/New_York"),
+    "ndx": ("^NDX", "Nasdaq-100", "index", "%", "America/New_York"),
+    "dji": ("^DJI", "Dow", "index", "%", "America/New_York"),
+    "rut": ("^RUT", "Russell 2000", "index", "%", "America/New_York"),
+    "vix": ("^VIX", "VIX", "vol", "pt", "America/New_York"),
+    "y10": ("^TNX", "10-year yield", "rates", "bp", "America/New_York"),
+    "dxy": ("DX-Y.NYB", "Dollar index", "fx", "%", "fut"),
+    "wti": ("CL=F", "WTI crude", "energy", "%", "fut"),
+    "brent": ("BZ=F", "Brent crude", "energy", "%", "fut"),
+    "ng": ("NG=F", "Natural gas", "energy", "%", "fut"),
+    "gold": ("GC=F", "Gold", "metals", "%", "fut"),
+    "silver": ("SI=F", "Silver", "metals", "%", "fut"),
+    "btc": ("BTC-USD", "Bitcoin", "crypto", "%", "utc"),
+    "n225": ("^N225", "Nikkei 225", "asia", "%", "Asia/Tokyo"),
+    "hsi": ("^HSI", "Hang Seng", "asia", "%", "Asia/Hong_Kong"),
+    "sse": ("000001.SS", "Shanghai Composite", "asia", "%", "Asia/Shanghai"),
+    "ks11": ("^KS11", "KOSPI", "asia", "%", "Asia/Seoul"),
+    "twii": ("^TWII", "Taiwan Weighted", "asia", "%", "Asia/Taipei"),
+    "sx5e": ("^STOXX50E", "Euro STOXX 50", "europe", "%", "Europe/Berlin"),
+    "dax": ("^GDAXI", "DAX", "europe", "%", "Europe/Berlin"),
+    "ftse": ("^FTSE", "FTSE 100", "europe", "%", "Europe/London"),
+    "cac": ("^FCHI", "CAC 40", "europe", "%", "Europe/Paris"),
+}
+SECT = [("XLE", "Energy"), ("XLU", "Utilities"), ("XLP", "Staples"), ("XLF", "Financials"), ("XLRE", "Real estate"),
+        ("XLK", "Technology"), ("XLI", "Industrials"), ("XLV", "Health care"), ("XLB", "Materials"),
+        ("XLC", "Communication"), ("XLY", "Consumer disc.")]
+for s, n in SECT + [("SMH", "Semiconductors (SMH)")]:
+    CTX[s.lower()] = (s, n, "sector", "%", "America/New_York")
+
+
+def et_hm(t):
+    return t.astimezone(NY).strftime("%H:%M")
+
+
+def local_date(t, tz):
+    if tz == "fut":   # CME / ICE trading day starts at 6 PM ET the evening before
+        return (t.astimezone(NY) + dt.timedelta(hours=6)).date()
+    if tz == "utc":
+        return t.astimezone(UTC).date()
+    return t.astimezone(ZoneInfo(tz)).date()
+
+
+def _prev_rows(tk, ld, today):
+    """Previous close before the local date ld (and its date), plus the % change of the last session completed before
+    today's New York date (dc, dd: what the pre-market reads as "yesterday")."""
+    d = tk.history(period="15d", interval="1d", auto_adjust=False).dropna(subset=["Close"])
+    rows = [(idx.date(), float(r["Close"])) for idx, r in d.iterrows()]
+    before = [r for r in rows if r[0] < ld]
+    if not before:
+        return None
+    done = [r for r in rows if r[0] < today]
+    dc = round((done[-1][1] / done[-2][1] - 1) * 100, 2) if len(done) >= 2 and done[-2][1] > 0 else None
+    return {"prev": before[-1][1], "pd": before[-1][0].isoformat(), "dc": dc, "dd": done[-1][0].isoformat() if done else None}
+
+
+def yahoo_ctx(log, cache):
+    """{key: {...}} from Yahoo: last 1-minute bar (pre/post included) and the previous session's close.
+    The daily part (previous close, last completed session's % change) is read once per local date and kept in the file."""
+    import yfinance as yf
+    out, keep = {}, {}
+    for key, (sym, name, grp, unit, tz) in CTX.items():
+        try:
+            tk = yf.Ticker(sym)
+            m = tk.history(period="5d", interval="1m", prepost=True, auto_adjust=False).dropna(subset=["Close"])
+            if m.empty:
+                log.append(f"ctx {sym}: no data")
+                continue
+            t = m.index[-1].to_pydatetime()
+            t = t.replace(tzinfo=UTC) if t.tzinfo is None else t.astimezone(UTC)
+            p = float(m["Close"].iloc[-1])
+            ld = local_date(t, tz).isoformat()
+            today = dt.datetime.now(NY).date()
+            ck = cache.get(key) or {}
+            pv = ck if (ck.get("ld") == ld and ck.get("today") == today.isoformat()) else None
+            if not pv:
+                pv = _prev_rows(tk, local_date(t, tz), today)
+                if pv:
+                    pv["ld"], pv["today"] = ld, today.isoformat()
+            if not pv or not pv["prev"] > 0:
+                log.append(f"ctx {sym}: no previous close")
+                continue
+            keep[key] = pv
+            prev = pv["prev"]
+            c = round((p - prev) * 100, 1) if unit == "bp" else (round(p - prev, 2) if unit == "pt" else round((p / prev - 1) * 100, 2))
+            out[key] = {"n": name, "g": grp, "y": sym, "p": round(p, 4), "prev": round(prev, 4), "c": c, "u": unit,
+                        "pct": round((p / prev - 1) * 100, 2), "t": et_hm(t), "ts": t.strftime("%Y-%m-%dT%H:%MZ"),
+                        "d": ld, "pd": pv["pd"], "src": "yahoo"}
+        except Exception as e:  # one symbol never stops the rest
+            log.append(f"ctx {sym}: {type(e).__name__}")
+    return out, keep
+
+
+def feed_prev(today):
+    """The 22 symbols' last completed daily close BEFORE today from the feed (data/h1.json) → {SYM: (date, close)}."""
+    try:
+        J = json.load(open("data/h1.json"))
+        out = {}
+        for s, rows in (J.get("daily") or {}).items():
+            b = [r for r in rows if str(r[0])[:10] < today]
+            if b:
+                out[s] = (str(b[-1][0])[:10], float(b[-1][4]))
+        return out
+    except Exception:
+        return {}
+
+
+def schwab_quotes(log):
+    try:
+        import schwab_src
+        cl, state = schwab_src.client()
+        if not cl:
+            log.append(f"schwab quotes: {state}")
+            return {}, state
+        js = cl.get("/marketdata/v1/quotes", symbols=",".join(U22), fields="quote,regular,extended", indicative="false")
+    except Exception as e:
+        log.append(f"schwab quotes: {type(e).__name__}")
+        return {}, "error"
+    out = {}
+    for s in U22:
+        q = js.get(s) or {}
+        cands = []
+        for blk, pk, tk in (("extended", "lastPrice", "tradeTime"), ("quote", "lastPrice", "tradeTime"),
+                            ("regular", "regularMarketLastPrice", "regularMarketTradeTime")):
+            b = q.get(blk) or {}
+            if b.get(pk) and b.get(tk):
+                cands.append((int(b[tk]), float(b[pk]), blk))
+        if cands:
+            ms, p, blk = max(cands)
+            out[s] = (dt.datetime.fromtimestamp(ms / 1000, UTC), p, "schwab")
+    return out, "ok"
+
+
+def yahoo_quotes(syms, log):
+    import yfinance as yf
+    out = {}
+    for s in syms:
+        try:
+            m = yf.Ticker(s).history(period="2d", interval="1m", prepost=True, auto_adjust=False).dropna(subset=["Close"])
+            if m.empty:
+                continue
+            t = m.index[-1].to_pydatetime()
+            t = t.replace(tzinfo=UTC) if t.tzinfo is None else t.astimezone(UTC)
+            out[s] = (t, float(m["Close"].iloc[-1]), "yahoo")
+        except Exception as e:
+            log.append(f"yahoo quote {s}: {type(e).__name__}")
+    return out
+
+
+def session(now):
+    h = now.hour * 60 + now.minute
+    if now.weekday() >= 5:
+        return "closed"
+    return "pre" if 240 <= h < 570 else "regular" if h < 960 else "post" if h < 1200 else "closed"
+
+
+def main():
+    now = dt.datetime.now(NY)
+    log = []
+    try:
+        old = json.load(open(OUT))
+    except Exception:
+        old = {}
+    ctx, keep = yahoo_ctx(log, old.get("prevs") or {})
+    fp = feed_prev(now.date().isoformat())
+    sq, sstate = schwab_quotes(log)
+    miss = [s for s in U22 if s not in sq]
+    yq = yahoo_quotes(miss, log) if miss else {}
+    today = now.date()
+    quotes = {}
+    for s in U22:
+        v = sq.get(s) or yq.get(s)
+        if not v or s not in fp:
+            continue
+        t, p, src = v
+        pdte, prev = fp[s]
+        if t.astimezone(NY).date() != today:
+            continue   # only a trade from today (pre-market, regular or after hours), against the previous session's close
+        quotes[s] = {"p": round(p, 4), "prev": prev, "pd": pdte, "c": round((p / prev - 1) * 100, 2), "t": et_hm(t), "src": src}
+    # sectors: today's move while the session runs or after it; in the pre-market the last completed session's move
+    live = session(now) in ("regular", "post") or (session(now) == "closed" and now.weekday() < 5 and now.hour >= 20)
+    sectors = {"basis": "today" if live else "last session", "rows": sorted(
+        [[n, (ctx[s.lower()]["c"] if live else keep[s.lower()]["dc"]), s] for s, n in SECT
+         if s.lower() in ctx and (live or keep[s.lower()].get("dc") is not None)], key=lambda r: -r[1])}
+    if not live and SECT[0][0].lower() in keep:
+        sectors["date"] = keep[SECT[0][0].lower()]["dd"]
+    asia = [ctx[k]["pct"] for k in ("n225", "ks11", "twii", "hsi") if k in ctx and ctx[k]["d"] == today.isoformat()]
+    eu = ctx.get("sx5e") if ("sx5e" in ctx and ctx["sx5e"]["d"] == today.isoformat()) else None
+    a = round(sum(asia) / len(asia), 2) if len(asia) >= 3 else None
+    e = eu["pct"] if eu else None
+    glob = {"asia": a, "asiaN": len(asia), "eu": e, "euT": eu["t"] if eu else None,
+            "active": (abs(a) >= 1 if a is not None else False) or (abs(e) >= 1 if e is not None else False)
+            if (a is not None or e is not None) else None,
+            "rule": "ACTIVE when the Asia mean (Nikkei, KOSPI, Taiwan, Hang Seng) or the Euro STOXX 50 moved 1% or more; "
+                    "r18 study: triggers won 57.6% on active days vs 48.8% on the others (22 months, advisory)"}
+    J = {"generated": dt.datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"), "at": now.strftime("%H:%M"),
+         "date": today.isoformat(), "tz": "America/New_York", "session": session(now),
+         "note": "Feed 429 context file: 22 quotes (Schwab, Yahoo fallback; % vs the feed's last daily close), market context "
+                 "and sector ETFs (Yahoo), and the global-session read. Copied figures only.",
+         "schwab": sstate, "quotes": quotes, "ctx": ctx, "sectors": sectors, "global": glob,
+         "prevs": keep, "log": log[:40]}
+    tmp = OUT + ".tmp"
+    with open(tmp, "w") as f:
+        json.dump(J, f, separators=(",", ":"))
+    os.replace(tmp, OUT)
+    print(f"context {now:%H:%M} ET · quotes {len(quotes)}/22 (schwab {sum(1 for v in quotes.values() if v['src']=='schwab')}) "
+          f"· ctx {len(ctx)}/{len(CTX)} · sectors {len(sectors['rows'])}/11 ({sectors['basis']}) · global asia {a} eu {e} active {glob['active']} "
+          f"· notes {len(log)}")
+
+
+if __name__ == "__main__":
+    main()
+    sys.exit(0)

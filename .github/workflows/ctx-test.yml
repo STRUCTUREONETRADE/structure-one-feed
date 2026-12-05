@@ -1,0 +1,28 @@
+name: ctx test (temporary)
+on:
+  push:
+    branches: [ctx-test]
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: ctx-test}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install yfinance pandas
+      - name: run context.py twice (second run uses the cached daily part)
+        env:
+          FEED_SRC: ${{ vars.FEED_SRC }}
+          SCHWAB_APP_KEY: ${{ secrets.SCHWAB_APP_KEY }}
+          SCHWAB_APP_SECRET: ${{ secrets.SCHWAB_APP_SECRET }}
+          SCHWAB_REFRESH_TOKEN: ${{ secrets.SCHWAB_REFRESH_TOKEN }}
+        run: |
+          time python context.py
+          time python context.py
+          mkdir -p testout && cp data/context.json testout/context.json
+          git config user.name test-bot; git config user.email test-bot@users.noreply.github.com
+          git add testout && git commit -qm "ctx test output [skip ci]" && git push -q origin HEAD:ctx-test
