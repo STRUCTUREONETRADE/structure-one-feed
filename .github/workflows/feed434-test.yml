@@ -29,6 +29,7 @@ jobs:
           (python rates.py 2>&1) > test434/rates.log || true
           (python calib.py 2>&1 | tail -n 10) > test434/calib.log || true
           (FORM_TEST=1 python forming.py 2>&1 | tail -n 10) > test434/forming.log || true
+          python -c "import json;d=json.load(open('data/h1.json'));json.dump(d.get('src'),open('test434/h1_src.json','w'),indent=1);json.dump({s:[b for b in v if str(b[0]).startswith('2026-12-04')] for s,v in (d.get('h1') or d.get('symbols') or {}).items() if isinstance(v,list)},open('test434/dec4.json','w'))" || true
           cp data/rates.json data/hours.json data/calibration.json data/src_check.json test434/ 2>/dev/null || true
           git config user.name "feed-bot"; git config user.email "feed-bot@users.noreply.github.com"
           git add -f test434 && git commit -q -m "feed 434 test output" && git push -q origin feed434-test
