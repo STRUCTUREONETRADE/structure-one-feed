@@ -1,0 +1,34 @@
+name: feed 434 test (temporary)
+# Temporary: runs the Feed 434 scripts once on this test branch and commits the outputs HERE (never to main). Deleted after the check.
+on:
+  push:
+    branches: [feed434-test]
+    paths: [".github/workflows/feed434-test.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: feed434-test }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install yfinance pandas
+      - name: run
+        env:
+          FEED_SRC: ${{ vars.FEED_SRC }}
+          SCHWAB_APP_KEY: ${{ secrets.SCHWAB_APP_KEY }}
+          SCHWAB_APP_SECRET: ${{ secrets.SCHWAB_APP_SECRET }}
+          SCHWAB_REFRESH_TOKEN: ${{ secrets.SCHWAB_REFRESH_TOKEN }}
+        run: |
+          mkdir -p test434
+          (python feed.py 2>&1 | tail -n 30) > test434/feed.log || true
+          (python rates.py 2>&1) > test434/rates.log || true
+          (python calib.py 2>&1 | tail -n 10) > test434/calib.log || true
+          (FORM_TEST=1 python forming.py 2>&1 | tail -n 10) > test434/forming.log || true
+          cp data/rates.json data/hours.json data/calibration.json data/src_check.json test434/ 2>/dev/null || true
+          git config user.name "feed-bot"; git config user.email "feed-bot@users.noreply.github.com"
+          git add -f test434 && git commit -q -m "feed 434 test output" && git push -q origin feed434-test

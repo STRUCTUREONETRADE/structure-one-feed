@@ -62,7 +62,11 @@ if open_t <= now < close_t + pd.Timedelta(minutes=5):
                     y = y.dropna(subset=["Close"])
                     y.index = y.index.tz_convert(ET)
                     yv = y["Volume"].reindex(d.index)
-                    d["Volume"] = yv.fillna(0)
+                    # Feed 434 · volume guard per minute (looser band: minute volumes differ more between feeds)
+                    gv, fixed, _m = schwab_src.guard_volume(yv, d["Volume"], band=4.0, min_pairs=20)
+                    if fixed:
+                        out["src"].setdefault("vol_fixed", {})[s] = len(fixed)
+                    d["Volume"] = gv.fillna(0)
                     # a minute Yahoo has not published yet carries no volume; the minute's prices still count
                 except Exception as e:
                     out.setdefault("src_errors", {})[s] = "yahoo volume: " + str(e)[:120]

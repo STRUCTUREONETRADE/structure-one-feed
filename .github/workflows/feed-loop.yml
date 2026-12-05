@@ -3,6 +3,9 @@ name: Hourly closes (session loop)
 # the data; every minute in between it saves the forming candle (data/forming.json) from 1-minute bars. After each close
 # (and at 3:53 PM) it also starts the heps repo's Option chains workflow (secret HEPS_DISPATCH_TOKEN).
 #
+# Feed 434 · FED-RATE ODDS (5 Dec 2026). With the context job it also runs rates.py (Kalshi KXFEDDECISION, public, no key)
+# → data/rates.json, copied in with context.json. A volume guard (schwab_src.guard_volume) now checks Yahoo volume against
+# Schwab's per bar; out-of-band bars take Schwab volume × the day's median ratio (logged in data/src_check.json "vol_fixed").
 # Feed 429 · CONTEXT (4 Dec 2026). Every 5 minutes and at 4:01 / 4:20 PM it also runs context.py in the background
 # (data/context.json: market context, sector ETFs, Asia / Europe, the 22 quotes); premarket.yml covers 7:00 - 9:20 AM.
 #
@@ -107,7 +110,8 @@ jobs:
             # (minutes ending in 3 or 8) and at 4:01 / 4:20 PM, in the background, written to the runner's temp folder (never into
             # the worktree while git pulls) and copied into data/ just before a save commits it
             if [[ -f context.py && ( "$target" =~ [38]$ || "$target" == "16:01" || "$target" == "16:20" ) ]]; then
-              ( flock -n 8 || exit 0; CTX_OUT="$RUNNER_TEMP/context.json" GLOB_OUT="$RUNNER_TEMP/global.json" python context.py > "$RUNNER_TEMP/ctx.log" 2>&1; tail -n 1 "$RUNNER_TEMP/ctx.log" ) 8>"$RUNNER_TEMP/ctx.lock" &
+              ( flock -n 8 || exit 0; CTX_OUT="$RUNNER_TEMP/context.json" GLOB_OUT="$RUNNER_TEMP/global.json" python context.py > "$RUNNER_TEMP/ctx.log" 2>&1; tail -n 1 "$RUNNER_TEMP/ctx.log"
+                [[ -f rates.py ]] && RATES_OUT="$RUNNER_TEMP/rates.json" RATES_PREV="data/rates.json" python rates.py 2>&1 | tail -n 1 ) 8>"$RUNNER_TEMP/ctx.lock" &
             fi
             git pull -q --rebase origin main || true
             if [[ "$target" == *:01 || "$target" == "16:20" ]]; then
@@ -116,6 +120,7 @@ jobs:
               python calib.py || echo "calibration failed at $target"
               [[ -f "$RUNNER_TEMP/context.json" ]] && cp "$RUNNER_TEMP/context.json" data/context.json
               [[ -f "$RUNNER_TEMP/global.json" ]] && cp "$RUNNER_TEMP/global.json" data/global.json
+              [[ -f "$RUNNER_TEMP/rates.json" ]] && cp "$RUNNER_TEMP/rates.json" data/rates.json
               git add data
               msg="Hourly close $target ET"
             else
@@ -123,6 +128,7 @@ jobs:
               git add data/forming.json
               if [[ -f "$RUNNER_TEMP/context.json" ]]; then cp "$RUNNER_TEMP/context.json" data/context.json; git add data/context.json; fi
               if [[ -f "$RUNNER_TEMP/global.json" ]]; then cp "$RUNNER_TEMP/global.json" data/global.json; git add data/global.json; fi
+              if [[ -f "$RUNNER_TEMP/rates.json" ]]; then cp "$RUNNER_TEMP/rates.json" data/rates.json; git add data/rates.json; fi
               msg="Forming candle $target ET"
             fi
             git commit -q -m "$msg $(date -u +%FT%TZ)" || { echo "No changes"; continue; }
