@@ -5,6 +5,7 @@ name: Session keeper
 # day is done (after=done) or when it fails (after=crash: restart the loop in about 2 minutes, during the session).
 # Uses the built-in GITHUB_TOKEN only. One keeper at a time (concurrency group); a newer waiting run replaces an older one.
 # To start the chain by hand: Actions > Session keeper > Run workflow (after = start).
+# Feed 429 (4 Dec 2026): on the way to 9:20 it also starts the pre-market context job (premarket.yml) at 6:55 AM ET.
 on:
   workflow_dispatch:
     inputs:
@@ -29,7 +30,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           AFTER: ${{ inputs.after || 'start' }}
         run: |
-          read action wait <<< "$(python3 - <<'PY'
+          plan="$(python3 - <<'PY'
           import os, datetime as dt
           from zoneinfo import ZoneInfo
           NY = ZoneInfo("America/New_York")
@@ -40,19 +41,27 @@ jobs:
           def trading(d): return d.weekday() < 5 and d.isoformat() not in HOL
           start = dt.time(9, 20); stop = dt.time(16, 15)
           if after == "crash" and trading(now.date()) and start <= now.time() < stop:
-              print("loop 90"); raise SystemExit
+              print("loop", int(now.timestamp()) + 90, 0); raise SystemExit
           if after != "done" and trading(now.date()) and start <= now.time() < stop:
-              print("loop 0"); raise SystemExit      # a manual or backup start during the session: start the loop now
+              print("loop", int(now.timestamp()), 0); raise SystemExit      # a manual or backup start during the session: start the loop now
           d = now.date()
           if after == "done" or now.time() >= start: d += dt.timedelta(days=1)
           while not trading(d): d += dt.timedelta(days=1)
           target = dt.datetime.combine(d, start, NY)
           wait = int((target - now).total_seconds())
-          print(("keeper 20400" if wait > 20400 else f"loop {max(wait, 0)}"))
+          act, end = ("keeper", now.timestamp() + 20400) if wait > 20400 else ("loop", now.timestamp() + max(wait, 0))
+          # Feed 429 · the pre-market context job (premarket.yml) starts at 6:55 AM ET of the loop's day, when that falls in this link
+          pre = dt.datetime.combine(d, dt.time(6, 55), NY).timestamp()
+          print(act, int(end), int(pre) if now.timestamp() < pre < end else 0)
           PY
           )"
-          echo "after=$AFTER · next: $action in ${wait}s (now $(TZ=America/New_York date '+%a %H:%M') ET)"
-          sleep "$wait"
+          read action tgt pre <<< "$plan"
+          echo "after=$AFTER · next: $action at $(TZ=America/New_York date -d @$tgt '+%a %H:%M') ET$( (( pre > 0 )) && echo " · pre-market job at $(TZ=America/New_York date -d @$pre '+%H:%M')") (now $(TZ=America/New_York date '+%a %H:%M') ET)"
+          if (( pre > 0 )); then
+            w=$(( pre - $(date +%s) )); (( w > 0 )) && sleep "$w"
+            for i in 1 2 3; do gh workflow run premarket.yml -R "$GITHUB_REPOSITORY" --ref main && { echo "started the pre-market job"; break; }; sleep 15; done
+          fi
+          w=$(( tgt - $(date +%s) )); (( w > 0 )) && sleep "$w"
           for i in 1 2 3; do
             if [[ "$action" == "loop" ]]; then gh workflow run feed-loop.yml -R "$GITHUB_REPOSITORY" --ref main && { echo "started the session loop"; exit 0; }
             else gh workflow run keeper.yml -R "$GITHUB_REPOSITORY" --ref main -f after=start && { echo "started the next keeper link"; exit 0; }; fi

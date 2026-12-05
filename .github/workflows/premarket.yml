@@ -1,0 +1,48 @@
+name: Pre-market context (7:00 - 9:20 AM ET)
+# Feed 429 (4 Dec 2026) · saves data/context.json every 3 minutes before the open: the 22 symbols' pre-market quotes
+# (Schwab, Yahoo fallback; % vs the feed's last daily close), index futures, VIX, 10-year, dollar, oil, gas, gold, silver,
+# bitcoin, the sector ETFs' last session, and the Asia / Europe indexes with the r18 global-session read.
+# Started by the Session keeper at 6:55 AM ET (it then still starts the session loop at 9:20 as before); the cron line is a
+# backup only. In the session the loop refreshes the same file every 5 minutes (context.py). Read-only market data.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "57 11 * * 1-5"   # 6:57 ET in winter · backup start
+permissions:
+  contents: write
+concurrency:
+  group: premarket
+  cancel-in-progress: false
+jobs:
+  pre:
+    runs-on: ubuntu-latest
+    timeout-minutes: 160
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install yfinance pandas
+      - name: Save the pre-market context every 3 minutes until 9:20 AM ET
+        env:
+          FEED_SRC: ${{ vars.FEED_SRC }}
+          SCHWAB_APP_KEY: ${{ secrets.SCHWAB_APP_KEY }}
+          SCHWAB_APP_SECRET: ${{ secrets.SCHWAB_APP_SECRET }}
+          SCHWAB_REFRESH_TOKEN: ${{ secrets.SCHWAB_REFRESH_TOKEN }}
+        run: |
+          git config user.name "feed-bot"; git config user.email "feed-bot@users.noreply.github.com"
+          HOL=" 2026-12-25 2027-01-01 2027-01-18 2027-02-15 2027-03-26 2027-05-31 2027-06-18 2027-07-05 2027-09-06 2027-11-25 2027-12-24 "
+          d=$(TZ=America/New_York date +%F); [[ "$HOL" == *" $d "* ]] && { echo "NYSE holiday: nothing to do"; exit 0; }
+          while :; do
+            now=$(TZ=America/New_York date +%H%M)
+            (( 10#$now >= 920 )) && { echo "9:20 AM ET: the session loop takes over"; break; }
+            if (( 10#$now >= 655 )); then
+              git pull -q --rebase origin main || true
+              python context.py || echo "context failed at $now"
+              git add data/context.json
+              if git commit -q -m "Premarket context $(TZ=America/New_York date +%H:%M) ET $(date -u +%FT%TZ)"; then
+                for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q && break; sleep 5; done
+              fi
+            fi
+            sleep 180
+          done

@@ -2,7 +2,7 @@
 #   Used by feed.py and forming.py when the repo variable FEED_SRC is "shadow" or "schwab"
 #   and the secrets SCHWAB_APP_KEY / SCHWAB_APP_SECRET / SCHWAB_REFRESH_TOKEN are set.
 #   Same weekly sign-in as the heps repo's Option chains job (SCHWAB_SIGNIN.py saves the token to both repos).
-#   Read-only market data: it calls only /v1/oauth/token and /marketdata/v1/pricehistory.
+#   Read-only market data: it calls only /v1/oauth/token, /marketdata/v1/pricehistory and (Feed 429, context.py) /marketdata/v1/quotes.
 #   The short-lived access token (30 min) is cached in the runner's temp folder, never in the repo, never printed.
 #   Every failure returns None / an empty frame: the caller falls back to Yahoo.
 import base64
