@@ -13,6 +13,9 @@
 #                         quote per symbol, written with h1.json. The page reads it through GitHub right after each close.
 #   data/src_check.json   (v386, FEED_SRC = shadow or schwab) Schwab vs Yahoo, each completed 1-hour candle of the last
 #                         10 sessions: the largest price difference (%) and the volume ratio (Schwab / Yahoo).
+# Feed 434 (5 Dec 2026) · VOLUME GUARD: Yahoo stays the volume source, but a 30-minute bar whose Yahoo volume is more than
+#   3x off the symbol's usual Yahoo/Schwab ratio takes Schwab's volume x that ratio (listed in h1.json src.vol_fixed); stored
+#   candles older than the Schwab window are no longer overwritten by Yahoo's re-serves.
 # Source (v386): the repo variable FEED_SRC. "yahoo" or unset = Yahoo only (as before). "shadow" = Yahoo still feeds every file,
 #   Schwab is read alongside and compared (data/src_check.json). "schwab" = for the last 10 sessions of 30-minute bars the PRICES
 #   (open, high, low, close) come from Schwab and the VOLUME stays Yahoo's (2 Dec 2026 check against the Massive history the
@@ -200,7 +203,12 @@ for s in SYMS:
             # A Schwab bar Yahoo does not have is dropped (Yahoo knows the session: half days end at 13:00); counted in src.dropped
             sp = sw[sw.index.isin(d.index)].copy()
             miss = len(sw) - len(sp)
-            sp["Volume"] = d["Volume"].reindex(sp.index)
+            # Feed 434 · volume guard: Yahoo's volume unless it is off by more than 3x the usual Yahoo/Schwab ratio
+            gv, fixed, vmed = schwab_src.guard_volume(d["Volume"].reindex(sp.index), sp["Volume"])
+            sp["Volume"] = gv
+            if fixed:
+                out["src"].setdefault("vol_fixed", {})[s] = {"n": len(fixed), "ratio": vmed,
+                                                            "bars": [t.strftime("%Y-%m-%d %H:%M") for t in fixed][-12:]}
             if miss:
                 out["src"].setdefault("dropped", {})[s] = miss
             if len(sp):
@@ -234,8 +242,20 @@ for s in SYMS:
                 hist["backfilled"] = True
             except Exception as e:
                 out.setdefault("td_errors", {})[s] = str(e)[:200]
+        # Feed 434 · with Schwab prices, a stored candle older than this run's Schwab window keeps its stored values
+        # (it was checked against Schwab while it was inside the window; Yahoo's later re-serves must not undo that)
+        swfirst = None
+        if used == "schwab":
+            try:
+                swfirst = to_hours(sp).index[0].strftime("%Y-%m-%d %H:%M")
+            except Exception:
+                swfirst = None
         for x in recent:
+            if swfirst and x[0] < swfirst and x[0] in keep:
+                continue
             keep[x[0]] = x
+        if swfirst:
+            recent = [keep.get(x[0], x) for x in recent]
         # v386 fix: remove candles after a half day's 13:00 close (Schwab after-hours bars saved on 2 Dec 2026)
         for lab in [k for k in keep if k[:10] in schwab_src.EARLY and k[11:16] > "13:00"]:
             del keep[lab]

@@ -39,7 +39,8 @@ jobs:
             if (( 10#$now >= 655 )); then
               git pull -q --rebase origin main || true
               python context.py || echo "context failed at $now"
-              git add data/context.json; [[ -f data/global.json ]] && git add data/global.json
+              python rates.py || true
+              git add data/context.json; [[ -f data/global.json ]] && git add data/global.json; [[ -f data/rates.json ]] && git add data/rates.json
               if git commit -q -m "Premarket context $(TZ=America/New_York date +%H:%M) ET $(date -u +%FT%TZ)"; then
                 for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q && break; sleep 5; done
               fi
