@@ -323,6 +323,10 @@ if SRC_MODE != "yahoo" and chk:
             "share_over_0_05pct": round(sum(1 for r in allr if r[1] > 0.05) / len(allr), 3) if allr else None,
             "vol_ratio_median": vr[len(vr) // 2] if vr else None,
             "vol_ratio_p10_p90": [vr[len(vr) // 10], vr[(len(vr) * 9) // 10]] if len(vr) >= 10 else None}
+    vf = out["src"].get("vol_fixed", {})   # Feed 434 · the volume guard's replacements, for the pipeline health check
+    summ["vol_fixed"] = {"symbols": len(vf), "bars": sum(v["n"] for v in vf.values()),
+                         "last": max((b for v in vf.values() for b in v["bars"]), default=None),
+                         "worst": max(vf, key=lambda k: vf[k]["n"]) if vf else None}
     json.dump({"generated": out["generated"], "mode": SRC_MODE, "schwab": SW_STATE, "summary": summ,
                "note": "per symbol: [1-hour candle (close time), largest O/H/L/C difference Schwab vs Yahoo in %, "
                        "volume ratio Schwab / Yahoo]; last 10 sessions",
