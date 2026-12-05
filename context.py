@@ -38,7 +38,7 @@ CTX = {
     "ng": ("NG=F", "Natural gas", "energy", "%", "fut"),
     "gold": ("GC=F", "Gold", "metals", "%", "fut"),
     "silver": ("SI=F", "Silver", "metals", "%", "fut"),
-    "btc": ("BTC-USD", "Bitcoin", "crypto", "%", "utc"),
+    "btc": ("BTC-USD", "Bitcoin (24h)", "crypto", "%", "utc"),
     "n225": ("^N225", "Nikkei 225", "asia", "%", "Asia/Tokyo"),
     "hsi": ("^HSI", "Hang Seng", "asia", "%", "Asia/Hong_Kong"),
     "sse": ("000001.SS", "Shanghai Composite", "asia", "%", "Asia/Shanghai"),
@@ -98,6 +98,16 @@ def yahoo_ctx(log, cache):
             p = float(m["Close"].iloc[-1])
             ld = local_date(t, tz).isoformat()
             today = dt.datetime.now(NY).date()
+            if tz == "utc":   # bitcoin trades around the clock: 24-hour change from the 1-minute bars
+                back = m[m.index <= (m.index[-1] - dt.timedelta(hours=24))]
+                if back.empty:
+                    log.append(f"ctx {sym}: no 24h reference")
+                    continue
+                prev = float(back["Close"].iloc[-1])
+                out[key] = {"n": name, "g": grp, "y": sym, "p": round(p, 2), "prev": round(prev, 2), "c": round((p / prev - 1) * 100, 2),
+                            "u": unit, "pct": round((p / prev - 1) * 100, 2), "t": et_hm(t), "ts": t.strftime("%Y-%m-%dT%H:%MZ"),
+                            "d": ld, "pd": "24h", "src": "yahoo"}
+                continue
             ck = cache.get(key) or {}
             pv = ck if (ck.get("ld") == ld and ck.get("today") == today.isoformat()) else None
             if not pv:
