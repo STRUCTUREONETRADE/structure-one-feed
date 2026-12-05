@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T22:30:43+00:00",
+ "generated": "2026-12-05T19:02:30+00:00",
  "rate": {
   "value": 0.04218,
   "asof": "2026-12-04",
@@ -51,7 +51,22 @@
     "last": 345.87,
     "hv20": 0.1874,
     "hv60": 0.2052,
-    "atrPct": 2.122
+    "atrPct": 2.122,
+    "fund": {
+     "divYield": 0.30774,
+     "divAmount": 1.08,
+     "divFreq": 4,
+     "divExDate": "2026-11-12",
+     "nextDivExDate": "2027-02-12",
+     "divPayDate": "2026-11-16",
+     "nextDivPayDate": "2027-02-16",
+     "avgVol10": 46413053.0,
+     "avgVol1y": 49316317.0,
+     "peRatio": 38.62472,
+     "eps": 8.98,
+     "high52": 360.83,
+     "low52": 243.42
+    }
    }
   },
   "AMD": {
@@ -76,7 +91,17 @@
     "last": 451.14,
     "hv20": 1.2026,
     "hv60": 0.9501,
-    "atrPct": 9.381
+    "atrPct": 9.381,
+    "fund": {
+     "divYield": 0.0,
+     "divAmount": 0.0,
+     "avgVol10": 43180595.0,
+     "avgVol1y": 40580429.0,
+     "peRatio": 104.84381,
+     "eps": 2.61,
+     "high52": 658.52,
+     "low52": 188.22
+    }
    }
   },
   "AMZN": {
@@ -101,7 +126,17 @@
     "last": 254.52,
     "hv20": 0.4004,
     "hv60": 0.3587,
-    "atrPct": 4.082
+    "atrPct": 4.083,
+    "fund": {
+     "divYield": 0.0,
+     "divAmount": 0.0,
+     "avgVol10": 50512416.0,
+     "avgVol1y": 45800344.0,
+     "peRatio": 20.91405,
+     "eps": 7.17,
+     "high52": 287.2,
+     "low52": 196.0
+    }
    }
   },
   "AVGO": {
@@ -126,7 +161,22 @@
     "last": 317.18,
     "hv20": 0.8205,
     "hv60": 0.6119,
-    "atrPct": 6.266
+    "atrPct": 6.266,
+    "fund": {
+     "divYield": 0.7639,
+     "divAmount": 2.6,
+     "divFreq": 4,
+     "divExDate": "2026-09-21",
+     "nextDivExDate": "2026-12-21",
+     "divPayDate": "2026-09-30",
+     "nextDivPayDate": "2026-12-30",
+     "avgVol10": 31587524.0,
+     "avgVol1y": 25248729.0,
+     "peRatio": 43.91963,
+     "eps": 4.77,
+     "high52": 495.0,
+     "low52": 278.0
+    }
    }
   },
   "BAC": {
@@ -151,7 +201,22 @@
     "last": 46.8,
     "hv20": 0.2206,
     "hv60": 0.2527,
-    "atrPct": 2.492
+    "atrPct": 2.492,
+    "fund": {
+     "divYield": 2.63918,
+     "divAmount": 1.28,
+     "divFreq": 4,
+     "divExDate": "2026-12-04",
+     "nextDivExDate": "2027-03-04",
+     "divPayDate": "2026-12-24",
+     "nextDivPayDate": "2027-03-24",
+     "avgVol10": 37830660.0,
+     "avgVol1y": 37242558.0,
+     "peRatio": 11.30316,
+     "eps": 3.81,
+     "high52": 65.225,
+     "low52": 46.115
+    }
    }
   },
   "CVX": {
@@ -176,7 +241,22 @@
     "last": 212.31,
     "hv20": 0.2332,
     "hv60": 0.2495,
-    "atrPct": 2.07
+    "atrPct": 2.081,
+    "fund": {
+     "divYield": 3.30134,
+     "divAmount": 7.12,
+     "divFreq": 4,
+     "divExDate": "2026-11-18",
+     "nextDivExDate": "2027-02-18",
+     "divPayDate": "2026-12-10",
+     "nextDivPayDate": "2027-03-10",
+     "avgVol10": 8937551.0,
+     "avgVol1y": 9562710.0,
+     "peRatio": 15.58663,
+     "eps": 6.63,
+     "high52": 236.48,
+     "low52": 146.49
+    }
    }
   },
   "GLD": {
@@ -201,7 +281,17 @@
     "last": 346.91,
     "hv20": 0.3147,
     "hv60": 0.2594,
-    "atrPct": 2.437
+    "atrPct": 2.438,
+    "fund": {
+     "divYield": 0.0,
+     "divAmount": 0.0,
+     "avgVol10": 12058472.0,
+     "avgVol1y": 11964326.0,
+     "peRatio": 11.64773,
+     "eps": 29.43234,
+     "high52": 509.7,
+     "low52": 313.96
+    }
    }
   },
   "GOOG": {
@@ -226,7 +316,22 @@
     "last": 281.75,
     "hv20": 0.4341,
     "hv60": 0.413,
-    "atrPct": 4.112
+    "atrPct": 4.112,
+    "fund": {
+     "divYield": 0.30504,
+     "divAmount": 0.88,
+     "divFreq": 4,
+     "divExDate": "2026-12-07",
+     "nextDivExDate": "2027-03-08",
+     "divPayDate": "2026-12-14",
+     "nextDivPayDate": "2027-03-15",
+     "avgVol10": 28317707.0,
+     "avgVol1y": 22100167.0,
+     "peRatio": 15.04626,
+     "eps": 10.80057,
+     "high52": 404.47,
+     "low52": 260.692
+    }
    }
   },
   "INTC": {
@@ -251,7 +356,17 @@
     "last": 58.51,
     "hv20": 0.9806,
     "hv60": 1.0563,
-    "atrPct": 7.748
+    "atrPct": 7.748,
+    "fund": {
+     "divYield": 0.0,
+     "divAmount": 0.0,
+     "avgVol10": 125009718.0,
+     "avgVol1y": 113214132.0,
+     "peRatio": -26.57194,
+     "eps": -0.06,
+     "high52": 142.35,
+     "low52": 34.95
+    }
    }
   },
   "JPM": {
@@ -276,7 +391,22 @@
     "last": 317.85,
     "hv20": 0.2344,
     "hv60": 0.2282,
-    "atrPct": 2.476
+    "atrPct": 2.476,
+    "fund": {
+     "divYield": 2.03014,
+     "divAmount": 6.6,
+     "divFreq": 4,
+     "divExDate": "2026-10-06",
+     "nextDivExDate": "2027-01-06",
+     "divPayDate": "2026-10-31",
+     "nextDivPayDate": "2027-02-01",
+     "avgVol10": 7391407.0,
+     "avgVol1y": 8756545.0,
+     "peRatio": 13.47654,
+     "eps": 20.02,
+     "high52": 366.5,
+     "low52": 279.1
+    }
    }
   },
   "META": {
@@ -301,7 +431,22 @@
     "last": 625.7,
     "hv20": 0.4761,
     "hv60": 0.472,
-    "atrPct": 4.047
+    "atrPct": 4.048,
+    "fund": {
+     "divYield": 0.32493,
+     "divAmount": 2.1,
+     "divFreq": 4,
+     "divExDate": "2026-09-21",
+     "nextDivExDate": "2026-12-21",
+     "divPayDate": "2026-09-28",
+     "nextDivPayDate": "2026-12-28",
+     "avgVol10": 15894655.0,
+     "avgVol1y": 16776959.0,
+     "peRatio": 21.39841,
+     "eps": 23.49,
+     "high52": 779.8192,
+     "low52": 520.26
+    }
    }
   },
   "MSFT": {
@@ -326,7 +471,22 @@
     "last": 450.0,
     "hv20": 0.2634,
     "hv60": 0.2919,
-    "atrPct": 3.633
+    "atrPct": 3.635,
+    "fund": {
+     "divYield": 0.8226,
+     "divAmount": 3.92,
+     "divFreq": 4,
+     "divExDate": "2026-11-19",
+     "nextDivExDate": "2027-02-19",
+     "divPayDate": "2026-12-10",
+     "nextDivPayDate": "2027-03-10",
+     "avgVol10": 28885407.0,
+     "avgVol1y": 28819796.0,
+     "peRatio": 24.38995,
+     "eps": 17.95,
+     "high52": 559.15,
+     "low52": 349.2
+    }
    }
   },
   "MU": {
@@ -351,7 +511,22 @@
     "last": 727.08,
     "hv20": 1.2253,
     "hv60": 0.9266,
-    "atrPct": 9.292
+    "atrPct": 9.292,
+    "fund": {
+     "divYield": 0.08339,
+     "divAmount": 0.6,
+     "divFreq": 4,
+     "divExDate": "2026-10-14",
+     "nextDivExDate": "2027-01-14",
+     "divPayDate": "2026-10-29",
+     "nextDivPayDate": "2027-01-29",
+     "avgVol10": 40305800.0,
+     "avgVol1y": 34479898.0,
+     "peRatio": 10.23947,
+     "eps": 74.33,
+     "high52": 1255.0,
+     "low52": 221.69
+    }
    }
   },
   "NFLX": {
@@ -376,7 +551,17 @@
     "last": 57.98,
     "hv20": 0.304,
     "hv60": 0.3378,
-    "atrPct": 3.351
+    "atrPct": 3.352,
+    "fund": {
+     "divYield": 0.0,
+     "divAmount": 0.0,
+     "avgVol10": 40124909.0,
+     "avgVol1y": 40568834.0,
+     "peRatio": 17.30396,
+     "eps": 2.53,
+     "high52": 108.945,
+     "low52": 56.56
+    }
    }
   },
   "NVDA": {
@@ -401,7 +586,22 @@
     "last": 138.81,
     "hv20": 1.2656,
     "hv60": 0.7855,
-    "atrPct": 9.382
+    "atrPct": 9.382,
+    "fund": {
+     "divYield": 0.65911,
+     "divAmount": 1.0,
+     "divFreq": 4,
+     "divExDate": "2026-12-02",
+     "nextDivExDate": "2027-03-02",
+     "divPayDate": "2026-12-23",
+     "nextDivPayDate": "2027-03-23",
+     "avgVol10": 374961209.0,
+     "avgVol1y": 172515888.0,
+     "peRatio": 16.17444,
+     "eps": 4.9,
+     "high52": 243.37,
+     "low52": 124.5
+    }
    }
   },
   "OXY": {
@@ -426,7 +626,22 @@
     "last": 54.56,
     "hv20": 0.282,
     "hv60": 0.3317,
-    "atrPct": 2.625
+    "atrPct": 2.628,
+    "fund": {
+     "divYield": 1.99715,
+     "divAmount": 1.12,
+     "divFreq": 4,
+     "divExDate": "2026-12-10",
+     "nextDivExDate": "2027-03-10",
+     "divPayDate": "2027-01-15",
+     "nextDivPayDate": "2027-04-15",
+     "avgVol10": 9264333.0,
+     "avgVol1y": 11252241.0,
+     "peRatio": 12.26313,
+     "eps": 1.35,
+     "high52": 67.45,
+     "low52": 38.8
+    }
    }
   },
   "QQQ": {
@@ -451,7 +666,22 @@
     "last": 654.41,
     "hv20": 0.4281,
     "hv60": 0.3233,
-    "atrPct": 3.246
+    "atrPct": 3.246,
+    "fund": {
+     "divYield": 0.45113,
+     "divAmount": 3.00572,
+     "divFreq": 4,
+     "divExDate": "2026-09-21",
+     "nextDivExDate": "2026-12-21",
+     "divPayDate": "2026-10-08",
+     "nextDivPayDate": "2027-01-08",
+     "avgVol10": 64992839.0,
+     "avgVol1y": 49911940.0,
+     "peRatio": 4.90021,
+     "eps": 137.16969,
+     "high52": 762.86,
+     "low52": 555.6
+    }
    }
   },
   "SLV": {
@@ -476,7 +706,17 @@
     "last": 41.72,
     "hv20": 0.5613,
     "hv60": 0.4616,
-    "atrPct": 4.534
+    "atrPct": 4.534,
+    "fund": {
+     "divYield": 0.0,
+     "divAmount": 0.0,
+     "avgVol10": 31487329.0,
+     "avgVol1y": 38993728.0,
+     "peRatio": 2.93918,
+     "eps": 40.9,
+     "high52": 109.83,
+     "low52": 34.48
+    }
    }
   },
   "SPY": {
@@ -501,7 +741,22 @@
     "last": 728.08,
     "hv20": 0.2765,
     "hv60": 0.2047,
-    "atrPct": 2.139
+    "atrPct": 2.139,
+    "fund": {
+     "divYield": 1.02257,
+     "divAmount": 7.55534,
+     "divFreq": 4,
+     "divExDate": "2026-09-18",
+     "nextDivExDate": "2026-12-18",
+     "divPayDate": "2026-10-30",
+     "nextDivPayDate": "2027-02-01",
+     "avgVol10": 68265209.0,
+     "avgVol1y": 65962721.0,
+     "peRatio": 7.44902,
+     "eps": 99.2319,
+     "high52": 781.62,
+     "low52": 629.28
+    }
    }
   },
   "TSLA": {
@@ -526,7 +781,17 @@
     "last": 410.65,
     "hv20": 0.6275,
     "hv60": 0.5143,
-    "atrPct": 4.671
+    "atrPct": 4.671,
+    "fund": {
+     "divYield": 0.0,
+     "divAmount": 0.0,
+     "avgVol10": 34481392.0,
+     "avgVol1y": 63007187.0,
+     "peRatio": 466.67692,
+     "eps": 1.08,
+     "high52": 498.83,
+     "low52": 297.38
+    }
    }
   },
   "USO": {
@@ -551,7 +816,17 @@
     "last": 138.58,
     "hv20": 0.405,
     "hv60": 0.4298,
-    "atrPct": 3.402
+    "atrPct": 3.404,
+    "fund": {
+     "divYield": 0.0,
+     "divAmount": 0.0,
+     "avgVol10": 3233583.0,
+     "avgVol1y": 10756923.0,
+     "peRatio": 1.66727,
+     "eps": -4.81101,
+     "high52": 171.82,
+     "low52": 65.985
+    }
    }
   },
   "XOM": {
@@ -576,7 +851,318 @@
     "last": 162.3,
     "hv20": 0.2229,
     "hv60": 0.2659,
-    "atrPct": 2.095
+    "atrPct": 2.098,
+    "fund": {
+     "divYield": 2.6248,
+     "divAmount": 4.28,
+     "divFreq": 4,
+     "divExDate": "2026-11-16",
+     "nextDivExDate": "2027-02-16",
+     "divPayDate": "2026-12-10",
+     "nextDivPayDate": "2027-03-10",
+     "avgVol10": 15640338.0,
+     "avgVol1y": 16655647.0,
+     "peRatio": 16.63673,
+     "eps": 6.7,
+     "high52": 188.5,
+     "low52": 114.61
+    }
+   }
+  }
+ },
+ "fundamentals": {
+  "date": "2026-12-05",
+  "src": "Charles Schwab Market Data API \u00b7 quotes fundamental",
+  "symbols": {
+   "AAPL": {
+    "divYield": 0.30774,
+    "divAmount": 1.08,
+    "divFreq": 4,
+    "divExDate": "2026-11-12",
+    "nextDivExDate": "2027-02-12",
+    "divPayDate": "2026-11-16",
+    "nextDivPayDate": "2027-02-16",
+    "avgVol10": 46413053.0,
+    "avgVol1y": 49316317.0,
+    "peRatio": 38.62472,
+    "eps": 8.98,
+    "high52": 360.83,
+    "low52": 243.42
+   },
+   "AMD": {
+    "divYield": 0.0,
+    "divAmount": 0.0,
+    "avgVol10": 43180595.0,
+    "avgVol1y": 40580429.0,
+    "peRatio": 104.84381,
+    "eps": 2.61,
+    "high52": 658.52,
+    "low52": 188.22
+   },
+   "AMZN": {
+    "divYield": 0.0,
+    "divAmount": 0.0,
+    "avgVol10": 50512416.0,
+    "avgVol1y": 45800344.0,
+    "peRatio": 20.91405,
+    "eps": 7.17,
+    "high52": 287.2,
+    "low52": 196.0
+   },
+   "AVGO": {
+    "divYield": 0.7639,
+    "divAmount": 2.6,
+    "divFreq": 4,
+    "divExDate": "2026-09-21",
+    "nextDivExDate": "2026-12-21",
+    "divPayDate": "2026-09-30",
+    "nextDivPayDate": "2026-12-30",
+    "avgVol10": 31587524.0,
+    "avgVol1y": 25248729.0,
+    "peRatio": 43.91963,
+    "eps": 4.77,
+    "high52": 495.0,
+    "low52": 278.0
+   },
+   "BAC": {
+    "divYield": 2.63918,
+    "divAmount": 1.28,
+    "divFreq": 4,
+    "divExDate": "2026-12-04",
+    "nextDivExDate": "2027-03-04",
+    "divPayDate": "2026-12-24",
+    "nextDivPayDate": "2027-03-24",
+    "avgVol10": 37830660.0,
+    "avgVol1y": 37242558.0,
+    "peRatio": 11.30316,
+    "eps": 3.81,
+    "high52": 65.225,
+    "low52": 46.115
+   },
+   "CVX": {
+    "divYield": 3.30134,
+    "divAmount": 7.12,
+    "divFreq": 4,
+    "divExDate": "2026-11-18",
+    "nextDivExDate": "2027-02-18",
+    "divPayDate": "2026-12-10",
+    "nextDivPayDate": "2027-03-10",
+    "avgVol10": 8937551.0,
+    "avgVol1y": 9562710.0,
+    "peRatio": 15.58663,
+    "eps": 6.63,
+    "high52": 236.48,
+    "low52": 146.49
+   },
+   "GLD": {
+    "divYield": 0.0,
+    "divAmount": 0.0,
+    "avgVol10": 12058472.0,
+    "avgVol1y": 11964326.0,
+    "peRatio": 11.64773,
+    "eps": 29.43234,
+    "high52": 509.7,
+    "low52": 313.96
+   },
+   "GOOG": {
+    "divYield": 0.30504,
+    "divAmount": 0.88,
+    "divFreq": 4,
+    "divExDate": "2026-12-07",
+    "nextDivExDate": "2027-03-08",
+    "divPayDate": "2026-12-14",
+    "nextDivPayDate": "2027-03-15",
+    "avgVol10": 28317707.0,
+    "avgVol1y": 22100167.0,
+    "peRatio": 15.04626,
+    "eps": 10.80057,
+    "high52": 404.47,
+    "low52": 260.692
+   },
+   "INTC": {
+    "divYield": 0.0,
+    "divAmount": 0.0,
+    "avgVol10": 125009718.0,
+    "avgVol1y": 113214132.0,
+    "peRatio": -26.57194,
+    "eps": -0.06,
+    "high52": 142.35,
+    "low52": 34.95
+   },
+   "JPM": {
+    "divYield": 2.03014,
+    "divAmount": 6.6,
+    "divFreq": 4,
+    "divExDate": "2026-10-06",
+    "nextDivExDate": "2027-01-06",
+    "divPayDate": "2026-10-31",
+    "nextDivPayDate": "2027-02-01",
+    "avgVol10": 7391407.0,
+    "avgVol1y": 8756545.0,
+    "peRatio": 13.47654,
+    "eps": 20.02,
+    "high52": 366.5,
+    "low52": 279.1
+   },
+   "META": {
+    "divYield": 0.32493,
+    "divAmount": 2.1,
+    "divFreq": 4,
+    "divExDate": "2026-09-21",
+    "nextDivExDate": "2026-12-21",
+    "divPayDate": "2026-09-28",
+    "nextDivPayDate": "2026-12-28",
+    "avgVol10": 15894655.0,
+    "avgVol1y": 16776959.0,
+    "peRatio": 21.39841,
+    "eps": 23.49,
+    "high52": 779.8192,
+    "low52": 520.26
+   },
+   "MSFT": {
+    "divYield": 0.8226,
+    "divAmount": 3.92,
+    "divFreq": 4,
+    "divExDate": "2026-11-19",
+    "nextDivExDate": "2027-02-19",
+    "divPayDate": "2026-12-10",
+    "nextDivPayDate": "2027-03-10",
+    "avgVol10": 28885407.0,
+    "avgVol1y": 28819796.0,
+    "peRatio": 24.38995,
+    "eps": 17.95,
+    "high52": 559.15,
+    "low52": 349.2
+   },
+   "MU": {
+    "divYield": 0.08339,
+    "divAmount": 0.6,
+    "divFreq": 4,
+    "divExDate": "2026-10-14",
+    "nextDivExDate": "2027-01-14",
+    "divPayDate": "2026-10-29",
+    "nextDivPayDate": "2027-01-29",
+    "avgVol10": 40305800.0,
+    "avgVol1y": 34479898.0,
+    "peRatio": 10.23947,
+    "eps": 74.33,
+    "high52": 1255.0,
+    "low52": 221.69
+   },
+   "NFLX": {
+    "divYield": 0.0,
+    "divAmount": 0.0,
+    "avgVol10": 40124909.0,
+    "avgVol1y": 40568834.0,
+    "peRatio": 17.30396,
+    "eps": 2.53,
+    "high52": 108.945,
+    "low52": 56.56
+   },
+   "NVDA": {
+    "divYield": 0.65911,
+    "divAmount": 1.0,
+    "divFreq": 4,
+    "divExDate": "2026-12-02",
+    "nextDivExDate": "2027-03-02",
+    "divPayDate": "2026-12-23",
+    "nextDivPayDate": "2027-03-23",
+    "avgVol10": 374961209.0,
+    "avgVol1y": 172515888.0,
+    "peRatio": 16.17444,
+    "eps": 4.9,
+    "high52": 243.37,
+    "low52": 124.5
+   },
+   "OXY": {
+    "divYield": 1.99715,
+    "divAmount": 1.12,
+    "divFreq": 4,
+    "divExDate": "2026-12-10",
+    "nextDivExDate": "2027-03-10",
+    "divPayDate": "2027-01-15",
+    "nextDivPayDate": "2027-04-15",
+    "avgVol10": 9264333.0,
+    "avgVol1y": 11252241.0,
+    "peRatio": 12.26313,
+    "eps": 1.35,
+    "high52": 67.45,
+    "low52": 38.8
+   },
+   "QQQ": {
+    "divYield": 0.45113,
+    "divAmount": 3.00572,
+    "divFreq": 4,
+    "divExDate": "2026-09-21",
+    "nextDivExDate": "2026-12-21",
+    "divPayDate": "2026-10-08",
+    "nextDivPayDate": "2027-01-08",
+    "avgVol10": 64992839.0,
+    "avgVol1y": 49911940.0,
+    "peRatio": 4.90021,
+    "eps": 137.16969,
+    "high52": 762.86,
+    "low52": 555.6
+   },
+   "SLV": {
+    "divYield": 0.0,
+    "divAmount": 0.0,
+    "avgVol10": 31487329.0,
+    "avgVol1y": 38993728.0,
+    "peRatio": 2.93918,
+    "eps": 40.9,
+    "high52": 109.83,
+    "low52": 34.48
+   },
+   "SPY": {
+    "divYield": 1.02257,
+    "divAmount": 7.55534,
+    "divFreq": 4,
+    "divExDate": "2026-09-18",
+    "nextDivExDate": "2026-12-18",
+    "divPayDate": "2026-10-30",
+    "nextDivPayDate": "2027-02-01",
+    "avgVol10": 68265209.0,
+    "avgVol1y": 65962721.0,
+    "peRatio": 7.44902,
+    "eps": 99.2319,
+    "high52": 781.62,
+    "low52": 629.28
+   },
+   "TSLA": {
+    "divYield": 0.0,
+    "divAmount": 0.0,
+    "avgVol10": 34481392.0,
+    "avgVol1y": 63007187.0,
+    "peRatio": 466.67692,
+    "eps": 1.08,
+    "high52": 498.83,
+    "low52": 297.38
+   },
+   "USO": {
+    "divYield": 0.0,
+    "divAmount": 0.0,
+    "avgVol10": 3233583.0,
+    "avgVol1y": 10756923.0,
+    "peRatio": 1.66727,
+    "eps": -4.81101,
+    "high52": 171.82,
+    "low52": 65.985
+   },
+   "XOM": {
+    "divYield": 2.6248,
+    "divAmount": 4.28,
+    "divFreq": 4,
+    "divExDate": "2026-11-16",
+    "nextDivExDate": "2027-02-16",
+    "divPayDate": "2026-12-10",
+    "nextDivPayDate": "2027-03-10",
+    "avgVol10": 15640338.0,
+    "avgVol1y": 16655647.0,
+    "peRatio": 16.63673,
+    "eps": 6.7,
+    "high52": 188.5,
+    "low52": 114.61
    }
   }
  }
