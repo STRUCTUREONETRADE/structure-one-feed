@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install yfinance pandas
-      - run: mkdir -p data && python feed.py && (python forming.py || true) && (python calib.py || true) && (python rates.py || true)
+      - run: mkdir -p data && python feed.py && (python forming.py || true) && (python calib.py || true) && (python rates.py || true) && (git fetch -q --depth=1 origin chains:refs/remotes/origin/chains && python ivlog.py || true)
         env:
           TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}
           # v386 · price source: repo variable FEED_SRC = yahoo (default) · shadow (Yahoo feeds, Schwab compared in data/src_check.json) · schwab
