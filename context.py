@@ -1,4 +1,9 @@
-# Structure One feed · CONTEXT AND PRE-MARKET QUOTES (Feed 429, 4 Dec 2026) → data/context.json
+# Structure One feed · CONTEXT AND PRE-MARKET QUOTES (Feed 429, 4 Dec 2026 · flat-quote guard Feed 440, 7 Dec 2026) → data/context.json
+#   Feed 440: on 7 Dec at 7:35–7:38 AM Schwab answered 8 symbols with the previous close stamped with a current time (a flat
+#   quote), and DEV's 7:40 News Pulse read them as "no pre-market trade yet". Two guards: (1) when the newest Schwab block
+#   repeats the previous close while another block has a different trade from today, that trade is used; (2) a flat quote
+#   for a symbol that had a real move in this morning's file within the last 15 minutes keeps that last good quote, marked
+#   "hold" with its own time. A symbol that never traded stays flat. Nothing is estimated: a held quote is a real earlier trade.
 #   Pre-market (7:00–9:20 AM ET, premarket.yml) and every 5 minutes in the session (the session loop), plus 4:01 and 4:20 PM.
 #   - quotes: the 22 symbols' latest trade with its time (pre-market, regular or after hours). Schwab quotes first (read-only
 #     market data, same weekly sign-in as the feed), Yahoo 1-minute bars with pre/post hours as the fallback. The previous
@@ -143,6 +148,16 @@ def feed_prev(today):
         return {}
 
 
+def _age_min(now, hm):
+    """Minutes from an 'HH:MM' ET time today to now (negative or unreadable → large)."""
+    try:
+        h, m = (int(x) for x in hm.split(":"))
+        d = (now.hour * 60 + now.minute) - (h * 60 + m)
+        return d if d >= 0 else 999
+    except Exception:
+        return 999
+
+
 def schwab_quotes(log):
     try:
         import schwab_src
@@ -165,6 +180,13 @@ def schwab_quotes(log):
                 cands.append((int(b[tk]), float(b[pk]), blk))
         if cands:
             ms, p, blk = max(cands)
+            pc = (q.get("quote") or {}).get("closePrice")   # Feed 440 · guard 1: the newest block only repeats the previous close
+            if pc and abs(p - float(pc)) < 0.005:
+                day = dt.datetime.fromtimestamp(ms / 1000, UTC).astimezone(NY).date()
+                alt = [c for c in cands if abs(c[1] - float(pc)) >= 0.005
+                       and dt.datetime.fromtimestamp(c[0] / 1000, UTC).astimezone(NY).date() == day]
+                if alt:
+                    ms, p, blk = max(alt)
             out[s] = (dt.datetime.fromtimestamp(ms / 1000, UTC), p, "schwab")
     return out, "ok"
 
@@ -251,6 +273,12 @@ def main():
         if t.astimezone(NY).date() != today:
             continue   # only a trade from today (pre-market, regular or after hours), against the previous session's close
         quotes[s] = {"p": round(p, 4), "prev": prev, "pd": pdte, "c": round((p / prev - 1) * 100, 2), "t": et_hm(t), "src": src}
+        # Feed 440 · guard 2: a flat quote right after a real move keeps the last good quote (15 minutes at most)
+        oq = (old.get("quotes") or {}).get(s) if old.get("date") == today.isoformat() else None
+        if (abs(p - prev) < 0.005 and oq and oq.get("prev") == prev and abs(oq.get("p", prev) - prev) >= 0.005
+                and oq.get("t") and _age_min(now, oq.get("ht") or oq["t"]) <= 15):
+            quotes[s] = dict(oq, hold=1, ht=oq.get("ht") or oq["t"])
+            log.append(f"hold {s}: flat quote {et_hm(t)} · kept {quotes[s]['ht']}")
     # sectors: today's move while the session runs or after it; in the pre-market the last completed session's move
     live = session(now) in ("regular", "post") or (session(now) == "closed" and now.weekday() < 5 and now.hour >= 20)
     sectors = {"basis": "today" if live else "last session", "rows": sorted(
