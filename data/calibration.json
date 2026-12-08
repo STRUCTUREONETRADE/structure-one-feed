@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-07T22:39:53+00:00",
+ "generated": "2026-12-08T14:45:00+00:00",
  "rate": {
-  "value": 0.04232,
-  "asof": "2026-12-07",
+  "value": 0.04255,
+  "asof": "2026-12-08",
   "source": "^IRX 13-week T-bill (Yahoo Finance)"
  },
  "defaults": {
@@ -62,7 +62,7 @@
      "nextDivPayDate": "2027-02-16",
      "avgVol10": 45696010.0,
      "avgVol1y": 49201435.0,
-     "peRatio": 38.51559,
+     "peRatio": 38.91537,
      "eps": 8.98,
      "high52": 360.83,
      "low52": 243.42
@@ -97,7 +97,7 @@
      "divAmount": 0.0,
      "avgVol10": 38902688.0,
      "avgVol1y": 40359019.0,
-     "peRatio": 96.44442,
+     "peRatio": 91.64507,
      "eps": 2.61,
      "high52": 658.52,
      "low52": 188.22
@@ -132,7 +132,7 @@
      "divAmount": 0.0,
      "avgVol10": 48321073.0,
      "avgVol1y": 45791587.0,
-     "peRatio": 20.56977,
+     "peRatio": 20.62957,
      "eps": 7.17,
      "high52": 287.2,
      "low52": 196.0
@@ -172,7 +172,7 @@
      "nextDivPayDate": "2026-12-30",
      "avgVol10": 30853964.0,
      "avgVol1y": 25227747.0,
-     "peRatio": 40.48602,
+     "peRatio": 39.59762,
      "eps": 4.77,
      "high52": 495.0,
      "low52": 278.0
@@ -212,7 +212,7 @@
      "nextDivPayDate": "2027-03-24",
      "avgVol10": 38426434.0,
      "avgVol1y": 37225116.0,
-     "peRatio": 11.13893,
+     "peRatio": 11.07705,
      "eps": 3.81,
      "high52": 65.225,
      "low52": 46.115
@@ -241,7 +241,7 @@
     "last": 212.02,
     "hv20": 0.2332,
     "hv60": 0.2492,
-    "atrPct": 2.076,
+    "atrPct": 2.077,
     "fund": {
      "divYield": 3.35359,
      "divAmount": 7.12,
@@ -252,7 +252,7 @@
      "nextDivPayDate": "2027-03-10",
      "avgVol10": 8112064.0,
      "avgVol1y": 9533045.0,
-     "peRatio": 15.58516,
+     "peRatio": 15.56388,
      "eps": 6.63,
      "high52": 236.48,
      "low52": 146.49
@@ -287,7 +287,7 @@
      "divAmount": 0.0,
      "avgVol10": 12356049.0,
      "avgVol1y": 11972442.0,
-     "peRatio": 11.78669,
+     "peRatio": 11.76869,
      "eps": 29.43234,
      "high52": 509.7,
      "low52": 313.96
@@ -327,7 +327,7 @@
      "nextDivPayDate": "2027-03-15",
      "avgVol10": 26644083.0,
      "avgVol1y": 22018193.0,
-     "peRatio": 14.73304,
+     "peRatio": 14.84964,
      "eps": 10.80057,
      "high52": 404.47,
      "low52": 260.692
@@ -362,7 +362,7 @@
      "divAmount": 0.0,
      "avgVol10": 124632286.0,
      "avgVol1y": 113213327.0,
-     "peRatio": -24.65468,
+     "peRatio": -23.44533,
      "eps": -0.06,
      "high52": 142.35,
      "low52": 34.95
@@ -402,7 +402,7 @@
      "nextDivPayDate": "2027-02-01",
      "avgVol10": 7271299.0,
      "avgVol1y": 8743367.0,
-     "peRatio": 13.34803,
+     "peRatio": 13.21911,
      "eps": 20.02,
      "high52": 366.5,
      "low52": 279.1
@@ -431,7 +431,7 @@
     "last": 650.6,
     "hv20": 0.494,
     "hv60": 0.4788,
-    "atrPct": 4.023,
+    "atrPct": 4.024,
     "fund": {
      "divYield": 0.33562,
      "divAmount": 2.1,
@@ -442,7 +442,7 @@
      "nextDivPayDate": "2027-03-22",
      "avgVol10": 15730262.0,
      "avgVol1y": 16774877.0,
-     "peRatio": 21.33669,
+     "peRatio": 22.18579,
      "eps": 23.49,
      "high52": 779.8192,
      "low52": 520.26
@@ -482,7 +482,7 @@
      "nextDivPayDate": "2027-06-11",
      "avgVol10": 28606891.0,
      "avgVol1y": 28823758.0,
-     "peRatio": 23.49656,
+     "peRatio": 23.94404,
      "eps": 17.95,
      "high52": 559.15,
      "low52": 349.2
@@ -522,7 +522,7 @@
      "nextDivPayDate": "2027-01-29",
      "avgVol10": 41152857.0,
      "avgVol1y": 34538988.0,
-     "peRatio": 9.78178,
+     "peRatio": 9.1231,
      "eps": 74.33,
      "high52": 1255.0,
      "low52": 221.69
@@ -551,13 +551,13 @@
     "last": 58.98,
     "hv20": 0.2968,
     "hv60": 0.3375,
-    "atrPct": 3.192,
+    "atrPct": 3.194,
     "fund": {
      "divYield": 0.0,
      "divAmount": 0.0,
      "avgVol10": 40942206.0,
      "avgVol1y": 40623142.0,
-     "peRatio": 16.78293,
+     "peRatio": 17.07239,
      "eps": 2.53,
      "high52": 108.945,
      "low52": 56.56
@@ -597,7 +597,7 @@
      "nextDivPayDate": "2027-03-23",
      "avgVol10": 368821561.0,
      "avgVol1y": 173254134.0,
-     "peRatio": 14.91117,
+     "peRatio": 14.05824,
      "eps": 4.9,
      "high52": 243.37,
      "low52": 124.5
@@ -677,7 +677,7 @@
      "nextDivPayDate": "2027-01-08",
      "avgVol10": 62635126.0,
      "avgVol1y": 49903518.0,
-     "peRatio": 4.77081,
+     "peRatio": 4.69608,
      "eps": 137.16969,
      "high52": 762.86,
      "low52": 555.6
@@ -712,7 +712,7 @@
      "divAmount": 0.0,
      "avgVol10": 30443332.0,
      "avgVol1y": 39018201.0,
-     "peRatio": 2.95263,
+     "peRatio": 2.89389,
      "eps": 40.9,
      "high52": 109.83,
      "low52": 34.48
@@ -752,7 +752,7 @@
      "nextDivPayDate": "2027-02-01",
      "avgVol10": 64499553.0,
      "avgVol1y": 65786528.0,
-     "peRatio": 7.33716,
+     "peRatio": 7.26722,
      "eps": 99.2319,
      "high52": 781.62,
      "low52": 629.28
@@ -787,7 +787,7 @@
      "divAmount": 0.0,
      "avgVol10": 34779833.0,
      "avgVol1y": 62324877.0,
-     "peRatio": 451.17449,
+     "peRatio": 404.44747,
      "eps": 1.08,
      "high52": 498.83,
      "low52": 297.38
@@ -816,13 +816,13 @@
     "last": 135.47,
     "hv20": 0.4102,
     "hv60": 0.4298,
-    "atrPct": 3.302,
+    "atrPct": 3.303,
     "fund": {
      "divYield": 0.0,
      "divAmount": 0.0,
      "avgVol10": 3131320.0,
      "avgVol1y": 10590411.0,
-     "peRatio": 1.64824,
+     "peRatio": 1.61125,
      "eps": -4.81101,
      "high52": 171.82,
      "low52": 65.985
@@ -851,7 +851,7 @@
     "last": 162.15,
     "hv20": 0.2223,
     "hv60": 0.2657,
-    "atrPct": 2.047,
+    "atrPct": 2.046,
     "fund": {
      "divYield": 2.63709,
      "divAmount": 4.28,
@@ -862,7 +862,7 @@
      "nextDivPayDate": "2027-03-10",
      "avgVol10": 14733449.0,
      "avgVol1y": 16573085.0,
-     "peRatio": 16.73261,
+     "peRatio": 16.71715,
      "eps": 6.7,
      "high52": 188.5,
      "low52": 114.61
@@ -871,7 +871,7 @@
   }
  },
  "fundamentals": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "src": "Charles Schwab Market Data API \u00b7 quotes fundamental",
   "symbols": {
    "AAPL": {
@@ -884,7 +884,7 @@
     "nextDivPayDate": "2027-02-16",
     "avgVol10": 45696010.0,
     "avgVol1y": 49201435.0,
-    "peRatio": 38.51559,
+    "peRatio": 38.91537,
     "eps": 8.98,
     "high52": 360.83,
     "low52": 243.42
@@ -894,7 +894,7 @@
     "divAmount": 0.0,
     "avgVol10": 38902688.0,
     "avgVol1y": 40359019.0,
-    "peRatio": 96.44442,
+    "peRatio": 91.64507,
     "eps": 2.61,
     "high52": 658.52,
     "low52": 188.22
@@ -904,7 +904,7 @@
     "divAmount": 0.0,
     "avgVol10": 48321073.0,
     "avgVol1y": 45791587.0,
-    "peRatio": 20.56977,
+    "peRatio": 20.62957,
     "eps": 7.17,
     "high52": 287.2,
     "low52": 196.0
@@ -919,7 +919,7 @@
     "nextDivPayDate": "2026-12-30",
     "avgVol10": 30853964.0,
     "avgVol1y": 25227747.0,
-    "peRatio": 40.48602,
+    "peRatio": 39.59762,
     "eps": 4.77,
     "high52": 495.0,
     "low52": 278.0
@@ -934,7 +934,7 @@
     "nextDivPayDate": "2027-03-24",
     "avgVol10": 38426434.0,
     "avgVol1y": 37225116.0,
-    "peRatio": 11.13893,
+    "peRatio": 11.07705,
     "eps": 3.81,
     "high52": 65.225,
     "low52": 46.115
@@ -949,7 +949,7 @@
     "nextDivPayDate": "2027-03-10",
     "avgVol10": 8112064.0,
     "avgVol1y": 9533045.0,
-    "peRatio": 15.58516,
+    "peRatio": 15.56388,
     "eps": 6.63,
     "high52": 236.48,
     "low52": 146.49
@@ -959,7 +959,7 @@
     "divAmount": 0.0,
     "avgVol10": 12356049.0,
     "avgVol1y": 11972442.0,
-    "peRatio": 11.78669,
+    "peRatio": 11.76869,
     "eps": 29.43234,
     "high52": 509.7,
     "low52": 313.96
@@ -974,7 +974,7 @@
     "nextDivPayDate": "2027-03-15",
     "avgVol10": 26644083.0,
     "avgVol1y": 22018193.0,
-    "peRatio": 14.73304,
+    "peRatio": 14.84964,
     "eps": 10.80057,
     "high52": 404.47,
     "low52": 260.692
@@ -984,7 +984,7 @@
     "divAmount": 0.0,
     "avgVol10": 124632286.0,
     "avgVol1y": 113213327.0,
-    "peRatio": -24.65468,
+    "peRatio": -23.44533,
     "eps": -0.06,
     "high52": 142.35,
     "low52": 34.95
@@ -999,7 +999,7 @@
     "nextDivPayDate": "2027-02-01",
     "avgVol10": 7271299.0,
     "avgVol1y": 8743367.0,
-    "peRatio": 13.34803,
+    "peRatio": 13.21911,
     "eps": 20.02,
     "high52": 366.5,
     "low52": 279.1
@@ -1014,7 +1014,7 @@
     "nextDivPayDate": "2027-03-22",
     "avgVol10": 15730262.0,
     "avgVol1y": 16774877.0,
-    "peRatio": 21.33669,
+    "peRatio": 22.18579,
     "eps": 23.49,
     "high52": 779.8192,
     "low52": 520.26
@@ -1029,7 +1029,7 @@
     "nextDivPayDate": "2027-06-11",
     "avgVol10": 28606891.0,
     "avgVol1y": 28823758.0,
-    "peRatio": 23.49656,
+    "peRatio": 23.94404,
     "eps": 17.95,
     "high52": 559.15,
     "low52": 349.2
@@ -1044,7 +1044,7 @@
     "nextDivPayDate": "2027-01-29",
     "avgVol10": 41152857.0,
     "avgVol1y": 34538988.0,
-    "peRatio": 9.78178,
+    "peRatio": 9.1231,
     "eps": 74.33,
     "high52": 1255.0,
     "low52": 221.69
@@ -1054,7 +1054,7 @@
     "divAmount": 0.0,
     "avgVol10": 40942206.0,
     "avgVol1y": 40623142.0,
-    "peRatio": 16.78293,
+    "peRatio": 17.07239,
     "eps": 2.53,
     "high52": 108.945,
     "low52": 56.56
@@ -1069,7 +1069,7 @@
     "nextDivPayDate": "2027-03-23",
     "avgVol10": 368821561.0,
     "avgVol1y": 173254134.0,
-    "peRatio": 14.91117,
+    "peRatio": 14.05824,
     "eps": 4.9,
     "high52": 243.37,
     "low52": 124.5
@@ -1099,7 +1099,7 @@
     "nextDivPayDate": "2027-01-08",
     "avgVol10": 62635126.0,
     "avgVol1y": 49903518.0,
-    "peRatio": 4.77081,
+    "peRatio": 4.69608,
     "eps": 137.16969,
     "high52": 762.86,
     "low52": 555.6
@@ -1109,7 +1109,7 @@
     "divAmount": 0.0,
     "avgVol10": 30443332.0,
     "avgVol1y": 39018201.0,
-    "peRatio": 2.95263,
+    "peRatio": 2.89389,
     "eps": 40.9,
     "high52": 109.83,
     "low52": 34.48
@@ -1124,7 +1124,7 @@
     "nextDivPayDate": "2027-02-01",
     "avgVol10": 64499553.0,
     "avgVol1y": 65786528.0,
-    "peRatio": 7.33716,
+    "peRatio": 7.26722,
     "eps": 99.2319,
     "high52": 781.62,
     "low52": 629.28
@@ -1134,7 +1134,7 @@
     "divAmount": 0.0,
     "avgVol10": 34779833.0,
     "avgVol1y": 62324877.0,
-    "peRatio": 451.17449,
+    "peRatio": 404.44747,
     "eps": 1.08,
     "high52": 498.83,
     "low52": 297.38
@@ -1144,7 +1144,7 @@
     "divAmount": 0.0,
     "avgVol10": 3131320.0,
     "avgVol1y": 10590411.0,
-    "peRatio": 1.64824,
+    "peRatio": 1.61125,
     "eps": -4.81101,
     "high52": 171.82,
     "low52": 65.985
@@ -1159,7 +1159,7 @@
     "nextDivPayDate": "2027-03-10",
     "avgVol10": 14733449.0,
     "avgVol1y": 16573085.0,
-    "peRatio": 16.73261,
+    "peRatio": 16.71715,
     "eps": 6.7,
     "high52": 188.5,
     "low52": 114.61
