@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-09T20:01:34+00:00",
+ "generated": "2026-12-09T20:47:02+00:00",
  "rate": {
-  "value": 0.04245,
+  "value": 0.04243,
   "asof": "2026-12-09",
   "source": "^IRX 13-week T-bill (Yahoo Finance)"
  },
