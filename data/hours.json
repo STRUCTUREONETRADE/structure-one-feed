@@ -1,12 +1,8 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "src": "Charles Schwab Market Data API \u00b7 markets (NYSE equity)",
  "note": "regular hours per weekday, New York time; null = closed",
  "days": {
-  "2026-12-10": [
-   "09:30",
-   "16:00"
-  ],
   "2026-12-11": [
    "09:30",
    "16:00"
@@ -46,6 +42,7 @@
   "2026-12-24": [
    "09:30",
    "13:00"
-  ]
+  ],
+  "2026-12-25": null
  }
 }
