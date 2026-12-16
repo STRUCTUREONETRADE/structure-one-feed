@@ -1,0 +1,43 @@
+name: Market Pulse data edition
+# Feed 453 (15 Dec 2026) · pulse_data.py writes data/pulse_data.json (a Market Pulse edition built from data only: prices, context,
+# Fed odds, breadth, the US economic calendar, earnings dates, headlines) and data/earn_data.json (the 17 stocks' next report dates).
+# The page and the Windows app use it only when DEV's written edition (news/pulse.json) is missing or older. No AI, no keys.
+# Runs before the open (9:05 AM ET) and after the close (4:25 PM, and 6:30 PM once us-market-data has the session for breadth).
+# GitHub cron is UTC: each time is listed for both EST and EDT; the script itself decides by the ET clock and skips holidays.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "pre or close (leave empty to follow the ET clock)"
+        required: false
+        default: ""
+  schedule:
+    - cron: "5 13,14 * * 1-5"    # 9:05 AM ET (EDT / EST)
+    - cron: "25 20,21 * * 1-5"   # 4:25 PM ET
+    - cron: "30 22,23 * * 1-5"   # 6:30 PM ET
+permissions:
+  contents: write
+concurrency:
+  group: pulsedata
+  cancel-in-progress: false
+jobs:
+  edition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pandas pyarrow
+      - name: Build the data edition
+        env:
+          PDATA_MODE: ${{ github.event.inputs.mode }}
+        run: |
+          git config user.name "feed-bot"; git config user.email "feed-bot@users.noreply.github.com"
+          git pull -q --rebase origin main || true
+          python pulse_data.py || { echo "no edition this run (see the log above)"; exit 0; }
+          git add data/pulse_data.json data/earn_data.json 2>/dev/null || true
+          if git commit -q -m "Market Pulse data edition $(TZ=America/New_York date +%H:%M) ET $(date -u +%FT%TZ)"; then
+            for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q && break; sleep 5; done
+          fi
