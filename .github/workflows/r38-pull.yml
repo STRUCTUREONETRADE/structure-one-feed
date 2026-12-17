@@ -1,0 +1,45 @@
+name: Study r38 option bars pull
+# Read-only research pull for study r38 (real option prices for the exit replay). Commits nothing to this repo.
+# Run it, wait for the green check (about 5.5 hours), run it again until the log says FINISHED; then download the
+# artifact "r38-option-bars" from the last run. Each run continues from the previous one (cache).
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: read
+concurrency:
+  group: r38-pull
+  cancel-in-progress: false
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: research/r38
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Restore what earlier runs pulled
+        uses: actions/cache/restore@v4
+        with:
+          path: research/r38/out
+          key: r38-out-${{ github.run_id }}
+          restore-keys: r38-out-
+      - name: Pull (read-only, about 5 hours 20 minutes)
+        env:
+          MASSIVE_KEY: ${{ secrets.MASSIVE_KEY }}
+        run: python3 research/r38/pull_r38.py 19200
+      - name: Keep it for the next run
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: research/r38/out
+          key: r38-out-${{ github.run_id }}
+      - name: Artifact for Claude
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r38-option-bars
+          path: research/r38/out
+          retention-days: 30
