@@ -1,4 +1,11 @@
-# Structure One feed · CONTEXT AND PRE-MARKET QUOTES (Feed 429, 4 Dec 2026 · flat-quote guard Feed 440, 7 Dec 2026) → data/context.json
+# Structure One feed · CONTEXT AND PRE-MARKET QUOTES (Feed 429, 4 Dec 2026 · flat-quote guard Feed 440, 7 Dec 2026 ·
+#   stale previous-close fix Feed 461, 16 Dec 2026) → data/context.json
+#   Feed 461: on 16 Dec Yahoo's DAILY history for the Asia / Europe indexes, VIX, the dollar index and 10 sector ETFs had no
+#   15 Dec row, so the previous close fell back to 14 Dec without notice and was then cached all day: today's % spanned two
+#   sessions and data/global.json logged ACTIVE (Asia −1.25, Europe −1.67) for a QUIET day (+0.41 / −0.58). Now the last
+#   close of each completed session is also read from the 1-minute bars this script already downloads (regular hours for New
+#   York instruments); a session the daily rows lack is taken from them ("pfb": "1m"), such a result is never cached, and a
+#   cached close is dropped as soon as the 1-minute bars show a later completed session.
 #   Feed 440: on 7 Dec at 7:35–7:38 AM Schwab answered 8 symbols with the previous close stamped with a current time (a flat
 #   quote), and DEV's 7:40 News Pulse read them as "no pre-market trade yet". Two guards: (1) when the newest Schwab block
 #   repeats the previous close while another block has a different trade from today, that trade is used; (2) a flat quote
@@ -74,17 +81,50 @@ def local_date(t, tz):
     return t.astimezone(ZoneInfo(tz)).date()
 
 
-def _prev_rows(tk, ld, today):
+def _m_closes(m, tz):
+    """Feed 461 · last 1-minute close of each local date in the 1-minute bars → {date: close}. New York instruments use regular
+    hours only (9:30–16:00 ET), so an after-hours print is never taken for a close."""
+    out = {}
+    try:
+        idx = m.index if m.index.tz is not None else m.index.tz_localize("UTC")
+        if tz == "fut":
+            loc = idx.tz_convert(NY) + dt.timedelta(hours=6)
+        elif tz == "utc":
+            loc = idx.tz_convert("UTC")
+        else:
+            loc = idx.tz_convert(ZoneInfo(tz))
+        closes = m["Close"].tolist()
+        for t, c in zip(loc, closes):
+            if tz == "America/New_York" and not (570 <= t.hour * 60 + t.minute < 960):
+                continue
+            out[t.date()] = float(c)   # bars are in time order: the last one of each date wins
+    except Exception:
+        return {}
+    return out
+
+
+def _prev_rows(tk, ld, today, mcl=None):
     """Previous close before the local date ld (and its date), plus the % change of the last session completed before
-    today's New York date (dc, dd: what the pre-market reads as "yesterday")."""
+    today's New York date (dc, dd: what the pre-market reads as "yesterday").
+    Feed 461: completed sessions that the daily rows lack are added from the 1-minute closes (mcl), marked pfb = "1m"."""
     d = tk.history(period="15d", interval="1d", auto_adjust=False).dropna(subset=["Close"])
     rows = [(idx.date(), float(r["Close"])) for idx, r in d.iterrows()]
+    fbd = set()
+    if mcl:
+        last = rows[-1][0] if rows else None
+        for md in sorted(mcl):
+            if md < ld and (last is None or md > last) and mcl[md] > 0:
+                rows.append((md, mcl[md]))
+                fbd.add(md)
     before = [r for r in rows if r[0] < ld]
     if not before:
         return None
     done = [r for r in rows if r[0] < today]
     dc = round((done[-1][1] / done[-2][1] - 1) * 100, 2) if len(done) >= 2 and done[-2][1] > 0 else None
-    return {"prev": before[-1][1], "pd": before[-1][0].isoformat(), "dc": dc, "dd": done[-1][0].isoformat() if done else None}
+    out = {"prev": before[-1][1], "pd": before[-1][0].isoformat(), "dc": dc, "dd": done[-1][0].isoformat() if done else None}
+    if before[-1][0] in fbd or (done and done[-1][0] in fbd):
+        out["pfb"] = "1m"
+    return out
 
 
 def yahoo_ctx(log, cache):
@@ -114,12 +154,17 @@ def yahoo_ctx(log, cache):
                             "u": unit, "pct": round((p / prev - 1) * 100, 2), "t": et_hm(t), "ts": t.strftime("%Y-%m-%dT%H:%MZ"),
                             "d": ld, "pd": "24h", "src": "yahoo"}
                 continue
+            mcl = _m_closes(m, tz)   # Feed 461 · completed sessions seen in the 1-minute bars
+            lmd = max([x for x in mcl if x < local_date(t, tz)], default=None)
             ck = cache.get(key) or {}
-            pv = ck if (ck.get("ld") == ld and ck.get("today") == today.isoformat()) else None
+            pv = ck if (ck.get("ld") == ld and ck.get("today") == today.isoformat() and not ck.get("pfb")
+                        and not (lmd and ck.get("pd") and ck["pd"] < lmd.isoformat())) else None
             if not pv:
-                pv = _prev_rows(tk, local_date(t, tz), today)
+                pv = _prev_rows(tk, local_date(t, tz), today, mcl)
                 if pv:
                     pv["ld"], pv["today"] = ld, today.isoformat()
+                    if pv.get("pfb"):
+                        log.append(f"ctx {sym}: previous close {pv['pd']} from 1-minute bars (daily row missing)")
             if not pv or not pv["prev"] > 0:
                 log.append(f"ctx {sym}: no previous close")
                 continue
@@ -128,7 +173,7 @@ def yahoo_ctx(log, cache):
             c = round((p - prev) * 100, 1) if unit == "bp" else (round(p - prev, 2) if unit == "pt" else round((p / prev - 1) * 100, 2))
             out[key] = {"n": name, "g": grp, "y": sym, "p": round(p, 4), "prev": round(prev, 4), "c": c, "u": unit,
                         "pct": round((p / prev - 1) * 100, 2), "t": et_hm(t), "ts": t.strftime("%Y-%m-%dT%H:%MZ"),
-                        "d": ld, "pd": pv["pd"], "src": "yahoo"}
+                        "d": ld, "pd": pv["pd"], "src": "yahoo", **({"pfb": "1m"} if pv.get("pfb") else {})}
         except Exception as e:  # one symbol never stops the rest
             log.append(f"ctx {sym}: {type(e).__name__}")
     return out, keep
