@@ -5,7 +5,8 @@ For each of the 2,537 trades of study r34 (v446 engine replay, confirmed entries
   bars    = the contract's 1-hour bars from the entry day to 7 calendar days later (14 closes need 2 sessions)
 One contract lookup per symbol and expiry (both sides), one bar call per trade: about 4,000 calls at the free plan's
 5 a minute. Runs until DEADLINE seconds, keeps what it has in research/r38/out (restored and saved by the workflow's cache),
-so the next run continues. Rev 2 (17 Dec): a lookup that failed or was refused is not counted as done; the next run asks again.
+so the next run continues. Rev 3 (17 Dec): NFLX split 10-for-1 on 2025-11-17, so its earlier trades search the real
+(pre-split) strikes at 10x the adjusted price; returns are in % so nothing else changes. Rev 2 (17 Dec): a lookup that failed or was refused is not counted as done; the next run asks again.
 The key comes from MASSIVE_KEY (a GitHub secret) and is never printed or written."""
 import json, math, os, sys, time, urllib.parse, urllib.request, urllib.error
 from datetime import date, datetime, timedelta, timezone
@@ -18,11 +19,17 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "out"); os.makedirs(OUT + "/ref", exist_ok=True); os.makedirs(OUT + "/bars", exist_ok=True)
 DEADLINE = time.time() + float(sys.argv[1]) if len(sys.argv) > 1 else None
 GAP = 12.5
+SPLITS = {"NFLX": ("2025-11-17", 10)}   # rev 3: trading date of the split, ratio (hist prices are split-adjusted)
 TARGET = 0.75
 R = 0.04
 N = NormalDist()
 _last = [0.0]
 stats = {"calls": 0, "http_errors": 0}
+
+
+def factor(sym, day):
+    sp = SPLITS.get(sym)
+    return sp[1] if sp and day < sp[0] else 1
 
 
 def transient(status):
@@ -32,13 +39,15 @@ def transient(status):
     return st in ("", "None", "FAILED", "ERROR", "HTTP_429") or st.startswith("HTTP_5")
 
 
-def saved_ok(fn):
-    """A saved trade counts as done only when its lookups did not fail for a passing reason."""
+def saved_ok(fn, fx=1):
+    """A saved trade counts as done only when its lookups did not fail for a passing reason (and, rev 3, used the split factor)."""
     if not os.path.exists(fn):
         return False
     try:
         r = json.load(open(fn))
     except Exception:
+        return False
+    if fx != 1 and r.get("split") != fx:
         return False
     if r.get("status") == "NO_CONTRACT":
         return not transient(r.get("ref_status"))
@@ -91,12 +100,13 @@ def bs_delta(S, K, T, v, call):
 
 
 def ref_for(sym, fri, group):
-    fn = f"{OUT}/ref/{sym}_{fri.isoformat()}.json"
+    fx = factor(sym, min(t["entry"][:10] for t in group))
+    fn = f"{OUT}/ref/{sym}_{fri.isoformat()}" + (f"_x{fx}" if fx != 1 else "") + ".json"
     if os.path.exists(fn):
         old = json.load(open(fn))
         if not transient(old.get("status")):
             return old                                         # rev 2: a failed lookup is asked again
-    lo = min(t["S0"] for t in group) * 0.70; hi = max(t["S0"] for t in group) * 1.30
+    lo = min(t["S0"] for t in group) * 0.70 * fx; hi = max(t["S0"] for t in group) * 1.30 * fx
     params = {"underlying_ticker": sym, "as_of": min(t["entry"][:10] for t in group),
               "expiration_date.gte": (fri - timedelta(days=1)).isoformat(), "expiration_date.lte": fri.isoformat(),
               "strike_price.gte": round(lo, 2), "strike_price.lte": round(hi, 2), "limit": 1000}
@@ -121,21 +131,22 @@ def main():
     done = 0; skipped = 0
     try:
         for (sym, fri), grp in sorted(groups.items(), key=lambda kv: (kv[0][1], kv[0][0])):
-            todo = [t for t in grp if not saved_ok(f"{OUT}/bars/{t['i']}.json")]
+            todo = [t for t in grp if not saved_ok(f"{OUT}/bars/{t['i']}.json", factor(sym, t["entry"][:10]))]
             if not todo:
                 done += len(grp); continue
             ref = ref_for(sym, fri, grp)
             for t in todo:
                 call = t["side"] == "C"
                 cs = [r for r in ref["rows"] if r[1] == t["side"]]
-                rec = {"i": t["i"], "s": sym, "side": t["side"], "entry": t["entry"], "S0": t["S0"]}
+                fx = factor(sym, t["entry"][:10]); S = t["S0"] * fx
+                rec = {"i": t["i"], "s": sym, "side": t["side"], "entry": t["entry"], "S0": t["S0"], "split": fx}
                 if cs:
                     exp = max(r[3] for r in cs)                    # the Friday (or the Thursday before a holiday)
                     cs = [r for r in cs if r[3] == exp]
                     t0 = datetime.fromisoformat(t["entry"].replace(" ", "T"))
                     Ty = max(1e-6, (datetime.fromisoformat(exp + "T16:00") - t0).total_seconds() / 86400 / 365)
-                    best = min(cs, key=lambda r: abs(abs(bs_delta(t["S0"], r[2], Ty, t["iv"], call)) - TARGET))
-                    rec.update({"contract": best[0], "strike": best[2], "expiry": exp, "delta_est": round(bs_delta(t["S0"], best[2], Ty, t["iv"], call), 3)})
+                    best = min(cs, key=lambda r: abs(abs(bs_delta(S, r[2], Ty, t["iv"], call)) - TARGET))
+                    rec.update({"contract": best[0], "strike": best[2], "expiry": exp, "delta_est": round(bs_delta(S, best[2], Ty, t["iv"], call), 3)})
                     end = (t0.date() + timedelta(days=7)).isoformat()
                     h = get(f"/v2/aggs/ticker/{best[0]}/range/1/hour/{t0.date().isoformat()}/{end}", {"adjusted": "true", "sort": "asc", "limit": 5000})
                     rec["status"] = h.get("status")
@@ -146,12 +157,12 @@ def main():
                 done += 1
     except Deadline:
         pass
-    have = sum(1 for t in T if saved_ok(f"{OUT}/bars/{t['i']}.json"))
-    retry = sum(1 for t in T if os.path.exists(f"{OUT}/bars/{t['i']}.json") and not saved_ok(f"{OUT}/bars/{t['i']}.json"))
+    have = sum(1 for t in T if saved_ok(f"{OUT}/bars/{t['i']}.json", factor(t["s"], t["entry"][:10])))
+    retry = sum(1 for t in T if os.path.exists(f"{OUT}/bars/{t['i']}.json") and not saved_ok(f"{OUT}/bars/{t['i']}.json", factor(t["s"], t["entry"][:10])))
     prog = {"utc": datetime.now(timezone.utc).isoformat(timespec="seconds"), "trades": len(T), "have": have,
             "to_retry": retry, "calls_this_run": stats["calls"], "http_errors_this_run": stats["http_errors"], "finished": have >= len(T)}
     json.dump(prog, open(OUT + "/progress.json", "w"), indent=1)
-    print(f"r38 pull (rev 2): {have} of {len(T)} trades saved, {retry} to retry - {stats['calls']} calls this run - {stats['http_errors']} HTTP errors - "
+    print(f"r38 pull (rev 3): {have} of {len(T)} trades saved, {retry} to retry - {stats['calls']} calls this run - {stats['http_errors']} HTTP errors - "
           + ("FINISHED - download the artifact" if prog["finished"] else "run the workflow again to continue"))
 
 
