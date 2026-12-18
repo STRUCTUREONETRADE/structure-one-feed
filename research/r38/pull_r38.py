@@ -5,7 +5,8 @@ For each of the 2,537 trades of study r34 (v446 engine replay, confirmed entries
   bars    = the contract's 1-hour bars from the entry day to 7 calendar days later (14 closes need 2 sessions)
 One contract lookup per symbol and expiry (both sides), one bar call per trade: about 4,000 calls at the free plan's
 5 a minute. Runs until DEADLINE seconds, keeps what it has in research/r38/out (restored and saved by the workflow's cache),
-so the next run continues. The key comes from MASSIVE_KEY (a GitHub secret) and is never printed or written."""
+so the next run continues. Rev 2 (17 Dec): a lookup that failed or was refused is not counted as done; the next run asks again.
+The key comes from MASSIVE_KEY (a GitHub secret) and is never printed or written."""
 import json, math, os, sys, time, urllib.parse, urllib.request, urllib.error
 from datetime import date, datetime, timedelta, timezone
 from statistics import NormalDist
@@ -22,6 +23,26 @@ R = 0.04
 N = NormalDist()
 _last = [0.0]
 stats = {"calls": 0, "http_errors": 0}
+
+
+def transient(status):
+    """Rev 2: a lookup that failed for a passing reason (no answer, a server error, ERROR) is asked again by the next run.
+    An answer (OK, DELAYED) or a refusal that will not change (an HTTP 4xx) is final."""
+    st = str(status or "")
+    return st in ("", "None", "FAILED", "ERROR", "HTTP_429") or st.startswith("HTTP_5")
+
+
+def saved_ok(fn):
+    """A saved trade counts as done only when its lookups did not fail for a passing reason."""
+    if not os.path.exists(fn):
+        return False
+    try:
+        r = json.load(open(fn))
+    except Exception:
+        return False
+    if r.get("status") == "NO_CONTRACT":
+        return not transient(r.get("ref_status"))
+    return not transient(r.get("status"))
 
 
 class Deadline(Exception):
@@ -72,7 +93,9 @@ def bs_delta(S, K, T, v, call):
 def ref_for(sym, fri, group):
     fn = f"{OUT}/ref/{sym}_{fri.isoformat()}.json"
     if os.path.exists(fn):
-        return json.load(open(fn))
+        old = json.load(open(fn))
+        if not transient(old.get("status")):
+            return old                                         # rev 2: a failed lookup is asked again
     lo = min(t["S0"] for t in group) * 0.70; hi = max(t["S0"] for t in group) * 1.30
     params = {"underlying_ticker": sym, "as_of": min(t["entry"][:10] for t in group),
               "expiration_date.gte": (fri - timedelta(days=1)).isoformat(), "expiration_date.lte": fri.isoformat(),
@@ -98,7 +121,7 @@ def main():
     done = 0; skipped = 0
     try:
         for (sym, fri), grp in sorted(groups.items(), key=lambda kv: (kv[0][1], kv[0][0])):
-            todo = [t for t in grp if not os.path.exists(f"{OUT}/bars/{t['i']}.json")]
+            todo = [t for t in grp if not saved_ok(f"{OUT}/bars/{t['i']}.json")]
             if not todo:
                 done += len(grp); continue
             ref = ref_for(sym, fri, grp)
@@ -123,11 +146,12 @@ def main():
                 done += 1
     except Deadline:
         pass
-    have = len([f for f in os.listdir(OUT + "/bars")])
+    have = sum(1 for t in T if saved_ok(f"{OUT}/bars/{t['i']}.json"))
+    retry = sum(1 for t in T if os.path.exists(f"{OUT}/bars/{t['i']}.json") and not saved_ok(f"{OUT}/bars/{t['i']}.json"))
     prog = {"utc": datetime.now(timezone.utc).isoformat(timespec="seconds"), "trades": len(T), "have": have,
-            "calls_this_run": stats["calls"], "http_errors_this_run": stats["http_errors"], "finished": have >= len(T)}
+            "to_retry": retry, "calls_this_run": stats["calls"], "http_errors_this_run": stats["http_errors"], "finished": have >= len(T)}
     json.dump(prog, open(OUT + "/progress.json", "w"), indent=1)
-    print(f"r38 pull: {have} of {len(T)} trades saved - {stats['calls']} calls this run - {stats['http_errors']} HTTP errors - "
+    print(f"r38 pull (rev 2): {have} of {len(T)} trades saved, {retry} to retry - {stats['calls']} calls this run - {stats['http_errors']} HTTP errors - "
           + ("FINISHED - download the artifact" if prog["finished"] else "run the workflow again to continue"))
 
 
